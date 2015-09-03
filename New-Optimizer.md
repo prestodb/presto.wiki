@@ -52,7 +52,7 @@ Given pattern `f1(x:<any>)` and the following equivalence structure:
 a := {f1(b)}
 b := {g1(c), g2(d)}
 c := {k1, k2}
-e := {j1, j2}
+d := {j1, j2}
 ```
 
 shallow iteration produces:
@@ -67,8 +67,8 @@ deep iteration produces:
 ```
 f1(x), x = g1(c), c = k1
 f1(x), x = g1(c), c = k2
-f1(x), x = g2(e), e = j1
-f1(x), x = g2(e), e = j2
+f1(x), x = g2(d), d = j1
+f1(x), x = g2(d), d = j2
 ```
  
   
