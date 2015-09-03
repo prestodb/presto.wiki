@@ -21,7 +21,7 @@
 
 ### Memo
 
-- "optimizer" state
+- optimizer "state"
 - tracks known equivalences
 - memoizes optimization goals (expression + required properties)
 
