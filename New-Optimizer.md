@@ -71,7 +71,34 @@ f1(x), x = g2(d), d = j1
 f1(x), x = g2(d), d = j2
 ```
  
-  
+#### Open questions
+
+- For a pattern like `f1(<any>, <any>)` and the following equivalence:
+
+```
+a := { f(b, b) }
+b := { k1, k2 }
+```
+
+Should the matcher assume `b` refers to the same underlying expression and produce?
+
+```
+f(b, b), b = k1
+f(b, b), b = k2
+```
+
+or should it enumerate the cartesian product?
+
+```
+f(b1, b2), b1 = k1, b2 = k1
+f(b1, b2), b1 = k1, b2 = k2
+f(b1, b2), b1 = k2, b2 = k1
+f(b1, b2), b1 = k2, b2 = k2
+```
+
+One downside of enumerating the cartesian product is that it requires creating new instances of the FunctionCall object on each match to replace the variable references for each input with a synthetic ones. In the first scenario, the matcher can hand the (immutable) expression object directly to the rule.
+
+On the other hand, it may result in not exploring the entire set of alternatives.
 
 ### Optimization loop pseudo-code
 
