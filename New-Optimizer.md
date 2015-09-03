@@ -19,6 +19,12 @@
             - Memoizes optimization goals (i.e., best expression for a given equivalence class and physical requirements)
         - Cost
 
+### Memo
+
+- "optimizer" state
+- tracks known equivalences
+- memoizes optimization goals (expression + required properties)
+
 ### Pattern
 
 - used to decide whether a rule can match a give expression tree shape
