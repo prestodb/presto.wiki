@@ -18,7 +18,56 @@
             - Holds equivalence classes (name + list of expressions)
             - Memoizes optimization goals (i.e., best expression for a given equivalence class and physical requirements)
         - Cost
-    - Optimization loop pseudo-code:
+
+### Pattern
+
+- used to decide whether a rule can match a give expression tree shape
+- support capturing variables: filter(**x**:project(\<any>))
+
+#### Programmatic constraints
+
+To allow matching based on attributes not expressible via nesting structure. For example:
+
+```
+    a:filter(b:project(<any>))      
+       
+    where, 
+    - isDeterministic(a.condition)
+    - b.projections.allMatch(p -> isDeterministic(p))
+```
+
+#### Deep vs shallow iteration of pattern leaf bindings
+
+Some rules may need to match and be able to inspect arbitrary trees that cannot be expressed by a simple structural pattern. 
+
+Given pattern `f1(x:<any>)` and the following equivalence structure:
+
+```
+a := {f1(b)}
+b := {g1(c), g2(d)}
+c := {k1, k2}
+e := {j1, j2}
+```
+
+shallow iteration produces:
+
+```
+f1(x), x = g1(c), c is opaque (trying to resolve it causes an error)
+f1(x), x = g2(d), d is opaque (trying to resolve it causes an error)
+```
+
+deep iteration produces:
+
+```
+f1(x), x = g1(c), c = k1
+f1(x), x = g1(c), c = k2
+f1(x), x = g2(e), e = j1
+f1(x), x = g2(e), e = j2
+```
+ 
+  
+
+### Optimization loop pseudo-code
 
 ```
 start:
@@ -44,9 +93,8 @@ optimize(equivalence class, cost bound, requirements):
             - find additional potential matches and enqueue
 ```
 
-Open issues:
+### Open issues
 - how to prioritize exploration candidates
 - memoize rule application to prevent re-exploration in case of repeated optimization calls (with different physical requirements)
 - we may need a way for a rule to short-circuit other exploration tasks for a given group (e.g., after constant folding)
 - we may need a way for a rule to prevent application of the same rule on expressions produced by the first application (e.g., join commutativity)
-
