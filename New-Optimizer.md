@@ -131,3 +131,4 @@ optimize(equivalence class, cost bound, requirements):
 - memoize rule application to prevent re-exploration in case of repeated optimization calls (with different physical requirements)
 - we may need a way for a rule to short-circuit other exploration tasks for a given group (e.g., after constant folding)
 - we may need a way for a rule to prevent application of the same rule on expressions produced by the first application (e.g., join commutativity)
+- how do enforcer rules work?
