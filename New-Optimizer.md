@@ -132,3 +132,4 @@ optimize(equivalence class, cost bound, requirements):
 - we may need a way for a rule to short-circuit other exploration tasks for a given group (e.g., after constant folding)
 - we may need a way for a rule to prevent application of the same rule on expressions produced by the first application (e.g., join commutativity)
 - how should enforcer rules work?
+- guaranteeing evaluation order semantics vs predicate pushdown (e.g, WHERE clause vs predicates in subquery)
