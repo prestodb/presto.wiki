@@ -1,3 +1,5 @@
+(jotting down ideas for formalizing the type system)
+
 ## Meta-language for describing types
 
 A type expression can be described by the following language:
