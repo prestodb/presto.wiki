@@ -29,7 +29,7 @@ Some examples are:
 * `array(bigint)`
 * `map(varchar(10), bigint)`
 * `array(a)`
-* `->({array[a], array[a]}, array[a])`
+* `->({array(a), array(a)}, array(a))`
 
 The last entry is the type of a function that takes two arrays of some arbitrary type as arguments and returns an array of that same type (e.g., a 2-arg concat function). This form will be necessary for representing the type of lambdas.
 
