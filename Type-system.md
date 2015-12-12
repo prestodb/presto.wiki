@@ -18,8 +18,11 @@ Constant
 TypeConstructorInvocation
  : TypeName '(' TypeExpression (',' TypeExpression)* ')'
 
-Variable
+TypeName
   : IDENTIFIER
+
+Variable
+  : IDENTIFIER   # TODO: solve ambiguity with TypeName
 
 Tuple
   : '{' (TypeExpression (',' TypeExpression)*)? '}
