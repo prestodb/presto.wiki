@@ -47,7 +47,7 @@ High level todo-list around typesystem. Subject to change:
  * Unification of type parameters (type parameters, literal parameters, type calculation parameters, named type parameters for ROWs etc) - https://github.com/facebook/presto/issues/3938
     * apply/synchronise 3 patches in some order (and rebase the other 2): 
     * @cberner's "Improved framework for writing parametric functions" https://github.com/facebook/presto/pull/3926
-    * @pnowojski's work on unification of type parameters https://github.com/facebook/presto/pull/4005 and followup work still in progress
+    * ~~@pnowojski's work on unification of type parameters https://github.com/facebook/presto/pull/4005 and followup work still in progress~~
     * DECIMAL related annotation changes for function definitions https://github.com/Teradata/presto/commit/55bdf2e5ad5196278ab03a377ae63c924dc8aeec
  * finalize parametrized VARCHAR and DECIMAL pull requests
  * (re)design a well defined API to register and query about coercion, type hierarchy and other type metadata
