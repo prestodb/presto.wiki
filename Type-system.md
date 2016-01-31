@@ -49,7 +49,7 @@ High level todo-list around typesystem. Subject to change:
     * @cberner's "Improved framework for writing parametric functions" https://github.com/facebook/presto/pull/3926
     * ~~@pnowojski's work on unification of type parameters https://github.com/facebook/presto/pull/4005 and followup work still in progress~~
     * DECIMAL related annotation changes for function definitions https://github.com/Teradata/presto/commit/55bdf2e5ad5196278ab03a377ae63c924dc8aeec
- * finalize parametrized VARCHAR and DECIMAL pull requests
+ * finalize ~~parametrized VARCHAR~~ and DECIMAL pull requests
  * Allow SqlType to only reference types, type variables and constants in `TypeSignatureParameter`. Currently `TypeLiteralCalculation` is also allowed. Introduce a TypeConstraint annotation to express the relationship between the arguments of the input types and the output types.
  * (re)design a well defined API to register and query about coercion, type hierarchy and other type metadata
    * Currently type logic is scattered around the system 
