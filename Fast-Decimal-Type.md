@@ -1,13 +1,15 @@
-Floating point literals should be represented as decimals in order to be compliant with other databases and SQL standard. To make that happen, decimal arithmetic has to be fast enough, so that there is no significant performance gap compared to `BIGING` or `DOUBLE` types. Take for instance those SQL expressions:
+Fixed point literals should be represented as decimals in order to be compliant with other databases and SQL standard. To make that happen, decimal arithmetic has to be fast enough, so that there is no significant performance gap compared to `BIGINT` or `DOUBLE` types. 
+
+To visualise performance problem take following examples into consideration:
 * `a_bigint >= 2.5                 => returns boolean`
 * `a_bigint >= 2.5 * b_bigint      => returns boolean`
 * `sqrt((a_bigint * 2.5)^3)        => returns double`
 * `a_decimal_5_2 * 2.5 <= b_bigint => returns boolean`
 
-There are number of issues which have to be addressed given that floating point literals are `DECIMALS` (and not `DOUBLES`):
+There are number of issues which have to be addressed given that fixed point literals are `DECIMALS` (currently they are interpreted as `DOUBLES`):
 * Doing fast comparison where one side is `BIGINT` and the other `DECIMAL`. The problem here is that
 `BIGINT` should be coerced to `DECIMAL(19, 0)` which cannot be represented by `long` Java primitive for all values;
-* Performing fast calculations when both `BIGINT` or `DOUBLE` and `DECIMAL` is involved (previously `BIGINT` would be cast to `DOUBLE`). The performance gap should be as small as possible;
+* Performing fast calculations when both `BIGINT`/`DOUBLE` and `DECIMAL` is involved (previously `BIGINT` would be cast to `DOUBLE`). The performance degradation should be as little as possible;
 * Performance of short decimals (`precision <= 19`) should be comparable to the performance of Java `long` or `double` primitive;
 * Performance of long decimals (`precision >= 19`) should also be as good as possible (the same order of magnitude as for short decimals).
 
