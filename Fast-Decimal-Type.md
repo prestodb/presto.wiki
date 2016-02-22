@@ -1,6 +1,4 @@
-Hi,
-
-As you know we are working on adding decimal support to Presto main code base. Ideally, floating point literals should be represented as decimals in order to be compliant with other databases and SQL standard. To make that happen, we have to make decimal arithmetic fast enough, so that there is no significant performance gap compared to `BIGING` or `DOUBLE` types. Take for instance those SQL expressions:
+Floating point literals should be represented as decimals in order to be compliant with other databases and SQL standard. To make that happen, decimal arithmetic has to be fast enough, so that there is no significant performance gap compared to `BIGING` or `DOUBLE` types. Take for instance those SQL expressions:
 * `a_bigint >= 2.5                 => returns boolean`
 * `a_bigint >= 2.5 * b_bigint      => returns boolean`
 * `sqrt((a_bigint * 2.5)^3)        => returns double`
@@ -13,14 +11,14 @@ There are number of issues which have to be addressed given that floating point 
 * Performance of short decimals (`precision <= 19`) should be comparable to the performance of Java `long` or `double` primitive;
 * Performance of long decimals (`precision >= 19`) should also be as good as possible (the same order of magnitude as for short decimals).
 
-Given those requirements, those are our proposed steps for implementing fast `DECIMAL`:
+Given those requirements, those are proposed steps for implementing fast `DECIMAL`:
 * Add support in Presto for output `Slice` argument for scalar operators. This allows to implement `Slice` based version of `DECIMAL` without instantiating `Slice` for each operator result. This also makes calculations faster because same accumulator `Slice` can be reused between calculations (the accumulator will get cached in CPU). 
 * Implementing long decimal (`precision >= 19`) arithmetic that would be specifically designed for 128-bit decimals and would work directly on `Slices` without instantiating temporary objects (e.g. `BigInteger`). Such arithmetic POC is available here: https://github.com/Teradata/presto/commit/6aa867720dfb6e5b30ccda143442d76e9d84b621 and is based on Hive's Decimal128 (https://github.com/prongs/apache-hive/blob/master/common/src/java/org/apache/hadoop/hive/common/type/Decimal128.java);
 * Have a dual `Slice` based representations of long decimals (`precision >= 19`), e.g store either Java long primitive or four integers in a `Slice` depending on value magnitude. This will allow for fast computations (`long` based) for smaller decimals with `precision >= 19`.
 * (Optional depending on performance) Have specific operators for `BIGINT` and `DECIMAL` logical and/or arithmetic operations
 * (Optional) Rewrite expressions, e.g. `a_bigint >= 2.5` could be rewritten to `a_bigint >= 2`
 
-We have investigated and benchmarked concepts behind those proposals. Benchmark code is available: https://github.com/Teradata/presto/commit/e1dac35111cdc3cab807c763b7e43c0c2ed36f4e. For benchmarks I have assumed following:
+Concepts behind those proposals were investigated and benchmarked. Benchmark code is available: https://github.com/Teradata/presto/commit/e1dac35111cdc3cab807c763b7e43c0c2ed36f4e. The assumptions are following:
 * `N` rows contain `1, 10, 100` columns. Column is stored in multiple formats (all wrapped in `Slice`): `long` primitive, `long` primitive with additional byte flag, `double` primitive, fast decimal POC (four integers), long decimal (based on Java `BigInteger`).
 * Column data is stored in `Slice` to simulate Presto workflow (e.g. extracting value from `Block` or reading it from hard drive)
 * Each benchmark computes sum of all columns for each row. The result is stored in `Slice` to simulate Presto workflow (e.g. storing value using `BlockBuilder` or writing it to disk)
