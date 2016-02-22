@@ -1,4 +1,4 @@
-Decimal literals should be represented as decimals (as opposed to current floating point `DOUBLE`) in order to be compliant with other databases and SQL standard. To make that happen, decimal arithmetic has to be fast enough, so that there is no significant performance gap compared to `BIGINT` or `DOUBLE` types. 
+Decimal literals should be represented as decimals (as opposed to `DOUBLE` currently) in order to be compliant with other databases and SQL standard. To make that happen, decimal arithmetic has to be fast enough, so that there is no significant performance gap compared to `BIGINT` or `DOUBLE` types. 
 
 To visualise performance problem take following examples into consideration:
 * `a_bigint >= 2.5                 => returns boolean`
