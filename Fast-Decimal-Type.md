@@ -22,7 +22,7 @@ Given those requirements, those are proposed steps for implementing fast `DECIMA
 
 Concepts behind those proposals were investigated and benchmarked. Benchmark code is available: https://github.com/Teradata/presto/commit/e1dac35111cdc3cab807c763b7e43c0c2ed36f4e. The assumptions are following:
 * `N` rows contain `1, 10, 100` columns. Column is stored in multiple formats (all wrapped in `Slice`):
-`long` primitive, `long` primitive with additional byte flag, `double` primitive, fast decimal POC (four integers), Java `BigInteger` based decimal
+`long` primitive, `long` primitive with additional byte flag, `double` primitive, four integers (fast large decimal POC), Java `BigInteger` based decimal
 * Column data is stored in `Slice` to simulate Presto workflow (e.g. extracting value from `Block` or reading it from hard drive)
 * Each benchmark computes sum of all columns for each row. The result is stored in `Slice` to simulate Presto workflow (e.g. storing value using `BlockBuilder` or writing it to disk)
 * Column data is generated from `extendedPrice` column of `lineitem` TPCH table.
