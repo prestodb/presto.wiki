@@ -133,3 +133,8 @@ optimize(equivalence class, cost bound, requirements):
 - we may need a way for a rule to prevent application of the same rule on expressions produced by the first application (e.g., join commutativity)
 - how should enforcer rules work?
 - guaranteeing evaluation order semantics vs predicate pushdown (e.g, WHERE clause vs predicates in subquery)
+
+### References
+
+* [Orca: A Modular Query Optimizer Architecture for Big Data](https://d1fto35gcfffzn.cloudfront.net/big-data/white-paper/SIGMODHAWQAdvantages.pdf)
+* [Optimization of Common Table Expressions in MPP Database Systems](http://www.vldb.org/pvldb/vol8/p1704-elhelw.pdf)
