@@ -60,13 +60,10 @@ Complex data types (STRUCT)
 
 ***Netflix***
 
-Better resource management & scheduling
-Workload isolation between interactive & non-interactive queries
-BI support: Tableu, Microstrategy. Happy to help with improving the support.
-Improve S3 integration 
-Role support; authorization & authentication support
-Support for Parquet format
-Facebook: improve memory usage; plugin different roles to control the resources
+* Better resource management & scheduling: Workload isolation between interactive & non-interactive queries
+* BI support: Tableau, Microstrategy, etc.. Happy to help with improving the support.
+* Improve S3 integration: Assume role support.
+* Improve Parquet support
 
 ***Amazon***
 
