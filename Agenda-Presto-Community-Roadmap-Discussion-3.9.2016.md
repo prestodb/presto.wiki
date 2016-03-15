@@ -69,13 +69,13 @@ In Progress:
 
 ***Amazon***
 
-Put up sandbox because of customers’ support
-Authorization 
+* Put up sandbox because of customers’ support
+* Authorization 
 
 ***Twitter***
 
-Parquet reader improvements (e.g., filter pushdown for nested datasets)
-Support for LZO/Thrift
+* Parquet reader improvements (e.g., filter pushdown for nested datasets)
+* Support for LZO/Thrift
 
 ## Action Items
 * Create Wiki Page for Presto developers. High level roadmap and "epics" linked to github issues to make it easier to see where to get started.
