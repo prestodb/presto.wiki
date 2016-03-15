@@ -17,7 +17,7 @@
 
 ## Notes from the call
 
-****Facebook
+****Facebook****
 Features: grouping sets, aggregation,
 Additional data type support: int/small int/..,
 How to run the UDF functions that people write in hive in Presto
@@ -32,7 +32,7 @@ Use cases to run on raptor
 Make Presto more robust, stable and scalable
 Make query engine understand the physical layout of the data so that queries can run efficiently
 
-****Teradata
+****Teradata****
 In Progress:
 * Decimal
 * Kerberos
@@ -49,12 +49,12 @@ In Progress:
 * Performance
 * Security
 
-****Uber
+****Uber****
 Hive UDF
 Parquet, ORC
 Complex data types (STRUCT)
 
-****Netflix
+****Netflix****
 Better resource management & scheduling
 Workload isolation between interactive & non-interactive queries
 BI support: Tableu, Microstrategy. Happy to help with improving the support.
@@ -63,11 +63,11 @@ Role support; authorization & authentication support
 Support for Parquet format
 Facebook: improve memory usage; plugin different roles to control the resources
 
-****Amazon
+****Amazon****
 Put up sandbox because of customers’ support
 Authorization 
 
-****Twitter
+****Twitter****
 Parquet reader improvements
 Another reader than Parquet/ORC
 
