@@ -54,9 +54,11 @@ In Progress:
 
 ***Uber***
 
-Hive UDF
-Parquet, ORC
-Complex data types (STRUCT)
+* Geo Spatial Functions
+* Nested Schema Evolution for Parquet
+* New Parquet Reader
+* Projection Pushdown for Structs in Parquet
+* Upgrade to Parquet 1.8.1
 
 ***Netflix***
 
