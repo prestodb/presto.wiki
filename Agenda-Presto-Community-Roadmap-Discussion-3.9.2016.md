@@ -74,8 +74,8 @@ Authorization
 
 ***Twitter***
 
-Parquet reader improvements
-Another reader than Parquet/ORC
+Parquet reader improvements (e.g., filter pushdown for nested datasets)
+Support for LZO/Thrift
 
 ## Action Items
 * Create Wiki Page for Presto developers. High level roadmap and "epics" linked to github issues to make it easier to see where to get started.
