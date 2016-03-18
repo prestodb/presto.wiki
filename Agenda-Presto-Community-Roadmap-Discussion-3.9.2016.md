@@ -18,6 +18,7 @@
 ## Notes from the call
 
 ***Facebook***
+
 Features: 
 * grouping sets, aggregation,
 * Additional data type support: int/small int/..,
