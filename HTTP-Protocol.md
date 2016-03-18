@@ -10,4 +10,12 @@
 * If the response is an HTTP `503`, sleep 50-100ms and try again
 * Otherwise, if the response is anything other than an HTTP `200` with Content-Type `application/json`, then consider the query failed (this means something has gone wrong, for example, you might receive a `404` or `410`)
 * The document format is exactly the same for the POST response and the `nextUri` link response -- you might get `data` immediately as a response to the `POST`, or it might take many requests for a longer query
- 
+
+The top level JSON document returned is `QueryResults`. You can find the structure of this and related documents here:
+
+* [QueryResults](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/QueryResults.java)
+* [StatementStats](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/StatementStats.java)
+* [StageStats](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/StageStats.java)
+* [QueryError](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/QueryError.java)
+* [ErrorLocation](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/ErrorLocation.java)
+* [FailureInfo](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/FailureInfo.java)
