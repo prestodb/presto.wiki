@@ -18,20 +18,20 @@
 ## Notes from the call
 
 ***Facebook***
-
-Features: grouping sets, aggregation,
-Additional data type support: int/small int/..,
-How to run the UDF functions that people write in hive in Presto
-Improve performance: we don’t see gains that we expected to see vs hive.
-custom version of ORC writer — fast implementation
-Scalability issues, stability issues
-Improve resource management - clients, users,
-Implement optimization to allow to run large workloads
-Internal projects: migrate pipelines to Presto — based on Presto running internal data stores
-Materialized query tables — can view them as MVs — to speed up 
-Use cases to run on raptor
-Make Presto more robust, stable and scalable
-Make query engine understand the physical layout of the data so that queries can run efficiently
+Features: 
+* grouping sets, aggregation,
+* Additional data type support: int/small int/..,
+* How to run the UDF functions that people write in hive in Presto
+* Improve performance: we don’t see gains that we expected to see vs hive.
+* custom version of ORC writer — fast implementation
+* Scalability issues, stability issues
+* Improve resource management - clients, users,
+* Implement optimization to allow to run large workloads
+* Internal projects: migrate pipelines to Presto — based on Presto running internal data stores
+* Materialized query tables — can view them as MVs — to speed up queries
+* Use cases to run on Raptor
+* Make Presto more robust, stable and scalable
+* Make query engine understand the physical layout of the data so that queries can run efficiently
 
 ***Teradata***
 
