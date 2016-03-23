@@ -138,3 +138,4 @@ optimize(equivalence class, cost bound, requirements):
 
 * [Orca: A Modular Query Optimizer Architecture for Big Data](https://d1fto35gcfffzn.cloudfront.net/big-data/white-paper/SIGMODHAWQAdvantages.pdf)
 * [Optimization of Common Table Expressions in MPP Database Systems](http://www.vldb.org/pvldb/vol8/p1704-elhelw.pdf)
+* [Multi Query Optimization](http://www.cse.iitb.ac.in/infolab/Data/Courses/CS632/Papers/mqo-sigmod00.pdf)
