@@ -43,6 +43,12 @@
 * Complete optimized Parquet reader
 * Transactional DELETE + INSERT
 
+# Elasticsearch connector
+
+* Elasticsearch SQL support
+* Elasticsearch Join support
+* Optimized With Apache Calcite
+
 # Other connectors
 
 * MongoDB (https://github.com/prestodb/presto/pull/3337)
