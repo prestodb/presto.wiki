@@ -43,7 +43,7 @@
 * Complete optimized Parquet reader
 * Transactional DELETE + INSERT
 
-# Elasticsearch connector
+# Elasticsearch connector (https://github.com/elastic/elasticsearch-hadoop/issues/379)
 
 * Elasticsearch SQL support
 * Elasticsearch Join support
