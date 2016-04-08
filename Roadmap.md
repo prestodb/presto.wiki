@@ -48,6 +48,7 @@
 * Elasticsearch SQL support
 * Elasticsearch Join support
 * Optimized With Apache Calcite
+* Elasticsearch filer push down
 
 # Other connectors
 
