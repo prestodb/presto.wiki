@@ -1,0 +1,49 @@
+# Language features
+
+* INTERSECT (https://github.com/prestodb/presto/issues/4918)
+* EXCEPT (https://github.com/prestodb/presto/issues/4908)
+* Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
+* Non-equality OUTER joins (https://github.com/prestodb/presto/issues/3889)
+* Prepared statements (https://github.com/prestodb/presto/pull/4412)
+* Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
+* Complete DECIMAL support
+* TINYINT/SMALLINT/INTEGER (https://github.com/prestodb/presto/pull/4910, https://github.com/prestodb/presto/pull/4711)
+* FLOAT (https://github.com/prestodb/presto/issues/4942)
+* Complete GRANT/REVOKE
+* SHOW CREATE TABLE/VIEW (https://github.com/prestodb/presto/issues/4616, https://github.com/prestodb/presto/pull/3140)
+* Lambdas
+
+# Planner/optimizer
+
+* Optimizer v2 (https://github.com/prestodb/presto/wiki/New-Optimizer)
+* Local parallel (https://github.com/prestodb/presto/pull/4699)
+* Materialized query tables
+
+# Workload management
+
+* Queueing system v2 (https://github.com/prestodb/presto/issues/4742)
+
+# Scalability & Performance
+
+* Join/Group-by performance
+* Optimize coordinator<->worker protocols (https://github.com/prestodb/presto/pull/4941)
+* HTTP2
+* Rewrite intra-task exchange & output buffers
+* Structured types
+
+# Instrumentation
+
+* Pluggable event listeners
+
+# Hive connector
+
+* Kerberos support (https://github.com/prestodb/presto/pull/4867)
+* Optimized RCFile reader/writer (https://github.com/prestodb/presto/pull/2450)
+* Optimized ORC writer
+* Complete optimized Parquet reader
+* Transactional DELETE + INSERT
+
+# Other connectors
+
+* MongoDB (https://github.com/prestodb/presto/pull/3337)
+* Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)
