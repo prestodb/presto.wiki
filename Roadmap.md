@@ -1,16 +1,16 @@
 # Language features
 
-* INTERSECT (https://github.com/prestodb/presto/issues/4918)
-* EXCEPT (https://github.com/prestodb/presto/issues/4908)
-* Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
-* Non-equality OUTER joins (https://github.com/prestodb/presto/issues/3889)
-* Prepared statements (https://github.com/prestodb/presto/pull/4412)
 * Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
 * Complete DECIMAL support
 * TINYINT/SMALLINT/INTEGER (https://github.com/prestodb/presto/pull/4910, https://github.com/prestodb/presto/pull/4711)
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
+* Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
+* Non-equality OUTER joins (https://github.com/prestodb/presto/issues/3889)
+* Prepared statements (https://github.com/prestodb/presto/pull/4412)
 * Complete GRANT/REVOKE
 * SHOW CREATE TABLE/VIEW (https://github.com/prestodb/presto/issues/4616, https://github.com/prestodb/presto/pull/3140)
+* INTERSECT (https://github.com/prestodb/presto/issues/4918)
+* EXCEPT (https://github.com/prestodb/presto/issues/4908)
 * Lambdas
 
 # Planner/optimizer
