@@ -1,5 +1,5 @@
 In alphabetical order:
-* AirBnB
+* Airbnb
 * Dropbox
 * Facebook
 * FINRA
