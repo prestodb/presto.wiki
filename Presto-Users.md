@@ -11,3 +11,4 @@ In alphabetical order:
 * Netflix
 * Twitter
 * Uber
+* Wix.com
