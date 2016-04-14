@@ -9,6 +9,7 @@ In alphabetical order:
 * LinkedIn
 * NASDAQ
 * Netflix
+* Treasure Data
 * Twitter
 * Uber
 * Wix.com
