@@ -2,6 +2,10 @@
 
 * Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
 * Complete DECIMAL support
+  * https://github.com/prestodb/presto/pull/5014
+  * https://github.com/prestodb/presto/pull/5001
+  * https://github.com/prestodb/presto/pull/4969
+  * https://github.com/prestodb/presto/pull/4958
 * TINYINT/SMALLINT/INTEGER (https://github.com/prestodb/presto/pull/4910, https://github.com/prestodb/presto/pull/4711)
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
