@@ -79,4 +79,4 @@ In Progress:
 * Support for LZO/Thrift
 
 ## Action Items
-* Create Wiki Page for Presto developers. High level roadmap and "epics" linked to github issues to make it easier to see where to get started.
+* ~~Create Wiki Page for Presto developers. High level roadmap and "epics" linked to github issues to make it easier to see where to get started.~~ **DONE**: https://github.com/prestodb/presto/wiki/Roadmap
