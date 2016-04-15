@@ -27,8 +27,8 @@
 
 * Join/Group-by performance
 * Optimize coordinator<->worker protocols (https://github.com/prestodb/presto/pull/4941)
-* HTTP2
-* Rewrite intra-task exchange & output buffers
+* HTTP/2
+* Rewrite intra-task exchange & output buffers (https://github.com/prestodb/presto/pull/4699 and https://github.com/prestodb/presto/pull/5002)
 * Structured types
 
 # Instrumentation
@@ -55,3 +55,4 @@
 
 * MongoDB (https://github.com/prestodb/presto/pull/3337)
 * Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)
+* Accumulo (https://github.com/prestodb/presto/pull/5030)
