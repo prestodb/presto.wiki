@@ -1,6 +1,7 @@
 In alphabetical order:
 * AdRoll
 * Airbnb
+* Bloomberg
 * Dropbox
 * Facebook
 * FINRA
