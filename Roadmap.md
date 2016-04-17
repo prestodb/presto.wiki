@@ -26,6 +26,7 @@
 # Workload management
 
 * Queueing system v2 (https://github.com/prestodb/presto/issues/4742)
+* Spill to disk
 
 # Scalability & Performance
 
