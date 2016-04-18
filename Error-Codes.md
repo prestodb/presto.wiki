@@ -1,0 +1,1 @@
+In addition to providing named error strings, Presto maps error codes onto integers for use with APIs like JDBC's `SQLException` that require an integer.
