@@ -9,7 +9,7 @@
 * TINYINT/SMALLINT/INTEGER (https://github.com/prestodb/presto/pull/4910, https://github.com/prestodb/presto/pull/4711)
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
-* Non-equality OUTER joins (https://github.com/prestodb/presto/issues/3889)
+* Non-equality OUTER joins (https://github.com/prestodb/presto/pull/4950)
 * Prepared statements (https://github.com/prestodb/presto/pull/4412)
 * Complete GRANT/REVOKE
 * SHOW CREATE TABLE/VIEW (https://github.com/prestodb/presto/issues/4616, https://github.com/prestodb/presto/pull/3140)
