@@ -7,8 +7,8 @@ Additionally, the range `0x7F00` to `0x7FF` is reserved for private connectors. 
 <table>
 <tr><th>Connector</th><th>Error Code Range</th></tr>
 <tr><td>Hive</td><td><tt>0x0100</tt></td></tr>
-<tr><td>Base JDBC</td><td><tt>0x0101</tt></td></tr>
-<tr><td>Decoder</td><td><tt>0x0102</tt></td></tr>
-<tr><td>Kafka</td><td><tt>0x0103</tt></td></tr>
-<tr><td>Raptor</td><td><tt>0x0104</tt></td></tr>
+<tr><td>Decoder</td><td><tt>0x0101</tt></td></tr>
+<tr><td>Kafka</td><td><tt>0x0102</tt></td></tr>
+<tr><td>Raptor</td><td><tt>0x0300</tt></td></tr>
+<tr><td>Base JDBC</td><td><tt>0x0400</tt></td></tr>
 </table>
