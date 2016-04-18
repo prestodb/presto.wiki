@@ -13,3 +13,26 @@ Additionally, the range `0x7F00` to `0x7FF` is reserved for private connectors. 
 <tr><td>Raptor</td><td><tt>0x0300</tt></td></tr>
 <tr><td>Base JDBC</td><td><tt>0x0400</tt></td></tr>
 </table>
+
+The following code shows the recommended way for a connector to implement error codes. In this example, the connector is allocated range `0x1234`:
+
+```java
+public enum ExampleErrorCode
+        implements ErrorCodeSupplier
+{
+    EXAMPLE_ERROR(0),
+    ANOTHER_EXAMPLE_ERROR(1);
+
+    private final ErrorCode errorCode;
+
+    ExampleErrorCode(int code)
+    {
+        errorCode = new ErrorCode(code + 0x1234_0000, name());
+    }
+
+    @Override
+    public ErrorCode toErrorCode()
+    {
+        return errorCode;
+    }
+}
