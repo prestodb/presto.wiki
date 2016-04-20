@@ -7,6 +7,7 @@ In alphabetical order:
 * FINRA
 * GREE
 * Groupon
+* JD.com
 * LinkedIn
 * NASDAQ
 * Netflix
