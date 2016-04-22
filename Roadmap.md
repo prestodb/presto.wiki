@@ -11,7 +11,8 @@
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
 * Non-equality OUTER joins (https://github.com/prestodb/presto/pull/4950)
-* Prepared statements (https://github.com/prestodb/presto/pull/4412)
+* Prepared statements (https://github.com/prestodb/presto/issues/4338)
+  * PREPARE syntax (https://github.com/prestodb/presto/pull/4412)
 * Complete GRANT/REVOKE
 * SHOW CREATE TABLE/VIEW (https://github.com/prestodb/presto/issues/4616, https://github.com/prestodb/presto/pull/3140)
 * INTERSECT (https://github.com/prestodb/presto/issues/4918)
