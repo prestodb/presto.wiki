@@ -17,6 +17,9 @@
 * INTERSECT (https://github.com/prestodb/presto/issues/4918)
 * EXCEPT (https://github.com/prestodb/presto/issues/4908)
 * Lambdas
+* Complete ROW type support
+  * ROW literals (https://github.com/prestodb/presto/pull/5044)
+  * ROW cast (https://github.com/prestodb/presto/pull/5043)
 
 # Planner/optimizer
 
