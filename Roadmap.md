@@ -14,7 +14,8 @@
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   * PREPARE syntax (https://github.com/prestodb/presto/pull/4412)
 * Complete GRANT/REVOKE
-* SHOW CREATE TABLE/VIEW (https://github.com/prestodb/presto/issues/4616, https://github.com/prestodb/presto/pull/3140)
+* SHOW CREATE TABLE (https://github.com/prestodb/presto/issues/4616)
+* SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)
 * INTERSECT (https://github.com/prestodb/presto/issues/4918)
 * EXCEPT (https://github.com/prestodb/presto/issues/4908)
 * Lambdas
