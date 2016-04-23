@@ -2,7 +2,7 @@
 
 * Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
 * Complete DECIMAL support
-  * Raptor connector: https://github.com/prestodb/presto/pull/5089
+  * **[DONE]** ~~Raptor connector: https://github.com/prestodb/presto/pull/5089~~
   * ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions: https://github.com/prestodb/presto/pull/4958
