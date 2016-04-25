@@ -3,7 +3,7 @@
 * Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
   * Hive connector: https://github.com/prestodb/presto/pull/4781
   * TPCH connector: https://github.com/prestodb/presto/pull/5012
-  * Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5080
+  * Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105
   * JDBC connectors: https://github.com/prestodb/presto/pull/5023
 * Complete DECIMAL support
   * **[DONE]** ~~Raptor connector: https://github.com/prestodb/presto/pull/5089~~
