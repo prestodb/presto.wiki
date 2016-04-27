@@ -26,6 +26,7 @@
 * Complete ROW type support
   * ROW literals (https://github.com/prestodb/presto/pull/5044)
   * ROW cast (https://github.com/prestodb/presto/pull/5043)
+* GROUPING() (https://github.com/prestodb/presto/issues/4805)
 
 # Planner/optimizer
 
@@ -72,3 +73,5 @@
 * Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)
 * Accumulo (https://github.com/prestodb/presto/pull/5030)
 * **[DONE]** ~~Cassandra 3.0 support (https://github.com/prestodb/presto/issues/4364)~~
+* TPC-DS connector (https://github.com/prestodb/presto/issues/5131)
+  * As a prerequisite we're going to implement the TPC-DS data generator in Java
