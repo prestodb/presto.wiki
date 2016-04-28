@@ -6,7 +6,9 @@
   * **[DONE]** ~~Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105~~
   * **[DONE]** ~~JDBC connectors: https://github.com/prestodb/presto/pull/5119~~
 * Complete DECIMAL support
-  * **[DONE]** ~~Raptor connector: https://github.com/prestodb/presto/pull/5089~~
+  * Raptor connector:
+    * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
+    * https://github.com/prestodb/presto/pull/5135
   * ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions: https://github.com/prestodb/presto/pull/4958
