@@ -1,7 +1,7 @@
 # Language features
 
 * Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
-  * Hive connector: https://github.com/prestodb/presto/pull/4781
+  * **[DONE]** ~~Hive connector: https://github.com/prestodb/presto/pull/4781~~
   * TPCH connector: https://github.com/prestodb/presto/pull/5012
   * **[DONE]** ~~Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105~~
   * JDBC connectors: https://github.com/prestodb/presto/pull/5119
@@ -14,7 +14,7 @@
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
-* Non-equality OUTER joins (https://github.com/prestodb/presto/pull/4950)
+* Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   * PREPARE syntax (https://github.com/prestodb/presto/pull/4412)
 * Complete GRANT/REVOKE
@@ -25,13 +25,13 @@
 * Lambdas
 * Complete ROW type support
   * ROW literals (https://github.com/prestodb/presto/pull/5044)
-  * ROW cast (https://github.com/prestodb/presto/pull/5043)
+  * **[DONE]** ~~ROW cast (https://github.com/prestodb/presto/pull/5043)~~
 * GROUPING() (https://github.com/prestodb/presto/issues/4805)
 
 # Planner/optimizer
 
 * Optimizer v2 (https://github.com/prestodb/presto/wiki/New-Optimizer)
-* Local parallel (https://github.com/prestodb/presto/pull/4699)
+* **[DONE]** ~~Local parallel (https://github.com/prestodb/presto/pull/4699)~~
 * Materialized query tables
 
 # Workload management
