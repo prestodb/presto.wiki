@@ -61,6 +61,10 @@
 * Complete optimized Parquet reader
 * Transactional DELETE + INSERT
 
+# Jdbc connector
+
+* INSERT support (https://github.com/prestodb/presto/pull/4235)
+
 # Elasticsearch connector
 
 * Elasticsearch connector (https://github.com/elastic/elasticsearch-hadoop/issues/379)
