@@ -22,7 +22,7 @@
 * Complete GRANT/REVOKE
 * **[DONE]** ~~SHOW CREATE TABLE (https://github.com/prestodb/presto/issues/4616)~~
 * **[DONE]** ~~SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)~~
-* INTERSECT (https://github.com/prestodb/presto/issues/4918)
+* **[DONE]** ~~INTERSECT (https://github.com/prestodb/presto/issues/4918)~~
 * EXCEPT (https://github.com/prestodb/presto/issues/4908)
 * Lambdas
 * Complete ROW type support
