@@ -55,7 +55,7 @@
 
 # Hive connector
 
-* Kerberos support (https://github.com/prestodb/presto/pull/4867)
+* **[DONE]** ~~Kerberos support (https://github.com/prestodb/presto/pull/4867)~~
 * Optimized RCFile reader/writer (https://github.com/prestodb/presto/pull/2450)
 * Optimized ORC writer
 * Complete optimized Parquet reader
