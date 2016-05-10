@@ -19,14 +19,14 @@
 * Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   * PREPARE syntax (https://github.com/prestodb/presto/pull/4412)
-* Complete GRANT/REVOKE
+* **[DONE]** ~~Complete GRANT/REVOKE~~
 * **[DONE]** ~~SHOW CREATE TABLE (https://github.com/prestodb/presto/issues/4616)~~
 * **[DONE]** ~~SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)~~
 * **[DONE]** ~~INTERSECT (https://github.com/prestodb/presto/issues/4918)~~
 * EXCEPT (https://github.com/prestodb/presto/issues/4908)
 * Lambdas
 * Complete ROW type support
-  * ROW literals (https://github.com/prestodb/presto/pull/5044)
+  * **[DONE]** ~~ROW literals (https://github.com/prestodb/presto/pull/5044)~~
   * **[DONE]** ~~ROW cast (https://github.com/prestodb/presto/pull/5043)~~
 * GROUPING() (https://github.com/prestodb/presto/issues/4805)
 
@@ -34,7 +34,7 @@
 
 * Optimizer v2 (https://github.com/prestodb/presto/wiki/New-Optimizer)
 * **[DONE]** ~~Local parallel (https://github.com/prestodb/presto/pull/4699)~~
-* Materialized query tables
+* Materialized query tables (https://github.com/prestodb/presto/pull/5237)
 
 # Workload management
 
