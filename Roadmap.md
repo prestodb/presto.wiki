@@ -9,7 +9,7 @@
   * Raptor connector:
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
     * https://github.com/prestodb/presto/pull/5135
-  * ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001
+  * **[DONE]** ~~ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001~~
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions: https://github.com/prestodb/presto/pull/4958
 * TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)
