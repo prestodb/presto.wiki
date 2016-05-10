@@ -8,7 +8,7 @@
 * Complete DECIMAL support
   * Raptor connector:
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
-    * https://github.com/prestodb/presto/pull/5135
+    * https://github.com/prestodb/presto/pull/5189
   * **[DONE]** ~~ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001~~
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions
