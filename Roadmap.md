@@ -5,10 +5,10 @@
   * TPCH connector: https://github.com/prestodb/presto/pull/5012
   * **[DONE]** ~~Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105~~
   * **[DONE]** ~~JDBC connectors: https://github.com/prestodb/presto/pull/5119~~
+  * Raptor connector: https://github.com/prestodb/presto/pull/5189
 * Complete DECIMAL support
   * Raptor connector:
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
-    * https://github.com/prestodb/presto/pull/5189
   * **[DONE]** ~~ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001~~
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions
