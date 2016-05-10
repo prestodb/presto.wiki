@@ -11,7 +11,9 @@
     * https://github.com/prestodb/presto/pull/5135
   * **[DONE]** ~~ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001~~
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
-  * Coercions: https://github.com/prestodb/presto/pull/4958
+  * Coercions
+    * https://github.com/prestodb/presto/pull/5240
+    * https://github.com/prestodb/presto/pull/5241
 * TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
@@ -76,7 +78,7 @@
 # Other connectors
 
 * **[DONE]** ~~MongoDB (https://github.com/prestodb/presto/pull/3337)~~
-* Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)
+* **[DONE]** ~~Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)~~
 * Accumulo (https://github.com/prestodb/presto/pull/5030)
 * **[DONE]** ~~Cassandra 3.0 support (https://github.com/prestodb/presto/issues/4364)~~
 * TPC-DS connector (https://github.com/prestodb/presto/issues/5131)
