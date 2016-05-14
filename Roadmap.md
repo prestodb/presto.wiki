@@ -53,7 +53,7 @@
 
 # Instrumentation
 
-* Pluggable event listeners
+* Pluggable event listeners (https://github.com/prestodb/presto/issues/5254)
 
 # Hive connector
 
