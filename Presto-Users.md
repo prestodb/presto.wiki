@@ -13,6 +13,7 @@ In alphabetical order:
 * Mercado Libre
 * NASDAQ
 * Netflix
+* Shazam
 * Treasure Data
 * Trulia
 * Twitter
