@@ -14,6 +14,7 @@ In alphabetical order:
 * NASDAQ
 * Netflix
 * Treasure Data
+* Trulia
 * Twitter
 * Uber
 * Wix.com
