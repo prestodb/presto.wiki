@@ -20,7 +20,7 @@
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
 * Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
-  * PREPARE syntax (https://github.com/prestodb/presto/pull/4412)
+  * **[DONE]** ~~PREPARE syntax (https://github.com/prestodb/presto/pull/4412)~~
 * **[DONE]** ~~Complete GRANT/REVOKE~~
 * **[DONE]** ~~SHOW CREATE TABLE (https://github.com/prestodb/presto/issues/4616)~~
 * **[DONE]** ~~SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)~~
