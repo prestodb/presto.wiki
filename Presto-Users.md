@@ -1,6 +1,7 @@
 In alphabetical order:
 * AdRoll
 * Airbnb
+* Atlassian
 * Bloomberg
 * Dropbox
 * Facebook
@@ -9,6 +10,7 @@ In alphabetical order:
 * Groupon
 * JD.com
 * LinkedIn
+* Mercado Libre
 * NASDAQ
 * Netflix
 * Treasure Data
