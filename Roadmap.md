@@ -14,7 +14,7 @@
   * Coercions
     * https://github.com/prestodb/presto/pull/5240
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5241~~
-* TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)
+* **[DONE]** ~~TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)~~
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
