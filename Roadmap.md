@@ -13,7 +13,7 @@
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions
     * https://github.com/prestodb/presto/pull/5240
-    * https://github.com/prestodb/presto/pull/5241
+    * **[DONE]** ~~https://github.com/prestodb/presto/pull/5241~~
 * TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
