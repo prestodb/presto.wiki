@@ -48,7 +48,9 @@
 * Join/Group-by performance
 * Optimize coordinator<->worker protocols (https://github.com/prestodb/presto/pull/4941)
 * HTTP/2
-* Rewrite intra-task exchange & output buffers (https://github.com/prestodb/presto/pull/4699 and https://github.com/prestodb/presto/pull/5002)
+* Rewrite intra-task exchange & output buffers
+  * **[DONE]** ~~https://github.com/prestodb/presto/pull/4699~~
+  * https://github.com/prestodb/presto/pull/5002
 * Structured types
 
 # Instrumentation
