@@ -18,7 +18,7 @@
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
-* Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)
+* **[DONE]** ~~Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)~~
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   * **[DONE]** ~~PREPARE syntax (https://github.com/prestodb/presto/pull/4412)~~
 * **[DONE]** ~~Complete GRANT/REVOKE~~
