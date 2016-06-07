@@ -5,19 +5,22 @@
   * TPCH connector: https://github.com/prestodb/presto/pull/5012
   * **[DONE]** ~~Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105~~
   * **[DONE]** ~~JDBC connectors: https://github.com/prestodb/presto/pull/5119~~
-  * Raptor connector: https://github.com/prestodb/presto/pull/5189
+  * **[DONE]** ~~Raptor connector: https://github.com/prestodb/presto/pull/5189~~
 * Complete DECIMAL support
   * Raptor connector:
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
   * **[DONE]** ~~ORC predicate pushdown: https://github.com/prestodb/presto/pull/5001~~
   * TPCH connector: https://github.com/prestodb/presto/pull/4969
   * Coercions
-    * https://github.com/prestodb/presto/pull/5240
+    * **[DONE]** ~~https://github.com/prestodb/presto/pull/5240~~
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5241~~
+  * Functions: https://github.com/prestodb/presto/pull/5378
 * **[DONE]** ~~TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)~~
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
+  * First part: https://github.com/prestodb/presto/pull/5388
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
+* EXISTS (https://github.com/prestodb/presto/pull/5369)
 * **[DONE]** ~~Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)~~
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   * **[DONE]** ~~PREPARE syntax (https://github.com/prestodb/presto/pull/4412)~~
