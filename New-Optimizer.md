@@ -125,6 +125,12 @@ optimize(equivalence class, cost bound, requirements):
                     - update max bound for remaining children 
             - find additional potential matches and enqueue
 ```
+### Considerations
+- properties rules must satisfy:
+  - they need to converge. E.g., `limit(union(x)) -> limit(union(limit(x)))`. Can cause the rule to fire to infinity.
+  - they need to avoid emitting an expression that is equal to the input expression. Otherwise, the engine may loop forever.
+- pattern matching needs to be able to handle cycles and avoid considering groups that have been visited in the matching process. Otherwise, it can cause wildcard matchers to recurse forever.
+- need a way for rules to tell the engine that it should suppress invocation for other expressions. E.g., `union(union(union(x, y), z), w) -> union(x, y, z, w)` will fire for every sub-expression unnecessarily.
 
 ### Open issues
 - how to prioritize exploration candidates
