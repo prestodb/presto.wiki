@@ -140,6 +140,22 @@ optimize(equivalence class, cost bound, requirements):
 - how should enforcer rules work?
 - guaranteeing evaluation order semantics vs predicate pushdown (e.g, WHERE clause vs predicates in subquery)
 
+### Examples
+
+These are some examples from an early prototype. They are visualizations of the memo and transformation processes for simple rules. Each cluster is an equivalence class. Circles are the names of the equivalence class, and the rectangles are the expressions in the class. Arrows from expression to equivalence classes are parent-child relationships. Blue arrows indicate the result of applying a transformation rule.
+
+#### Push filter through project
+![Push filter through project](https://github.com/martint/presto/blob/optimizer-examples/examples/filter-project.png)
+
+#### Flatten nested union
+![Flatten union](https://github.com/martint/presto/blob/optimizer-examples/examples/flatten-union.png)
+
+#### Push limit through union
+![Push limit through union](https://github.com/martint/presto/blob/optimizer-examples/examples/limit-union.png)
+
+#### Order By + Limit to TopN
+![Order By + Limit to TopN](https://github.com/martint/presto/blob/optimizer-examples/examples/orderby-topn.png)
+
 ### References
 
 * [Orca: A Modular Query Optimizer Architecture for Big Data](https://d1fto35gcfffzn.cloudfront.net/big-data/white-paper/SIGMODHAWQAdvantages.pdf)
