@@ -1,5 +1,7 @@
 (a place to jot down notes about the new plan representation & optimizer)
 
+Work in progress being tracked under https://github.com/martint/presto/tree/optimizer
+
 - Query plan is modeled as a "program" using intermediate representation comprised by function calls and assignments. The logical type of each expression is some form of relation/collection/stream-of-rows.
 - For each relational expression, we can derive:
     - Logical properties such as predicate, uniqueness, type (schema), functional dependencies between fields.
