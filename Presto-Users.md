@@ -10,7 +10,7 @@ In alphabetical order:
 * Groupon
 * JD.com
 * LinkedIn
-* Mercado Libre
+* [Mercado Libre](http://www.mercadolibre.com/)
 * NASDAQ
 * Netflix
 * Shazam
