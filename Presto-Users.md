@@ -15,8 +15,8 @@ In alphabetical order:
 * [Mercado Libre](http://www.mercadolibre.com/)
 * NASDAQ
 * Netflix
-* Slack
 * Shazam
+* Slack
 * Treasure Data
 * Trulia
 * Twitter
