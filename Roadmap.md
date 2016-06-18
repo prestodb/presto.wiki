@@ -34,6 +34,7 @@
   * **[DONE]** ~~ROW literals (https://github.com/prestodb/presto/pull/5044)~~
   * **[DONE]** ~~ROW cast (https://github.com/prestodb/presto/pull/5043)~~
 * GROUPING() (https://github.com/prestodb/presto/issues/4805)
+  * Implementation: https://github.com/prestodb/presto/pull/5465
 
 # Planner/optimizer
 
