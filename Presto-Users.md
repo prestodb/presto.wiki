@@ -4,6 +4,7 @@ In alphabetical order:
 * Alibaba
 * Atlassian
 * Bloomberg
+* Cuebiq.com
 * Dropbox
 * Facebook
 * FINRA
