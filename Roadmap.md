@@ -21,6 +21,7 @@
 * **[DONE]** ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
   * **[DONE]** ~~First part: https://github.com/prestodb/presto/pull/5388~~
+  * Coercions: https://github.com/prestodb/presto/pull/5492
 * CHAR https://github.com/prestodb/presto/pull/5358
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
 * EXISTS (https://github.com/prestodb/presto/pull/5369)
