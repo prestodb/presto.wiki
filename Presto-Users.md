@@ -24,4 +24,8 @@ In alphabetical order:
 * Trulia
 * Twitter
 * Uber
+* Walmart
+* Warner Brothers
 * Wix.com
+* Yahoo! Japan
+* Zuora
