@@ -71,6 +71,7 @@
 * Optimized RCFile reader/writer (https://github.com/prestodb/presto/pull/2450)
 * Optimized ORC writer
 * Complete optimized Parquet reader
+* Nested Column Pruning for Parquet reader (https://github.com/prestodb/presto/pull/5547)
 * Transactional DELETE + INSERT
 
 # Jdbc connector
