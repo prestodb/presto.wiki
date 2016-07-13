@@ -7,7 +7,7 @@
   * **[DONE]** ~~JDBC connectors: https://github.com/prestodb/presto/pull/5119~~
   * **[DONE]** ~~Raptor connector: https://github.com/prestodb/presto/pull/5189~~
   * Scalar functions and operators: https://github.com/prestodb/presto/pull/5380
-  * Aggregate functions: https://github.com/prestodb/presto/pull/5381
+  * **[DONE]** ~~Aggregate functions: https://github.com/prestodb/presto/pull/5381~~
 * Complete DECIMAL support
   * Raptor connector:
     * **[DONE]** ~~https://github.com/prestodb/presto/pull/5089~~
