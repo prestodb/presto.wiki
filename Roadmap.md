@@ -55,7 +55,7 @@
 # Scalability & Performance
 
 * **[DONE]** ~~Join/Group-by performance~~
-* Optimize coordinator<->worker protocols (https://github.com/prestodb/presto/pull/4941)
+* **[DONE]** ~~Optimize coordinator<->worker protocols (https://github.com/prestodb/presto/pull/4941)~~
 * HTTP/2
 * **[DONE]** ~~Rewrite intra-task exchange & output buffers~~
   * **[DONE]** ~~https://github.com/prestodb/presto/pull/4699~~
