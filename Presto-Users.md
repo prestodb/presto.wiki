@@ -9,6 +9,7 @@ In alphabetical order:
 * Dropbox
 * Facebook
 * FINRA
+* Freewheel
 * GREE
 * Groupon
 * JD.com
