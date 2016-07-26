@@ -15,9 +15,9 @@ In alphabetical order:
 * JD.com
 * LinkedIn
 * Looker
+* Mafengwo.cn
 * Marin Software
 * [Mercado Libre](http://www.mercadolibre.com/)
-* Mafengwo.cn
 * NASDAQ
 * Netflix
 * Pinterest
