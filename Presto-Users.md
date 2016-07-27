@@ -27,6 +27,7 @@ In alphabetical order:
 * Trulia
 * Twitter
 * Uber
+* [VIP.COM](http://VIP.COM) 
 * Walmart
 * Warner Brothers
 * Wix.com
