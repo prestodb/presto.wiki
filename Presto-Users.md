@@ -22,6 +22,7 @@ In alphabetical order:
 * Netflix
 * Pinterest
 * Shazam
+* Shopify
 * Slack
 * Treasure Data
 * Trulia
