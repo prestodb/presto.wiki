@@ -12,6 +12,7 @@ In alphabetical order:
 * Freewheel
 * GREE
 * Groupon
+* Jampp
 * JD.com
 * LinkedIn
 * Looker
