@@ -4,6 +4,7 @@ In alphabetical order:
 * Alibaba
 * Atlassian
 * Bloomberg
+* Cogo Labs
 * Comcast
 * Cuebiq.com
 * Dropbox
@@ -14,6 +15,7 @@ In alphabetical order:
 * Groupon
 * Jampp
 * JD.com
+* Kanmu
 * LinkedIn
 * Looker
 * Mafengwo.cn
@@ -21,6 +23,7 @@ In alphabetical order:
 * [Mercado Libre](http://www.mercadolibre.com/)
 * NASDAQ
 * Netflix
+* OpenSpan
 * Pinterest
 * Shazam
 * Shopify
