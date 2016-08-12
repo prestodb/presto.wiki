@@ -21,10 +21,10 @@
 *  ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
 * FLOAT (https://github.com/prestodb/presto/issues/4942)
   *  ~~First part: https://github.com/prestodb/presto/pull/5388~~
-  * Coercions: https://github.com/prestodb/presto/pull/5492
-* CHAR https://github.com/prestodb/presto/pull/5358
+  *  ~~Coercions: https://github.com/prestodb/presto/pull/5492~~
+* CHAR https://github.com/prestodb/presto/pull/5799
 * Correlated subqueries (https://github.com/prestodb/presto/issues/4017)
-* EXISTS (https://github.com/prestodb/presto/pull/5369)
+*  ~~EXISTS (https://github.com/prestodb/presto/pull/5369)~~
 *  ~~Non-equality OUTER joins (https://github.com/prestodb/presto/pull/5088)~~
 * Prepared statements (https://github.com/prestodb/presto/issues/4338)
   *  ~~PREPARE syntax (https://github.com/prestodb/presto/pull/4412)~~
@@ -32,7 +32,7 @@
 *  ~~SHOW CREATE TABLE (https://github.com/prestodb/presto/issues/4616)~~
 *  ~~SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)~~
 *  ~~INTERSECT (https://github.com/prestodb/presto/issues/4918)~~
-* EXCEPT (https://github.com/prestodb/presto/issues/4908)
+*  ~~EXCEPT (https://github.com/prestodb/presto/issues/4908)~~
 * Lambdas
 * Complete ROW type support
   *  ~~ROW literals (https://github.com/prestodb/presto/pull/5044)~~
@@ -74,7 +74,7 @@
 * Optimized ORC writer
 * Complete optimized Parquet reader
 * Nested Column Pruning for Parquet reader (https://github.com/prestodb/presto/pull/5547)
-* Transactional DELETE + INSERT
+* Transactional DELETE + INSERT (https://github.com/prestodb/presto/pull/5818)
 
 # Jdbc connector
 
