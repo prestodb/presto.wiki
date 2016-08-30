@@ -65,7 +65,7 @@
 
 # Instrumentation
 
-* Pluggable event listeners (https://github.com/prestodb/presto/issues/5254)
+* ~~Pluggable event listeners (https://github.com/prestodb/presto/issues/5254)~~
 
 # Hive connector
 
@@ -78,7 +78,7 @@
 
 # Jdbc connector
 
-* INSERT support (https://github.com/prestodb/presto/pull/4235)
+* ~~INSERT support (https://github.com/prestodb/presto/pull/4235)~~
 
 # Elasticsearch connector
 
