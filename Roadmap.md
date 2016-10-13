@@ -33,10 +33,11 @@
 *  ~~SHOW CREATE VIEW (https://github.com/prestodb/presto/pull/3140)~~
 *  ~~INTERSECT (https://github.com/prestodb/presto/issues/4918)~~
 *  ~~EXCEPT (https://github.com/prestodb/presto/issues/4908)~~
-* Lambdas
+* Lambda expressions (https://github.com/prestodb/presto/pull/6198)
 * Complete ROW type support
   *  ~~ROW literals (https://github.com/prestodb/presto/pull/5044)~~
   *  ~~ROW cast (https://github.com/prestodb/presto/pull/5043)~~
+  *  ROW types in IN expressions (https://github.com/prestodb/presto/pull/5323)
 * GROUPING() (https://github.com/prestodb/presto/issues/4805)
   * Implementation: https://github.com/prestodb/presto/pull/5465
 * GeoSpatial functions support (https://github.com/prestodb/presto/pull/5435)
@@ -45,7 +46,7 @@
 # Planner/optimizer
 
 * Optimizer v2 (https://github.com/prestodb/presto/wiki/New-Optimizer)
-*  ~~Local parallel (https://github.com/prestodb/presto/pull/4699)~~
+*  ~~Intra-node parallelism (https://github.com/prestodb/presto/pull/4699)~~
 * Materialized query tables (https://github.com/prestodb/presto/pull/5237)
 
 # Workload management
@@ -61,7 +62,7 @@
 *  ~~Rewrite intra-task exchange & output buffers~~
   *  ~~https://github.com/prestodb/presto/pull/4699~~
   *  ~~https://github.com/prestodb/presto/pull/5002~~
-* Structured types
+* Structured types performance
 
 # Instrumentation
 
