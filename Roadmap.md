@@ -71,7 +71,8 @@
 # Hive connector
 
 *  ~~Kerberos support (https://github.com/prestodb/presto/pull/4867)~~
-* Optimized RCFile reader/writer (https://github.com/prestodb/presto/pull/2450)
+* ~~Optimized RCFile reader (https://github.com/prestodb/presto/pull/2450)~~
+* Optimized RCFile writer (https://github.com/prestodb/presto/pull/6029)
 * Optimized ORC writer
 * Complete optimized Parquet reader
 * Nested Column Pruning for Parquet reader (https://github.com/prestodb/presto/pull/5547)
