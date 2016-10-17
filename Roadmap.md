@@ -96,6 +96,6 @@
 *  ~~Persistent history in JMX connector (https://github.com/prestodb/presto/pull/4440)~~
 * ~~Accumulo (https://github.com/prestodb/presto/pull/5030)~~
 *  ~~Cassandra 3.0 support (https://github.com/prestodb/presto/issues/4364)~~
-* TPC-DS connector (https://github.com/prestodb/presto/issues/5131)
-  * As a prerequisite we're going to implement the TPC-DS data generator in Java
+* TPC-DS connector [issue](https://github.com/prestodb/presto/issues/5131); [pending PR](https://github.com/prestodb/presto/pull/6374)
+  * As a prerequisite we're going to implement the TPC-DS data generator in Java. DONE -> [Teradata/tpcds](https://github.com/Teradata/tpcds)
 * HBase 1.x support (https://github.com/prestodb/presto/issues/6010)
