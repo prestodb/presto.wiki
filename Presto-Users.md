@@ -28,6 +28,8 @@ In alphabetical order:
 * Shazam
 * Shopify
 * Slack
+* SmartNews
+* Supership
 * Treasure Data
 * Trulia
 * Twitter
