@@ -2,6 +2,7 @@ In alphabetical order:
 * AdRoll
 * Airbnb
 * Alibaba
+* Amazon
 * Atlassian
 * Bloomberg
 * Cogo Labs
@@ -26,6 +27,7 @@ In alphabetical order:
 * Netflix
 * OpenSpan
 * Pinterest
+* Qubole
 * Shazam
 * Shopify
 * Slack
