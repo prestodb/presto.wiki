@@ -14,7 +14,13 @@
 * `SET SESSION` statements 
  * Will return an `updateType` (top-level key of the returned JSON) of "SET SESSION", and a single "true" in the data list
  * Will return the key-value pair in the header `X-Presto-Set-Session` in the format `key=value`
+ * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
 * Statements submitted following `SET SESSION` statements should include any key-value pairs (returned by the servers `X-Presto-Set-Session`) in the header `X-Presto-Session`. Multiple pairs can be comma-separated and included in a single header.
+* `RESET SESSION` statements
+ * Will return an `updateType` (top-level key of the returned JSON) of "RESET SESSION", and a single "true" in the data list
+ * Will return the session key in the header `X-Presto-Clear-Session`
+ * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
+* Statements submitted following `RESET SESSION` statements should no longer include any key-value pairs previously added by SET SESSION statements.
 
 The top level JSON document returned is `QueryResults`. You can find the structure of this and related documents here:
 
