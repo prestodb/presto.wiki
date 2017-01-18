@@ -21,6 +21,7 @@
  * Will return the session key in the header `X-Presto-Clear-Session`
  * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
 * Statements submitted following `RESET SESSION` statements should no longer include any key-value pairs previously added by SET SESSION statements.
+* Cancel a running query with a `DELETE` to `/v1/query/<query-id>`
 
 The top level JSON document returned is `QueryResults`. You can find the structure of this and related documents here:
 
@@ -31,4 +32,3 @@ The top level JSON document returned is `QueryResults`. You can find the structu
 * [ErrorLocation](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/ErrorLocation.java)
 * [FailureInfo](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/FailureInfo.java)
 * [PrestoHeaders](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/PrestoHeaders.java)
-
