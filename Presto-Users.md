@@ -13,6 +13,7 @@ In alphabetical order:
 * Facebook
 * FINRA
 * Freewheel
+* Grab
 * GREE
 * Groupon
 * Jampp
