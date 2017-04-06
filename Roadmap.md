@@ -1,13 +1,6 @@
 # Language features
 
-* Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)
-  *  ~~Hive connector: https://github.com/prestodb/presto/pull/4781~~
-  *  ~~TPCH connector: https://github.com/prestodb/presto/pull/5012~~
-  *  ~~Redis and Kafka connectors: https://github.com/prestodb/presto/pull/5105~~
-  *  ~~JDBC connectors: https://github.com/prestodb/presto/pull/5119~~
-  *  ~~Raptor connector: https://github.com/prestodb/presto/pull/5189~~
-  * Scalar functions and operators: https://github.com/prestodb/presto/pull/5380
-  *  ~~Aggregate functions: https://github.com/prestodb/presto/pull/5381~~
+* ~~Complete VARCHAR(x) support (https://github.com/prestodb/presto/issues/4813)~~
 * Complete DECIMAL support
   * Raptor connector:
     *  ~~https://github.com/prestodb/presto/pull/5089~~
@@ -19,9 +12,7 @@
   * Functions: https://github.com/prestodb/presto/pull/5378
 *  ~~TINYINT/SMALLINT (https://github.com/prestodb/presto/pull/4910)~~
 *  ~~INTEGER (https://github.com/prestodb/presto/pull/4711)~~
-* FLOAT (https://github.com/prestodb/presto/issues/4942)
-  *  ~~First part: https://github.com/prestodb/presto/pull/5388~~
-  *  ~~Coercions: https://github.com/prestodb/presto/pull/5492~~
+* ~~FLOAT (https://github.com/prestodb/presto/issues/4942)~~
 * CHAR https://github.com/prestodb/presto/pull/5799
 *  ~~Correlated subqueries (https://github.com/prestodb/presto/issues/4017)~~
 *  ~~EXISTS (https://github.com/prestodb/presto/pull/5369)~~
