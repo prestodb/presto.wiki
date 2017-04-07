@@ -90,7 +90,7 @@ _Also Vaughn indicated FB is working on concrete plans for increasing PR through
 
 ### **1. Functionality delivered in the past year**
 
-_*some may not be yet merged upstream by it is already shipped in the Teradata distro (www.teradata.com/presto)_
+_*some may not be yet merged upstream but they are already shipped in the Teradata distro (www.teradata.com/presto)_
 
 Connectors
 * Cassandra (major improvements)
