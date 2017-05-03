@@ -12,6 +12,7 @@ Additionally, the range `0x7F00` to `0x7FFF` is reserved for private connectors.
 <tr><td>Accumulo</td><td><tt>0x0103</tt></td></tr>
 <tr><td>Cassandra</td><td><tt>0x0104</tt></td></tr>
 <tr><td>Raptor</td><td><tt>0x0300</tt></td></tr>
+<tr><td>Raptor</td><td><tt>0x0301</tt></td></tr>
 <tr><td>Base JDBC</td><td><tt>0x0400</tt></td></tr>
 <tr><td>Atop</td><td><tt>0x0500</tt></td></tr>
 <tr><td>Local File</td><td><tt>0x0501</tt></td></tr>
