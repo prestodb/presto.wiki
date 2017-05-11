@@ -14,6 +14,7 @@ In alphabetical order:
 * FINRA
 * Freewheel
 * [Grab](https://www.grab.com)
+* Glassdoor
 * GREE
 * Groupon
 * Jampp
