@@ -5,6 +5,7 @@ In alphabetical order:
 * Amazon
 * Atlassian
 * Bloomberg
+* [Checkr](https://www.checkr.com)
 * Cogo Labs
 * Comcast
 * Cuebiq.com
