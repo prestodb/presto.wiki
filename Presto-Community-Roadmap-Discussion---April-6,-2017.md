@@ -1,4 +1,4 @@
-**Attendance:** Facebook, Teradata, Twitter, Jet, Walmart, Netflix, Bloomberg, Turbine/WB & others (please add your company name here!)
+**Attendance:** Facebook, Teradata, Twitter, Jet, Walmart, Netflix, Bloomberg, Turbine/WB,Innominds & others (please add your company name here!)
 
 ## **Facebook (Martin Traverso)** 
 ### **1. Overview of what's new in Presto**
