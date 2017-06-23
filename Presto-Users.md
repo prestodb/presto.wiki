@@ -32,7 +32,7 @@ In alphabetical order:
 * Pinterest
 * Qubole
 * Shazam
-* Shopify
+* [Shopify](https://engineering.shopify.com/)
 * Slack
 * SmartNews
 * Supership
