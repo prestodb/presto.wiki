@@ -47,4 +47,4 @@ In alphabetical order:
 * Wix.com
 * Yahoo! Japan
 * Zuora
-* Zalando
+* [Zalando](https://jobs.zalando.com/tech/)
