@@ -46,6 +46,5 @@ In alphabetical order:
 * Warner Brothers
 * Wix.com
 * Yahoo! Japan
-* [Zalando](https://jobs.zalando.com/tech/)
 * Zuora
 
