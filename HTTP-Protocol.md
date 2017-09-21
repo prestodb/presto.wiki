@@ -12,14 +12,14 @@
 * Otherwise, if the response is anything other than an HTTP `200` with Content-Type `application/json`, then consider the query failed (this means something has gone wrong, for example, you might receive a `404` or `410`)
 * The document format is exactly the same for the POST response and the `nextUri` link response -- you might get `data` immediately as a response to the `POST`, or it might take many requests for a longer query
 * `SET SESSION` statements 
- * Will return an `updateType` (top-level key of the returned JSON) of "SET SESSION", and a single "true" in the data list
- * Will return the key-value pair in the header `X-Presto-Set-Session` in the format `key=value`
- * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
+   * Will return an `updateType` (top-level key of the returned JSON) of "SET SESSION", and a single "true" in the data list
+   * Will return the key-value pair in the header `X-Presto-Set-Session` in the format `key=value`
+   * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
 * Statements submitted following `SET SESSION` statements should include any key-value pairs (returned by the servers `X-Presto-Set-Session`) in the header `X-Presto-Session`. Multiple pairs can be comma-separated and included in a single header.
 * `RESET SESSION` statements
- * Will return an `updateType` (top-level key of the returned JSON) of "RESET SESSION", and a single "true" in the data list
- * Will return the session key in the header `X-Presto-Clear-Session`
- * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
+    * Will return an `updateType` (top-level key of the returned JSON) of "RESET SESSION", and a single "true" in the data list
+   * Will return the session key in the header `X-Presto-Clear-Session`
+   * The `updateType` and header may exist in the first response, or a subsequent response from a `nextUri`
 * Statements submitted following `RESET SESSION` statements should no longer include any key-value pairs previously added by SET SESSION statements.
 * Cancel a running query with a `DELETE` to `/v1/query/<query-id>`
 
