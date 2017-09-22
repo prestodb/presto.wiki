@@ -6,10 +6,6 @@ This is useful because the plan is the interface between the planner, the optimi
 
 The information would be better located in comments in the nodes' source files.
 
-# Status
-
-Woefully incomplete.  Entries which Alan Post thought were complete have a checkmark.
-
 # Common fields
 
 *   PlanNodeId id
