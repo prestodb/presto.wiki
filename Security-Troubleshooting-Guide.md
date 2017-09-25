@@ -2,7 +2,6 @@
 ## How to use this document
 This document details common issues with setting up SSL and Kerberos or LDAP. Follow the steps below to try to diagnose your issue.
 The best way to debug issues is to be able to change configuration to verify what parts are correct. However, if you have read-only access to a cluster, or cannot restart Presto, follow as many of the steps below as you can.
-For older versions of the Presto documentation, consult the following page: http://teradata.github.io/presto/docs/current/versions.html.
 If you cannot figure out the issue with the guide, please include the following when asking for assistance on issues related to Kerberos/LDAP or SSL:
 * The Presto configuration files
 * The output from all of the steps in this guide (anonymized if necessary)
