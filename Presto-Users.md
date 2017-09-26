@@ -24,6 +24,7 @@ In alphabetical order:
 * Kanmu
 * LinkedIn
 * Looker
+* [Lyft](https://eng.lyft.com/)
 * Mafengwo.cn
 * Marin Software
 * [Mercado Libre](http://www.mercadolibre.com/)
