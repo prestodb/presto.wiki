@@ -48,4 +48,5 @@ In alphabetical order:
 * Wix.com
 * Yahoo! Japan
 * Zuora
+*[ele](https://www.ele.me/home/)
 
