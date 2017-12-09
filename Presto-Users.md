@@ -49,4 +49,4 @@ In alphabetical order:
 * Yahoo! Japan
 * Zuora
 * [ele](https://www.ele.me/home/)
-
+* [LINE](https://linecorp.com)
