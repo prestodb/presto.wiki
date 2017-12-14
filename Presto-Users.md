@@ -22,6 +22,7 @@ In alphabetical order:
 * Jampp
 * JD.com
 * Kanmu
+* [LINE](https://linecorp.com)
 * LinkedIn
 * Looker
 * [Lyft](https://eng.lyft.com/)
@@ -49,5 +50,4 @@ In alphabetical order:
 * Wix.com
 * Yahoo! Japan
 * Zuora
-* [LINE](https://linecorp.com)
 * Zomato
