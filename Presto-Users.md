@@ -32,6 +32,7 @@ In alphabetical order:
 * Netflix
 * OpenSpan
 * Pinterest
+* [Qunar](https://www.qunar.com/)
 * Qubole
 * Shazam
 * [Shopify](https://engineering.shopify.com/)
