@@ -50,3 +50,4 @@ In alphabetical order:
 * Yahoo! Japan
 * Zuora
 * [LINE](https://linecorp.com)
+* Zomato
