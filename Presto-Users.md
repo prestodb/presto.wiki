@@ -40,7 +40,7 @@ In alphabetical order:
 * Slack
 * SmartNews
 * Supership
-* Treasure Data
+* [Treasure Data](https://www.treasuredata.com/)
 * Trulia
 * Twitter
 * Uber
