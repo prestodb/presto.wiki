@@ -49,5 +49,4 @@ In alphabetical order:
 * Warner Brothers
 * Wix.com
 * Yahoo! Japan
-* Zuora
 * Zomato
