@@ -71,7 +71,7 @@ Compared to v1 protocol new fields are "dataUris" and "actions".
 
 ## Get status
 
-A client must follow `nextUri` link until it becomes unavailable. Status structure is the same as "response" structure described above. Note, that response will only contain status information and no data. Once `dataUris` filed is available the client needs to send `GET` requests to specified URLs.
+A client must follow `nextUri` link until it becomes unavailable. Status structure is the same as "response" structure described above. Note, that response will only contain status information and no data. Once `dataUris` filed is available the client needs to send `GET` requests to specified URLs. Note, that `dataUris` field might be sent several times - when new URIs become available. However, each time the list will be cumulative, so it'll contain URIs sent in previous responses. Client needs to de-duplicate them.
 When `nextUri` becomes unavailable the client must explicitly close the query by sending `DELETE` request to the last available `nextUri` link.
 
 ## Get data
