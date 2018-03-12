@@ -2,7 +2,7 @@ In addition to providing named error strings, Presto maps error codes onto integ
 
 Each connector is allocated its own 16-bit range of error codes, indicated in the table below. New allocations may be reserved by adding them to the table. In this document, a range such as `0x1234` represents `0x12340000` to `0x1234FFFF`.
 
-The range `0x00FF` is reserved for use in client drivers (such as JDBC) to return client-side errors to applications. Error codes in this range will never be returned from the server.
+The range `0x00FF` is reserved for use in clients (such as JDBC) to return client-side errors to applications. Error codes in this range will never be returned from the server.
 
 Additionally, the range `0x7F00` to `0x7FFF` is reserved for private connectors. This is useful for connectors that are private to an organization (and thus will not conflict with other private connectors in other organizations).
 
