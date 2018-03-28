@@ -253,13 +253,21 @@ foo
 
 ### JoinNode ✓
 
-<span style="color: rgb(0,51,102);">Implements either cross join or hash join.</span>
+<span style="color: rgb(0,51,102);">Implements either cross join or hash join or spatial join.</span>
 
 <span style="color: rgb(0,51,102);">For hash join, it builds up the hash table from the right child, and then streams through the rows of the left child.</span>
 
 <span style="color: rgb(0,51,102);">A "match" occurs if all the equijoin criteria match, and the filter evaluates to true.  An equijoin criterion does not match if one of the join keys are null.</span>
 
 <span style="color: rgb(0,51,102);">The outer join types produce an output row even when there is not a match, filling in the other side with nulls.</span>
+
+<span style="color: rgb(0,51,102);">For spatial join, it builds up the R-Tree from the right child, and then streams through the rows of the left child. The equijoin criterion must be empty. The filter must be made of conjuncts one of which represents a spatial relationship `ST_Contains`, `ST_Intersects` or `ST_Distance`. </span>
+
+<span style="color: rgb(0,51,102);">The arguments of the spatial function must be non-scalar expressions. One of the arguments must use symbols from left side of the join, the other from right side.</span>
+
+<span style="color: rgb(0,51,102);">Spatial relationship expressed using `ST_Distance` function must use less than or less than or equals operator to compare `ST_Distance` value with a radius. The radius must be either scalar expression or must use symbols only from the right (build) side of the join.</span>
+
+<span style="color: rgb(0,51,102);">A "match" occurs if spatial relationship holds and the remainder of the filter evaluates to true.</span>
 
 <span style="color: rgb(0,51,102);">Fields:</span>
 
