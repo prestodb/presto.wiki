@@ -85,14 +85,15 @@ Next, try querying the system connector in Presto via the Presto CLI, to determi
 First, create a CLI script to connect to your Kerberized Presto server (a sample CLI script can be found here: https://prestodb.io/docs/current/security/cli.html#presto-cli-execution).
 
 Then run the following query on that CLI:
-
+```
     select * from system.runtime.nodes;
+```
 
 If that query works, you have a problem with how Kerberos is configured for the Hive connector. See the below General Kerberos Debugging section and then skip ahead to the Hive Kerberos Debugging section. If tpch does not work, you have a problem with how Kerberos is configured for the frontend (and possibly also hidden problems with Hive Kerberos setup). See the below General Kerberos Debugging section and proceed through Frontend Kerberos Debugging.
 
 ### General Kerberos Debugging
 1. Ensure that all keytabs and keystore files are readable by the presto user (you may need to chown and/or chmod it).
-2. Ensure that all keytabs and keystore files are on all of the nodes of the cluster in the location specified by the configs, and that you can run kinit -kt as the proper principal with the keytab files. For example, if the CLI specifies the following: `--krb5-principal someuser@EXAMPLE.COM --krb5-keytab-path /home/someuser/someuser.keytab`
+2. Ensure that all keytabs and keystore files are on all of the nodes of the cluster in the location specified by the configs, and that you can run `kinit -kt` as the proper principal with the keytab files. For example, if the CLI specifies the following: `--krb5-principal someuser@EXAMPLE.COM --krb5-keytab-path /home/someuser/someuser.keytab`
 You can verify this with the following set of commands:
 ```
     $ kinit -kt /home/someuser/someuser.keytab someuser@EXAMPLE.COM
@@ -112,8 +113,8 @@ You can verify this with the following set of commands:
 ```
     telnet kdc.example.com 88
 ```
-5. Ensure that the /etc/krb5.conf file is the same on all of the nodes, and that it contains the same realm that you are using for the principals.
-6. You have either installed the Java Cryptography Extension Policy Files (https://prestodb.io/docs/current/security/server.html#java-cryptography-extension-policy-files, where <presto-version> is substituted with the version of Presto being used) or configured your /etc/krb5.conf file to use less secure keys.
+5. Ensure that the `/etc/krb5.conf` file is the same on all of the nodes, and that it contains the same realm that you are using for the principals.
+6. You have either installed the Java Cryptography Extension Policy Files (https://prestodb.io/docs/current/security/server.html#java-cryptography-extension-policy-files, where <presto-version> is substituted with the version of Presto being used) or configured your `/etc/krb5.conf` file to use less secure keys.
 7. Kerberos relies heavily on DNS resolution, so make sure that a) DNS is set up correctly for your cluster or b) your /etc/hosts file is configured properly, in the form:
 ```
 <ip address> <fqdn> <optional alias>
@@ -128,10 +129,10 @@ You can verify this with the following set of commands:
   error code is 25
 ```
 ### Frontend Kerberos Debugging
-1. Ensure that the Presto server keytab contains <service principal>/<fqdn of presto coordinator>, where service principal is the same as http.server.authentication.krb5.service-name – if you're trying to connect via JDBC, make sure that http.server.authentication.krb5.service-name is HTTP. Make sure that  http.server.authentication.krb5.service-name matches the “--krb5-remote-service-name” option on the CLI, if connecting via the CLI.
-2. Make sure your property names are correct: e.g. the keytab property name is http.server.authentication.krb5.keytab and the service name is http.server.authentication.krb5.service-name.
+1. Ensure that the Presto server keytab contains `<service principal>/<fqdn of presto coordinator>`, where service principal is the same as `http.server.authentication.krb5.service-name` – if you're trying to connect via JDBC, make sure that `http.server.authentication.krb5.service-name` is `HTTP`. Make sure that  `http.server.authentication.krb5.service-name` matches the “--krb5-remote-service-name” option on the CLI, if connecting via the CLI.
+2. Make sure your property names are correct: e.g. the keytab property name is `http.server.authentication.krb5.keytab` and the service name is `http.server.authentication.krb5.service-name`.
 3. Make sure that you are using the correct keytab file to match the latest service principal name. The proper keytab file for a service principal may change if you generate a keytab file with a random key.
-So, to do this, kinit as the client user (in this case, prestoclient) and then try kvno with the Presto service principal (in this case, HTTP/presto-master-node). This checks if you can get a service ticket. The commands will look something like the following:
+So, to do this, `kinit` as the client user (in this case, prestoclient) and then try `kvno` with the Presto service principal (in this case, `HTTP/presto-master-node`). This checks if you can get a service ticket. The commands will look something like the following:
 ```
     presto-master-node:/etc/presto # kinit -kt /etc/security/keytabs/prestoclient.keytab prestoclient
     presto-master-node:/etc/presto # kvno HTTP/presto-master-node
