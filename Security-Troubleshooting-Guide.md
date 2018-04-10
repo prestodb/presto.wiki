@@ -156,8 +156,15 @@ So, to do this, kinit as the client user (in this case, prestoclient) and then t
 You should use the second keytab file (http.keytab) in config.properties for the server, because the kvno is 5, matching the output from the kvno command.
 
 ### Hive Kerberos Debugging
-Ensure that each hive-related keytab specifies the same principal as in the config file. e.g. hive.metastore.presto.principal should match hive.metastore.presto.keytab, hive.hdfs.presto.principal should match hive.hdfs.presto.keytab, etc.. Then, verify that the keytab file can successfully be used to obtain a ticket for that principal (see the General Kerberos Debugging section on how to do that).
+Ensure that each hive-related keytab specifies the same principal as in the config file. 
+
+e.g. hive.metastore.presto.principal should match hive.metastore.presto.keytab, 
+hive.hdfs.presto.principal should match hive.hdfs.presto.keytab, etc.. 
+
+Then, verify that the keytab file can successfully be used to obtain a ticket for that principal (see the General Kerberos Debugging section on how to do that).
+
  In Presto versions > 157-t, it is possible to use the _HOST keyword in the config file -- e.g., hive.metastore.presto.principal=hive/_HOST@REALM
+
 In Presto versions <= 157-t,  it's necessary to specify a different config file on each node, if your principals contain hostnames, each with the proper host for the principal (e.g. hive.metastore.presto.principal=hive/node-1@REALM on node-1, hive.metastore.presto.principal=hive/node-2@REALM on node-2)
 
 ## Troubleshooting LDAP issues
