@@ -415,7 +415,9 @@ Fields:
 
 ### ApplyNode
 
-foo
+Invokes an anonymous function whose body is the subquery. Contains an input relation as its left child, a subquery relation as its right child and a parameter (correlation) map.
+
+see https://docs.google.com/document/d/18HN7peS2eR8lZsErqcmnoWyMEPb6p4OQeidH1JP_EkA/edit#
 
 ### AssignUniqueId
 
