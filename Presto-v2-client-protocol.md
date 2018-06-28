@@ -1,6 +1,10 @@
+# WARNING! THIS IS A DRAFT.
+
+This is a draft proposal and will change without notice. Do not implement clients against this protocol. Continue to use the [v1 protocol](https://github.com/prestodb/presto/wiki/HTTP-Protocol).
+
 # Key differences between v1 (current) and v2 (new) client protocols:
 * Control information, like properties, prepared statements, etc is now passed as part of json request. Previously it was passed in http headers which imposed size limits.
-* Query stats and data are now coming through different endpoints, possibly on differetn nodes (see next point). Previously, they were part of the same json response sent from a coordinator.
+* Query stats and data are now coming through different endpoints, possibly on different nodes (see next point). Previously, they were part of the same json response sent from a coordinator.
 * Data download is now done from worker(s). As opposed to going through the coordinator.
 * Data download can be done in parallel. Previously there was only one download channel which is client talking to coordinator. New protocol supports download from several endpoints on different workers.
 * New protocol supports message types other than json for creating queries and downloading data. Current implementation supports only json though.
