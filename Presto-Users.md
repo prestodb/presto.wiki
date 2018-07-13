@@ -35,6 +35,7 @@ In alphabetical order:
 * Pinterest
 * [Qunar](https://www.qunar.com/)
 * Qubole
+* Schibsted
 * Shazam
 * [Shopify](https://engineering.shopify.com/)
 * Slack
