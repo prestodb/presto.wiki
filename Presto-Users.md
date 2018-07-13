@@ -13,6 +13,7 @@ In alphabetical order:
 * Cuebiq.com
 * Dropbox
 * [ELE.COM](https://www.ele.me) 
+* Eventbrite
 * Facebook
 * FINRA
 * Freewheel
@@ -43,6 +44,7 @@ In alphabetical order:
 * SmartNews
 * Supership
 * [Treasure Data](https://www.treasuredata.com/)
+* Tivo
 * Trulia
 * Twitter
 * Uber
