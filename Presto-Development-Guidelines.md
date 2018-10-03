@@ -6,3 +6,9 @@
 * Correctness is of utmost importance. Users depend on Presto returning correct results.
 * Stability and maintainability of the code over the long term is generally more important than adding features in the short term. While Presto is complex software and already has many features, we have much more work left to do. Keeping the architecture and code clean allows us to continue iterating and run the system successfully in production. Compromising this may allow us to move faster in the short term, but it will hurt us in the long term.
 * Do things the simple way when possible. Only make it complicated when benchmarks or other data show that it is necessary.
+
+# Development
+
+* Presto follows modern Java best practices as described in the excellent book [Effective Java](https://www.amazon.com/dp/0134685997). Every developer should read that book.
+* Many parts of Presto, especially in the execution engine, are highly concurrent. We strongly recommend reading [Java Concurrency in Practice](https://www.amazon.com/dp/0321349601).
+* Use Guava [immutable collections](https://github.com/google/guava/wiki/ImmutableCollectionsExplained) in preference to mutable collections.
