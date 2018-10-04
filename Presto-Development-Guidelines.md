@@ -12,8 +12,12 @@
 * Presto follows modern Java best practices as described in the excellent book [Effective Java](https://www.amazon.com/dp/0134685997). Every developer should read that book.
 * There are many things to consider when writing code that is readable and maintainable. Rather than attempting to list and explain all of them here, we will defer to the book [Clean Code](https://www.amazon.com/dp/0132350882).
 * Many parts of Presto, especially in the execution engine, are highly concurrent. We strongly recommend reading [Java Concurrency in Practice](https://www.amazon.com/dp/0321349601).
-* Use Guava [immutable collections](https://github.com/google/guava/wiki/ImmutableCollectionsExplained) in preference to mutable collections.
 
 # Development
 
-* Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder. 
+* Use Guava [immutable collections](https://github.com/google/guava/wiki/ImmutableCollectionsExplained) in preference to mutable collections.
+* Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder.
+
+# Formatting
+
+* Format code using the [formatter rules](https://github.com/airlift/codestyle).
