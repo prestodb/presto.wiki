@@ -16,4 +16,4 @@
 
 # Development
 
-* Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder. 
+* Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder. 
