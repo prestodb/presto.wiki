@@ -21,3 +21,5 @@
 # Formatting
 
 * Format code using the [formatter rules](https://github.com/airlift/codestyle).
+* Avoid abbreviations or acronyms in names, as these generally make code harder to read. For example, use `executorService` or simply `executor` rather than `execSvc`. There are a few exceptions to this, such as `stats` vs `statistics`.
+* Common acronyms in names should should be capitalized as if they are words, rather writing them in uppercase. For example, write `HttpClient` or `SqlParser`, not `HTTPClient` or `SQLParser`. This improves readability, especially when multiple acronyms are used together. For example, consider `HttpSqlDriver` vs `HTTPSQLDriver`,
