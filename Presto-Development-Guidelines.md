@@ -10,7 +10,7 @@
 # Required Reading
 
 * Presto follows modern Java best practices as described in the excellent book [Effective Java](https://www.amazon.com/dp/0134685997) (EJ). Every developer should read this book. Note that when the book mentions "use X judiciously", that generally means do not use it in Presto. (Feel free to skip the section on Java serialization, as this is not used in Presto.)
-* There are many things to consider when writing code that is readable and maintainable. Rather than attempting to list and explain all of them here with the rationale, we will defer to the book [Clean Code](https://www.amazon.com/dp/0132350882) (CC).
+* There are many things to consider when writing code that is readable and maintainable. Rather than attempting to list and explain all of them here with the rationale, we will defer to the book [Clean Code](https://www.amazon.com/dp/0132350882).
 * Many parts of Presto, especially in the execution engine, are highly concurrent. We strongly recommend reading [Java Concurrency in Practice](https://www.amazon.com/dp/0321349601) (JCIP).
 
 # Development
@@ -19,11 +19,11 @@
 * As in accordance *EJ* and *JCIP*, favor immutable data structures where possible. In particular, use Guava [immutable collections](https://github.com/google/guava/wiki/ImmutableCollectionsExplained) in preference to mutable collections.
 * Use the utility classes in Guava, rather than Apache Commons (which we generally do not use in Presto). Many Guava utilities are now built into Java and should be used in preference to Guava.
 * Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder.
-* Document things that are surprising or unexpected, or that have non-obvious design choices. See *CC*.
+* Document things that are surprising or unexpected, or that have non-obvious design choices. See *Clean Code* chapter 4.
 
 # Formatting
 
 * Format code using the [formatter rules](https://github.com/airlift/codestyle). Note that the formatter does not cover everything. Follow the code style of the surrounding code. It should be uniform and look like it was written by one person.
 * Parameter lists are often too long to be readable on a single line. When wrapping parameters, put each one on a separate line. Otherwise, keep them all on the same line. This applies to both declarations and call sites.
-* Avoid abbreviations or acronyms in names. These generally make code harder to read as they are both technical domain specific and language specific. For example, use `executorService` or simply `executor` rather than `execSvc`. There are a few exceptions to this, such as `stats` vs `statistics`. Use the most concise name that represents the concept.
+* Avoid abbreviations or acronyms in names. These generally make code harder to read as they are both technical domain specific and language specific. For example, use `executorService` or simply `executor` rather than `execSvc`. There are a few exceptions to this, such as `stats` vs `statistics`. Use the most concise name that represents the concept. See *Clean Code* chapter 2.
 * Common acronyms in names should should be capitalized as if they are words, rather writing them in uppercase. For example, write `HttpClient` or `SqlParser`, not `HTTPClient` or `SQLParser`. This improves readability, especially when multiple acronyms are used together. For example, consider `HttpSqlDriver` vs `HTTPSQLDriver`.
