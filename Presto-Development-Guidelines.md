@@ -1,4 +1,6 @@
- # Philosophy
+# *** DRAFT -- THIS IS A WORK IN PROGRESS ***
+
+# Philosophy
 
 * Presto is not a library. The exposed surface area is the SQL language, client protocol, JDBC driver, and SPI. The internals of Presto can and often do change drastically with release to release.
 * SQL language features are forever. Anything added to the SQL interface should be considered permanent. For example, any newly added function is likely to be used by many users across thousands of stored queries. This means that removing a feature or changing the semantics is extremely difficult. While adding a new function may seem trivial, the naming and semantics, including all edge cases, must be considered carefully.
