@@ -17,7 +17,7 @@
 
 * The Presto code base is designed to be developed in a powerful, modern Java IDE such as IntelliJ IDEA. For example, Presto uses *JCIP* annotations such as `@GuardedBy` which will be flagged by the IDE inspections when synchronization is used inconsistently.
 * In accordance with *Effective Java* and *JCIP*, favor immutable data structures where possible. In particular, prefer Guava [immutable collections](https://github.com/google/guava/wiki/ImmutableCollectionsExplained) over mutable collections.
-* Use the utility classes in Guava, rather than Apache Commons (which we generally do not use in Presto). Many Guava utilities are now built into Java and should be used in preference to Guava.
+* Prefer utility classes in Guava over Apache Commons (which we generally do not use in Presto). Prefer built-in Java utility functions over equivalent Guava utilities.
 * Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder.
 * Document things that are surprising or unexpected, or that have non-obvious design choices. See *Clean Code* chapter 4.
 
