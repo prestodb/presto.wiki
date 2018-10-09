@@ -11,7 +11,7 @@
 
 # Required Reading
 
-* Presto follows modern Java best practices as described in the excellent book [Effective Java](https://www.amazon.com/dp/0134685997). Every developer should read that book.
+* Presto follows modern Java best practices as described in the excellent book [Effective Java](https://www.amazon.com/dp/0134685997). Every developer should read this book. Note that when the book mentions "use X judiciously", that generally means do not use it in Presto. (Feel free to skip the section on Java serialization, as this is not used in Presto.)
 * There are many things to consider when writing code that is readable and maintainable. Rather than attempting to list and explain all of them here with the rationale, we will defer to the book [Clean Code](https://www.amazon.com/dp/0132350882).
 * Many parts of Presto, especially in the execution engine, are highly concurrent. We strongly recommend reading [Java Concurrency in Practice](https://www.amazon.com/dp/0321349601).
 
