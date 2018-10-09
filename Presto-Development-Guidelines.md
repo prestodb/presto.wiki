@@ -20,6 +20,7 @@
 * Prefer utility classes in Guava over Apache Commons (which we generally do not use in Presto). Prefer built-in Java utility functions over equivalent Guava utilities.
 * Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder.
 * Document things that are surprising or unexpected, or that have non-obvious design choices. See *Clean Code* chapter 4.
+* Dependency versions should be declared in the `dependencyManagement` section in the root POM. This assures consistent versioning across modules. Many common dependencies are declared in the Airbase parent base POM.
 
 # Formatting
 
@@ -27,3 +28,4 @@
 * Parameter lists are often too long to be readable on a single line. When wrapping parameters, put each one on a separate line. Otherwise, keep them all on the same line. This applies to both declarations and call sites.
 * Avoid abbreviations or acronyms in names. These generally make code harder to read as they are both technical domain specific and language specific. For example, use `executorService` or simply `executor` rather than `execSvc`. There are a few exceptions to this, such as `stats` vs `statistics`. Use the most concise name that represents the concept. See *Clean Code* chapter 2.
 * Common acronyms in names should should be capitalized as if they are words, rather writing them in uppercase. For example, write `HttpClient` or `SqlParser`, not `HTTPClient` or `SQLParser`. This improves readability, especially when multiple acronyms are used together. For example, consider `HttpSqlDriver` vs `HTTPSQLDriver`.
+* Dependencies in POMs are ordered with compile (default) scope at the top and test scope at the end. For Presto plugins, the SPI dependencies go in the middle. The SPI and test sections are delineated with a standard comment (see existing usage for examples). 
