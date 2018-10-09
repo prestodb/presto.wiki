@@ -23,7 +23,7 @@
 * When re-throwing an exception, include the original exception as the cause.
 * Document things that are surprising or unexpected, or that have non-obvious design choices. See *Clean Code* chapter 4.
 * Dependency versions should be declared in the `dependencyManagement` section in the root POM. This assures consistent versioning across modules. Many common dependencies are declared in the Airbase parent base POM.
-* Presto makes heavy use of Airlift libraries. Some common ones: `Slice`, `Duration`, `DataSize`, `Threads`, `MoreFutures`, `JsonCodec`
+* In addition to Guava, there many helpful libraries in Airlift that should be used where possible. Some common ones: `Slice`, `Duration`, `DataSize`, `Threads`, `MoreFutures`, `JsonCodec`
 * Consider AssertJ when writing new tests, as the resulting code is often easier to read. In particular, `assertThatThrownBy()` is a great way to test code that throws exceptions (in places where `@Test(expectedExceptions=...)` does not work).
 * See additional [developer notes](https://github.com/prestodb/presto#developers).
 
