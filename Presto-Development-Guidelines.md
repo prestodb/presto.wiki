@@ -20,6 +20,7 @@
 * Prefer utility classes in Guava over Apache Commons (which we generally do not use in Presto). Prefer built-in Java utility functions over equivalent Guava utilities.
 * Use `ListenableFuture` in preference to `CompletableFuture`. The former has a much simpler API and is less error prone than the latter. We previously used `CompletableFuture` everywhere after updating to Java 8, then switched back to `ListenableFuture` after encountering many bugs caused by the non-obvious design choices in the `CompletableFuture` and `CompletionStage` APIs.
 * Avoid the *log-and-throw* anti-pattern. Exceptions can be handled by logging, or they can be re-thrown, but not both. Violating this rule results in the same error being logged multiple times in subtly different ways, which clutters the logs and makes troubleshooting harder.
+* When re-throwing an exception, include the original exception as the cause.
 * Document things that are surprising or unexpected, or that have non-obvious design choices. See *Clean Code* chapter 4.
 * Dependency versions should be declared in the `dependencyManagement` section in the root POM. This assures consistent versioning across modules. Many common dependencies are declared in the Airbase parent base POM.
 * Presto makes heavy use of Airlift libraries. Some common ones: `Slice`, `Duration`, `DataSize`, `Threads`
