@@ -1,5 +1,3 @@
-# *** DRAFT -- THIS IS A WORK IN PROGRESS ***
-
 # Philosophy
 
 * Presto is not a library. The exposed surface area is the SQL language, client protocol, JDBC driver, and SPI. The internals of Presto can and often do change drastically with release to release.
