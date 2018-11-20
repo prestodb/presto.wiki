@@ -15,9 +15,19 @@
 
 ## Order of changes
 
-- Fixes
-- Optimizations
-- Additions
+- Fixes: line starts with *Fix ...*
+- Optimizations: line starts with *Improve ...*
+- Additions: line starts with *Add...*
+
+## Phrasing
+
+Use imperative present to describe change. When a change adds configuration, tell if it is a *configuration property* or a *session property*. Describe the functionality first and then the configuration entries:
+
+```
+* Add session property ``optimize-top-n-row-number`` and configuration property
+  ``optimizer.optimize-top-n-row-number`` to toggle the top N row number
+  optimization.
+```
 
 ## Formatting
 
