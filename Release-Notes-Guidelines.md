@@ -13,6 +13,12 @@
 - Resource Groups
 - SPI
 
+## Section naming
+
+Section names should end with *Changes*, e.g., *General Changes*, *SPI Changes*.
+
+For connectors, names should end with *Connector Changes*, e.g., *Hive Connector Changes*. This provides consistency as some connectors such as *Memory* would be ambiguous without saying *Connector*, thus we use the same language for all of them to avoid the need to decide if the name would be ambiguous.
+
 ## Order of changes
 
 - Fixes: line starts with *Fix ...*
