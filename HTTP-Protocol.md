@@ -25,10 +25,10 @@
 
 The top level JSON document returned is `QueryResults`. You can find the structure of this and related documents here:
 
-* [QueryResults](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/QueryResults.java)
-* [StatementStats](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/StatementStats.java)
-* [StageStats](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/StageStats.java)
-* [QueryError](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/QueryError.java)
-* [ErrorLocation](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/ErrorLocation.java)
-* [FailureInfo](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/FailureInfo.java)
-* [PrestoHeaders](https://github.com/prestodb/presto/blob/master/presto-client/src/main/java/com/facebook/presto/client/PrestoHeaders.java)
+* [QueryResults](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/QueryResults.java)
+* [StatementStats](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/StatementStats.java)
+* [StageStats](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/StageStats.java)
+* [QueryError](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/QueryError.java)
+* [ErrorLocation](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/ErrorLocation.java)
+* [FailureInfo](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/FailureInfo.java)
+* [PrestoHeaders](https://github.com/prestosql/presto/blob/master/presto-client/src/main/java/io/prestosql/client/PrestoHeaders.java)
