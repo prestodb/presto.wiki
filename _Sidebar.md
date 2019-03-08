@@ -4,7 +4,6 @@
  [Release Notes Guidelines](Release-Notes-Guidelines)	
 
 # Technical Documents
-
  [Error Codes] (Error-Codes)
 
  [Fast Decimal Type] (Fast-Decimal-Type)
