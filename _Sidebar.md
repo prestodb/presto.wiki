@@ -4,21 +4,21 @@
  [Release Notes Guidelines](Release-Notes-Guidelines)	
 
 # Technical Documents
- [Error Codes] (Error-Codes)
+ [Error Codes](Error-Codes)
 
- [Fast Decimal Type] (Fast-Decimal-Type)
+ [Fast Decimal Type](Fast-Decimal-Type)
 
- [HTTP Protocol] (HTTP-Protocol)
+ [HTTP Protocol](HTTP-Protocol)
 
- [Monitoring] (Monitoring)
+ [Monitoring](Monitoring)
 
  [Correlated Subqueries](Correlated-subqueries)	
 
- [New Optimizer] (New-Optimizer)
+ [New Optimizer](New-Optimizer)
 
  [Plan Nodes](Plan-nodes)
 
- [Presto Client Protocol v2 Draft] (Presto-v2-client-protocol)
+ [Presto Client Protocol v2 Draft](Presto-v2-client-protocol)
 
  [Presto Client Protocol v2 Requirements](Protocol-v2)
 
