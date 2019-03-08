@@ -23,3 +23,6 @@
  [Presto Client Protocol v2 Requirements](Protocol-v2)
 
 # Notes from Meetups
+ [Agenda Presto Community Roadmap Discussion 3.9.2016](Agenda-Presto-Community-Roadmap-Discussion-3.9.2016)
+
+ [Presto Community Roadmap Discussion April 6, 2017](Presto-Community-Roadmap-Discussion---April-6,-2017)
