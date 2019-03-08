@@ -1,5 +1,3 @@
-## Presto Open Source Community Roles & Responsibilities
-
 This wiki page lays out the responsibilities of the different roles that participate in the development of the Presto open source project.
 
 ### Reviewers
