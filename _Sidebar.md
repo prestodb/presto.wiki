@@ -1,7 +1,7 @@
 # Community Docs
  [Presto Open Source Community Roles & Responsibilities](Presto-Open-Source-Community-Roles-&-Responsibilities)
 
- [How to become a Presto committer?](How-to-become-a-Presto-committer%3F)
+ [How to Become a Presto Committer?](How-to-become-a-Presto-committer%3F)
 
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)	
