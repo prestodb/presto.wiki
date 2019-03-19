@@ -38,5 +38,6 @@ This pages describes some JMX counters useful to monitor an instance of Presto.
 These events were a great time to meet members of the community and share what is happening on Presto and its ecosystem.
 
 ## [Presto Summit - March 12, 2019](Presto-Summit-2019)
+## [Presto Summit - July 16, 2018](https://www.starburstdata.com/technical-blog/presto-summit-2018-recap/)
 ## [Agenda Presto Community Roadmap Discussion - March 9, 2016](Agenda-Presto-Community-Roadmap-Discussion-3.9.2016)
 ## [Presto Community Roadmap Discussion - April 6, 2017](Presto-Community-Roadmap-Discussion---April-6,-2017)
