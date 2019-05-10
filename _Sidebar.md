@@ -27,6 +27,8 @@
 
  [Presto Client Protocol v2 Requirements](Protocol-v2)
 
+ [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
+
 # Meetups/Summits
   
  [Presto Summit - March 12, 2019](Presto-Summit-2019)
