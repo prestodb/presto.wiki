@@ -1,4 +1,3 @@
-# HiveSplitSource, Bucketed Table, and Grouped Execution
 
 ## Background   
 Presto schedules splits to workers to in order to execute queries. Each connector implements a `ConnectorSplitManager`, which returns the `ConnectorSplitSource` with respect to `TableLayoutHandle` to the engine.
