@@ -62,7 +62,7 @@ HiveSplitSource has been hacked for several fixes and new features. Since we nee
 - Reduce memory usage for grouped execution.
 It might be a good time to consider overhaul it.
 
-AsyncQueue’s API is too complicated as a general data structure. The semantic of borrowAsync makes it quite tailored for loading HiveSplit purpose. We might want to consider fuse AsyncQueue and PerBucket into HiveInternalSplitQueue.
+`AsyncQueue`’s API is too complicated as a general data structure. The semantic of borrowAsync makes it quite tailored for loading HiveSplit purpose. We might want to consider fuse AsyncQueue and PerBucket into HiveInternalSplitQueue.
 
 It might be difficult to evolving based on existing code given many classes are coupled together. So I am open to have separate BucketHiveSplitSource and BucketHiveSplitLoader that only handles grouped execution case, and gradually migrate :).
 
