@@ -1,6 +1,6 @@
 
 ## Background   
-Presto schedules splits to workers to in order to execute queries. Each connector implements a `ConnectorSplitManager`, which returns the `ConnectorSplitSource` with respect to `TableLayoutHandle` to the engine.
+Presto schedules splits to workers in order to execute queries. Each connector implements a `ConnectorSplitManager`, which returns the `ConnectorSplitSource` with respect to `TableLayoutHandle` to the engine.
  
 Most connectors preload all the splits and simply return `FixedSplitSource`. `HiveSplitSource` are much more sophisticated. Unlike traditional database and storage engine, Hive table is just a simple wrapper over HDFS directory. Metastore only provides the directory for each partition. `HiveConnector` thus has to list directory and interacts with underlying file system to enumerate `HiveSplits`, as a result:
 - Preloading all splits can be too slow for interactive queries.
