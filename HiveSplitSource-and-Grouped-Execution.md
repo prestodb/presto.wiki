@@ -19,7 +19,7 @@ Loaded HiveSplits are stored in `AsyncQueue` (part of `HiveSplitSource`).
 
 ### Old Days
  
-Prior to [#9119](https://github.com/prestodb/presto/pull/9119), `AsyncQueue` provides a simple “push back” mechanism when the number of HiveSplit exceed pre-configured `maxOutstandingSplits`. The main APIs are offer and `getBatch/getBatchAsync`.
+Prior to [#9119](https://github.com/prestodb/presto/pull/9119), `AsyncQueue` provides a simple “push back” mechanism when the number of HiveSplit exceed pre-configured `maxOutstandingSplits`. The main APIs are `offer` and `getBatch/getBatchAsync`.
  
 One interesting thing to note is for bucketed table, the splits are added in a round robin fashion over buckets (instead of generating all the splits from bucket 0, then move on to bucket 1, and so on). This is to avoid scheduling block due to Presto schedule the same file to the same worker (enforced by [BucketedSplitPlacementPolicy](https://github.com/prestodb/presto/blob/8634f9cf796709dc5dc4fc5ae8d907ce5285d33f/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L250-L291), more explanations can be found in [#7031](https://github.com/prestodb/presto/pull/7031). Note the “push back” from `AsyncQueue` will be ignored in this case, result in potential unbounded memory usage of `HiveSplit`. The memory usage will be similar to preloading all HiveSplit for long-running batch queries.  
 
