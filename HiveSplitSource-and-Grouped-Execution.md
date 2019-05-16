@@ -25,18 +25,18 @@ One interesting thing to note is for bucketed table, the splits are added in a r
 
 ### InternalHiveSplit
 
-To reduce memory consumption and avoid OOM over bucketed tables, `InternalHiveSplit` was first introduced in https://github.com/prestodb/presto/pull/9119 and further improved in [#9332](https://github.com/prestodb/presto/pull/9232). We skip discuss [#9119](https://github.com/prestodb/presto/pull/9119 )as it’s used as a simple mitigation. The discussion of this PR can be found in appendix.
+To reduce memory consumption and avoid OOM over bucketed tables, `InternalHiveSplit` was first introduced in [#9119](https://github.com/prestodb/presto/pull/9119) and further improved in [#9332](https://github.com/prestodb/presto/pull/9232). We skip discuss [#9119](https://github.com/prestodb/presto/pull/9119) here as it’s used as a simple mitigation. The discussion of this PR can be found in appendix.
 
 The first idea of `InternalHiveSplit` is to serve as a “factory” for HiveSplit. Only all the `InternalHiveSplits` has to be loaded, and `HiveSplit` can be constructed upon `getSplit` is called. Specifically, we only need one `InternalHiveSplit` per file.
 
 `InternalHiveSplit` also revives “pushing back” adding more splits without blocking schedule. The idea is following:
 - AsyncQueue contains InternalHiveSplit
 - To fetch a batch of HiveSplit:
-   * We “borrow” the the first k InternalHiveSplit  from AsyncQueue
+   * We “borrow” the the first `k` InternalHiveSplit  from AsyncQueue
    * We create HiveSplit from each of the “borrowed” InternalHiveSplit. This “chopped” each of the InternalHiveSplit.
    * For InternalHiveSplit still survived after “chopping”, we return them to the end of the AsyncQueue.
 
-Here are the code doing this “borrow and chop” logic: https://github.com/prestodb/presto/blob/1ce3a0bece889a7d9a5bc5cab0d308b9120e0c21/presto-hive/src/main/java/com/facebook/presto/hive/HiveSplitSource.java#L182-L234 and https://github.com/prestodb/presto/blob/1ce3a0bece889a7d9a5bc5cab0d308b9120e0c21/presto-hive/src/main/java/com/facebook/presto/hive/util/AsyncQueue.java#L182-L208. And this is why a complicated and unintuitive (:P) borrowBatchAsync method was added to AsyncQueue.
+Here are the code doing this “borrow and chop” logic: https://github.com/prestodb/presto/blob/1ce3a0bece889a7d9a5bc5cab0d308b9120e0c21/presto-hive/src/main/java/com/facebook/presto/hive/HiveSplitSource.java#L182-L234 and https://github.com/prestodb/presto/blob/1ce3a0bece889a7d9a5bc5cab0d308b9120e0c21/presto-hive/src/main/java/com/facebook/presto/hive/util/AsyncQueue.java#L182-L208. And this is why a complicated and unintuitive (:P) `borrowBatchAsync` method was added to `AsyncQueue`.
 
 So, problem solved and Presto has been happily executing queries over Hive data, until ......
 
