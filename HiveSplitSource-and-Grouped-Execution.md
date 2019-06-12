@@ -59,6 +59,7 @@ Note each `InternalHiveSplit` takes about 1.5K - 2K memory, which could be too m
 HiveSplitSource has been hacked for several fixes and new features. Since we need to add the two following features:
 - Support rewind
 - Reduce memory usage for grouped execution.
+
 It might be a good time to consider overhaul it.
 
 `AsyncQueue`’s API is too complicated as a general data structure. The semantic of borrowAsync makes it quite tailored for loading HiveSplit purpose. We might want to consider fuse AsyncQueue and PerBucket into HiveInternalSplitQueue.
