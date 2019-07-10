@@ -50,8 +50,9 @@ A `PerBucket` interface is introduced, it has provides `offer` and `borrowAsync`
 The `PerBucket` implementation for ungrouped execution (called `allInOnce`)  simply delegates to the underlying `AsyncQueue`.
 The `PerBucket` implementation for grouped execution (called `bucketed`) maintains one `AsyncQueue` for each bucket. One note is it again doesn’t “push back” `InternalHiveSplit` from being added. Thus grouped execution over tables with many partitions and buckets will fail with `HIVE_EXCEEDED_SPLIT_BUFFERING_LIMIT`. 
 
-The reason why PerBucket cannot “push back” is because ... 
-TODO: explain more details in this part...
+The reason why `PerBucket` cannot “push back” is because split discovery is done in a per-partition fashion, while split schedule is done per bucket, as illustrated by the following figure:
+
+
 
 Note each `InternalHiveSplit` takes about 1.5K - 2K memory, which could be too much. Since now inside each bucket, we can enumerate the splits from one file to another file (instead of enumerate them in a round-robin fashion), and this opens opportunity to only store all the Hive file paths, which should take much less memory. 
 
