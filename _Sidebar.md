@@ -3,8 +3,6 @@
 
  [How to Become a Presto Committer?](How-to-become-a-Presto-committer%3F)
 
- [Roadmap](Roadmap)
-
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)	
 
