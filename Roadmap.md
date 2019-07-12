@@ -35,7 +35,7 @@ Explain why this change is necessary. What are the pain points being eliminated 
 
 This is where you can specify the success criteria.
 
-Non-goals
+### Non-goals
 
 What isn’t going to be achieved. It’s important to reduce scope and ship smaller changes faster where possible.
 
