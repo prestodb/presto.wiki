@@ -63,6 +63,6 @@ If there is uncertainty it’s important to call it out. It is possible effort s
 
 What testing for performance and correctness is required?
 
-### *impact
+### * impact
 
 Documentation, performance, API (user and internal), testing.
