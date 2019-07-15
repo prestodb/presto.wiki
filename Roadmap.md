@@ -11,7 +11,7 @@ Exchange Materialization (https://github.com/prestodb/presto/issues/12387) is a 
 
 # Work tracking
 
-PRs associated with a roadmap issue should reference the roadmap issue so that Github adds a link to the PR. It is strongly encouraged that sub-task issues or bugs also reference the roadmap so that any discussion that occurs in them can be found from the roadmap issue.
+PRs associated with a roadmap issue should reference the roadmap issue so that Github adds a link to the PR. Sub-task issues or bugs should also reference the roadmap issue so that any discussion that occurs in them can be found from the roadmap issue.
 
 # Content
 
@@ -19,7 +19,7 @@ There are no hard and fast rules as to what must be included a roadmap issue.
 
 Some of the goals of roadmap issues:
 
-* Communicate to potential collaborators what you are doing
+* Communicate to potential collaborators what is under active development
 * Solicit design feedback to avoid false starts and major changes later on
 * Allow reviewers to see the larger context behind PRs
 * Allow others to monitor progress of the project
