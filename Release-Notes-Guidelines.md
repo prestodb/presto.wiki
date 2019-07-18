@@ -30,6 +30,16 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 Use imperative present to describe change. When a change adds configuration, tell if it is a *configuration property* or a *session property*. Describe the functionality first and then the configuration entries:
 
 ```
+* Add support for grouped execution for queries with no joins or aggregations.
+  This can be enabled with the ``grouped_execution_for_eligible_table_scans``
+  session property or the
+  ``experimental.grouped-execution-for-eligible-table-scans-enabled``
+  configuration property.
+```
+
+In case the *configuration property* or the *session property* is the feature itself and not a part of a bigger feature, start with the property name and what it does.
+
+```
 * Add session property ``optimize-top-n-row-number`` and configuration property
   ``optimizer.optimize-top-n-row-number`` to toggle the top N row number
   optimization.
@@ -49,5 +59,7 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 :func:`ngrams``
 :ref:`qdigest <qdigest_type>`
 :doc:`/functions/qdigest`
+:issue:`12345`
+:pr:`12345`
 ```
 
