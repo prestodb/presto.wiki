@@ -83,9 +83,27 @@ An interesting note is both the following cases will use `FixedSourcePartitioned
 - Bucketed table join unbucketed table. In this case, remote exchange will be added to the unbucketed table side to adopt the same bucketing. 
 
 
+### SourcePartitionedScheduler
+This is used when the stage partitioning is `SOURCE_DISTRIBUTION`. In other words:
+- It doesn’t have node partitioning. 
+- It doesn’t contain partitioned remote source (replicated remote source is fine). 
+Usually, this is used for the leaf stages contains table scan over unbucketed table. 
 
+The main workflow for `SourcePartitionedScheduler#schedule` (https://github.com/prestodb/presto/blob/4e55aadca50e2b6f904fcfa444540e90c02e3383/presto-main/src/main/java/com/facebook/presto/execution/scheduler/SourcePartitionedScheduler.java#L84-L147) is as follows:
 
+- Get the splits to be scheduled (stored in `pendingSplits`). `splitSource#getNextBatch` will be called if necessary.
+- Decide the node assignments of these splits (by calling `splitPlacementPolicy#computeAssignments`). There are two different split placement policy: 
+    * `DynamicSplitPlacementPolicy`: splits are from unbucketed table. It will be assigned based on worker load and locality. 
+    * `FixedSplitPlacementPolicy` (now renamed to `BucketedSplitPlacementPolicy`): splits are from bucketed table. It will be assigned based on `NodePartitioningMap`. Note for this case, `SourcePartitionedScheduler` is actually used as a “source scheduler” of a `FixedSourcePartitionedScheduler` -- since the when `SourcePartitionedScheduler` is used as a “stage scheduler”, the stage partitioning has to be `SOURCE_DISTRIBUTION` thus the input table cannot be bucketed.
+- Create new tasks if necessary, etc. 
+    * Note this only makes a difference when `SourcePartitionedScheduler` is used as a stage scheduler rather than source scheduler.  
+    * When `SourcePartitionedScheduler` is used as a source scheduler, `newTasks` returned in `ScheduleResult` will simply be ignored.
 
+### Discussion
+
+Even before grouped execution is introduced, there are some hacks introduced, especially `FixedSourcePartitionedScheduler` can use `SourcePartitionedScheduler` as a “source scheduler”, and some of the code in `SourcePartitionedScheduler` are only useful as a stage scheduler, which is confusing. 
+
+Some latent bugs exist back to the old days, and only get fixed after amplified by grouped execution, such as https://github.com/prestodb/presto/issues/11253 
 
 
 
