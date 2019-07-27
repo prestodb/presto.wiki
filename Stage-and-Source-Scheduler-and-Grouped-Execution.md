@@ -106,7 +106,13 @@ Even before grouped execution is introduced, there are some hacks introduced, es
 Some latent bugs exist back to the old days, and only get fixed after amplified by grouped execution, such as https://github.com/prestodb/presto/issues/11253 
 
 
+### Examples
 
+The following figures show some concrete examples about what kind of stage schedulers are used. The logic to decide stage scheduler can be found in: https://github.com/prestodb/presto/blob/4e55aadca50e2b6f904fcfa444540e90c02e3383/presto-main/src/main/java/com/facebook/presto/execution/scheduler/SqlQueryScheduler.java#L255-L292
+
+![Example 1](https://user-images.githubusercontent.com/799346/61990452-c5afec80-aff5-11e9-8a2a-bad34aa33593.png)
+
+![Example 2](https://user-images.githubusercontent.com/799346/61990454-c9437380-aff5-11e9-8937-0aee5d2c3472.png)
 
 
 To Be Continued....
