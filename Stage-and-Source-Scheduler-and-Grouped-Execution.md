@@ -114,5 +114,30 @@ The following figures show some concrete examples about what kind of stage sched
 
 ![Example 2](https://user-images.githubusercontent.com/799346/61990454-c9437380-aff5-11e9-8937-0aee5d2c3472.png)
 
+## Grouped Execution
 
-To Be Continued....
+Grouped execution was introduced in https://github.com/prestodb/presto/pull/8951 to support huge join and aggregation raised in ETL pipelines. After this initial pull request, there are several fixes to make it production ready.
+
+After stabilization,  grouped execution consists of 3 components on coordinator: 
+- `LifespanScheduler`: Responsible for initiated new lifespans after current lifespan finish execution (by calling `SourceScheduler#startLifespan`)
+- `FixedSourcePartitionedScheduler` (we will use `StageScheduler` to refer to it): Responsible for coordinating `SourceSchedulers` in this stage. 
+- `SourcePartitionedScheduler` (we will use `SourceScheduler` to refer to it): Responsible for schedule splits of a given table source. 
+
+The boundary and responsibility of these 3 components is not very clear in some cases, and some major refactor/redesign will be required for lifespan schedule before it’s easy to understand. But it works for now.
+
+1. In `StageScheduler` constructor, the initial lifespans are scheduled: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L144-L145 . The `SourceScheduler` of the *first* source will start to schedule the splits for these buckets (a more formal name would be partitions).
+
+As a concrete example, assume there are two SourceScheduler in the stage, responsible for tableA and tableB, and lifespan 17 get scheduled here. The first SourceScheduler in the stage will be asked to schedule splits for bucket 42 of tableA.
+
+2. Once a `SourceScheduler` finished schedule some buckets (collected by calling `SourceScheduler#drainCompletelyScheduledLifespans`: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L225), `StageScheduler` will ask the next `SourceScheduler` to schedule these buckets: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L210-L212 . In other words, `StageScheduler` will “push” scheduling buckets for scheduled lifespans. 
+
+In the above example, once the first `SourceScheduler` finish schedule splits for bucket 42 of tableA, the StageScheduler will ask the second SourceScheduler to start schedule splits for bucket 42 of tableB.
+
+3. Once a lifespan finished execution, LifespanScheduler#onLifespanExecutionFinished will be invoked (registered in StageScheduler constructor: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L146-L147) . 
+
+This onLifespanExecutionFinished method will trigger the newDriverGroupReady future: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/group/FixedLifespanScheduler.java#L118 . This causes thread waiting on this future to continue. Usually it means StageScheduler#schedule will be called since it knows it has some new work to do.
+
+As a result, LifespanScheduler#schedule will be called in StageScheduler#schedule , this means new lifespans will be scheduled: https://github.com/prestodb/presto/blob/548fb438ad135776399deec80a1005e1c63c51dd/presto-main/src/main/java/com/facebook/presto/execution/scheduler/FixedSourcePartitionedScheduler.java#L195-L200.  And again, the first SourceScheduler will start schedule splits for these buckets. 
+
+Following the example, some time after all splits of bucket 42 on both tableA and tableB are scheduled, the worker will report back bucket 42 finish execution. onLifespanExecutionFinished will be invoked, record lifepsan 42 finished execution, and set the newDriverGroupReady future trigger StageScheduler#schedule to be called. This result in LifespanScheduler#schedule being called, and a new lifespan, say 46, will be scheduled. And lifespan 46 will repeat the same journey as from step 1.
+
