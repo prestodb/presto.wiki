@@ -29,7 +29,7 @@
 
  [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
 
- [Stage/Source Scheduler and Grouped Execution](Stage-Source-Scheduler-and-Grouped-Execution)
+ [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution)
 
 # Meetups/Summits
   
