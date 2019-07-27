@@ -52,7 +52,7 @@ The `PerBucket` implementation for grouped execution (called `bucketed`) maintai
 
 The reason why `PerBucket` cannot “push back” is because split discovery is done in a per-partition fashion, while split schedule is done per bucket, as illustrated by the following figure:
 
-
+![Split Discovery and Schedule for Bucketed Table](https://user-images.githubusercontent.com/799346/61987232-94b9c280-afc9-11e9-97cb-53e73a8f4dfa.png)
 
 Note each `InternalHiveSplit` takes about 1.5K - 2K memory, which could be too much. Since now inside each bucket, we can enumerate the splits from one file to another file (instead of enumerate them in a round-robin fashion), and this opens opportunity to only store all the Hive file paths, which should take much less memory. 
 
