@@ -34,6 +34,7 @@ This pages describes some JMX counters useful to monitor an instance of Presto.
 ## [Presto Client Protocol v2 Draft](Presto-v2-client-protocol)
 ## [Presto Client Protocol v2 Requirements](Protocol-v2)
 ## [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
+## [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution) 
 
 # Meetups/Summits
 These events were a great time to meet members of the community and share what is happening on Presto and its ecosystem.
