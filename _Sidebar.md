@@ -29,6 +29,8 @@
 
  [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
 
+ [Stage/Source Scheduler and Grouped Execution](Stage-Source-Scheduler-and-Grouped-Execution)
+
 # Meetups/Summits
   
  [Presto Summit - March 12, 2019](Presto-Summit-2019)
