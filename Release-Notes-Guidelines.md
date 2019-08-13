@@ -2,7 +2,8 @@
 
 [Release notes](https://prestodb.io/docs/current/release.html) describe user-impacting changes coming with a specific Presto version.
 
-Every pull request should include its relevant release notes. When creating a pull request, the description section has been pre-populated with instruction to fill in the release notes. Place the release notes at the bottom of the PR description, for example
+Every pull request should include its relevant release notes. When creating a pull request, the description section has been pre-populated with instruction to fill in the release notes. Place the release notes at the bottom of the PR description. An empty line separates two sections. Long lines can be wrapped with no leading asterisk (*). For example:
+
 ```
 == RELEASE NOTES ==
 General Changes
@@ -11,6 +12,7 @@ General Changes
 Hive Changes
 * notes 2 ...
 * notes 3 ...
+  continue notes 3
 ```
 
 If there is no release notes required for the pull request, add a tag at the bottom of the PR description.
