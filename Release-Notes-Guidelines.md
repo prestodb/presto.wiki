@@ -2,6 +2,29 @@
 
 [Release notes](https://prestodb.io/docs/current/release.html) describe user-impacting changes coming with a specific Presto version.
 
+Every pull request should include its relevant release notes. When creating a pull request, the description section has been pre-populated with instruction to fill in the release notes. Place the release notes at the bottom of the PR description, for example
+```
+== RELEASE NOTES ==
+General Changes
+* notes 1 ...
+
+Hive Changes
+* notes 2 ...
+* notes 3 ...
+```
+
+If there is no release notes required for the pull request, add a tag at the bottom of the PR description.
+
+```
+== NO RELEASE NOTE ==
+```
+
+## Section naming
+
+Section names should end with *Changes*, e.g., *General Changes*, *SPI Changes*.
+
+For connectors, names should end with *Connector Changes*, e.g., *Hive Connector Changes*. This provides consistency as some connectors such as *Memory* would be ambiguous without saying *Connector*, thus we use the same language for all of them to avoid the need to decide if the name would be ambiguous.
+
 ## Order of sections
 
 - General
@@ -12,12 +35,6 @@
 - Verifier
 - Resource Groups
 - SPI
-
-## Section naming
-
-Section names should end with *Changes*, e.g., *General Changes*, *SPI Changes*.
-
-For connectors, names should end with *Connector Changes*, e.g., *Hive Connector Changes*. This provides consistency as some connectors such as *Memory* would be ambiguous without saying *Connector*, thus we use the same language for all of them to avoid the need to decide if the name would be ambiguous.
 
 ## Order of changes
 
