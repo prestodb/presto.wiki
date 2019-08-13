@@ -15,7 +15,7 @@ Hive Changes
   continue item 3 ...
 ```
 
-If there is no release notes required for the pull request, add a tag at the bottom of the PR description.
+If release notes are not required for a pull request, add the tag at the bottom of the PR description:
 
 ```
 == NO RELEASE NOTE ==
