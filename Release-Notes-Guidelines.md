@@ -21,6 +21,8 @@ If release notes are not required for a pull request, add the tag at the bottom 
 == NO RELEASE NOTE ==
 ```
 
+When adding release notes or the no-release-note tag, wrap the section with a pair of triple backticks (`````). This prevents the list items being markdown-formatted.
+
 ## Section naming
 
 Section names should end with *Changes*, e.g., *General Changes*, *SPI Changes*.
