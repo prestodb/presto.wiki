@@ -7,6 +7,8 @@ Only committers have binding votes.
 
 A single +1 **binding** vote is required for something to land and anyone can leave a -1 vote. A **binding** -1 vote accompanied with a valid technical reason stops a change forever until the technical reason is addressed and the voter withdraws their veto. A non-binding -1 vote should always be carefully considered and treated like a binding vote unless there is an argument for overriding it.
 
+A committer cannot +1 their own code modifications. All code modifications require independent review.
+
 A +1 vote on a code modification is an indication that the voter has reviewed and tested the change and found it to meet community standards.
 
 A +1 vote is left by approving a PR. A -1 vote must be left as a comment. Requesting changes via the Github pull request UI does not constitute a -1 vote. If changes have been requested then committers should make an effort to make sure they are addressed before committing.
