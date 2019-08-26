@@ -1,0 +1,56 @@
+Presto is a community driven project staffed entirely by volunteers. Contributors, reviewers, and committers are all donating their time to effect positive change, and it is important to keep that in mind no matter what role you happen to occupy.
+
+The end goal of Presto’s contribution process is that changes should be appropriate for Presto and adequately reviewed and tested. How we get there is handled on a case by case basis as not all changes require the same level of review. Individual committers decide when something is ready (or veto what is not ready), the community provides feedback and calibration to committers, and the committer pool polices itself.
+
+# Voting
+Only committers have binding votes.
+
+A single +1 **binding** vote is required for something to land and anyone can leave a -1 vote. A **binding** -1 vote accompanied with a valid technical reason stops a change forever until the technical reason is addressed and the voter withdraws their veto. A non-binding -1 vote should always be carefully considered and treated like a binding vote unless there is an argument for overriding it.
+
+A +1 vote on a code modification is an indication that the voter has reviewed and tested the change and found it to meet community standards.
+
+A +1 vote is left by approving a PR. A -1 vote must be left as a comment. Requesting changes via the Github pull request UI does not constitute a -1 vote. If changes have been requested then committers should make an effort to make sure they are addressed before committing.
+
+Fractional votes are advisory only and can serve as a form of abstention or as part of discussion.
+
+Code contributions are effectively always up for vote once a pull request is created. Votes on code modifications should last long enough that interested parties subscribed to the repository have a chance to review and comment. How long this should be depends on the scope, impact, risk, and how long the change has been under discussion. Calendar considerations like weekends and holidays should also be taken into account. Three business days is a good starting point for substantial changes.
+
+# Reviewers
+
+A one line log change to the Presto CLI does not require multiple reviewers and the reviewer doesn’t need to be someone with extensive experience in that area. A several thousand line change to the planner that touches the SPI and has a wide impact might require two or more reviewers some of which have extensive experience in different areas.
+
+Whether a reviewer is a committer or not makes no difference. The end goal is that the reviewers are capable of reviewing the proposed changes. and that adequate review takes place.
+
+# Committers
+
+Committers are ultimately responsible for everything they commit. When a committer commits something they didn’t review themselves they are expressing that they trust that the reviewers and contributors have done work that meets community standards.
+
+If  a committer is unsure about a change they should review themselves, ask questions, or review the  associated tests/test output to see if something is safe to merge. This is an opportunity for committers to mentor and propagate our culture and community standards, and it is an important part of the committer role.
+
+Committers are under no obligation to commit something if they aren’t satisfied with it. It is the job of the contributor to get their contribution up to community standards. Committers may help them to speed things along (especially with new contributors), but if a contributor can’t find a single committer willing to commit their change as is then the proposed change is the problem.
+
+That said it’s important to do everything we can to get changes over the finish line and allow people to scratch their own itch using Presto. Make the path forward clear even if you can’t make anyone take it, and don’t say no without giving a reason.
+
+# Commit Formatting and Pull Requests
+
+The end goal of our usage of commit messages, pull requests, and GitHub issues is to create a readable commit history at a high enough level that it can be read by a  user or developer who is not already familiar with each individual change. The Git log of commits between releases should end up producing a serviceable change log.
+
+Commit messages should always follow [Chris Beams commit guidelines](https://chris.beams.io/posts/git-commit/).
+
+Avoid several substantially similar commits achieving an aggregate goal. For example several instances of “Do XYZ to class ABC”. It’s fine to do this in a pull request for review purposes, but it creates an unreadable commit history on master.
+
+Commits cherry-picked from other projects must have their original author field preserved including the name and email address as it appears in git-log in the original repository. The person cherry-picking the commit should add themselves as a co-author using GitHub’s [multiple author functionality](https://help.github.com/en/articles/creating-a-commit-with-multiple-authors) unless they are a committing themselves. When merging together multiple external commits include as many co-authors as necessary to capture all the contributors.
+
+
+# Example commit message
+
+```
+Fix OOM caused by foo in bar
+
+Foo was pack ratting ByteBuffers causing OOM.
+
+Cherry-pick of https://github.com/foo/bar/pull/123 (https://github.com/foo/bar/pull/123)
+
+Co-authored-by: Foo Bar <foo@bar.com>
+```
+Cherry-pick and co-author lines are only necessary when cherry-picking a commit. The co-author tag is only necessary if you are not committing yourself.
