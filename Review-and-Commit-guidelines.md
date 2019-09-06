@@ -43,6 +43,7 @@ Avoid several substantially similar commits achieving an aggregate goal. For exa
 
 Commits cherry-picked from other projects must have their original author field preserved including the name and email address as it appears in git-log in the original repository. The person cherry-picking the commit should add themselves as a co-author using GitHub’s [multiple author functionality](https://help.github.com/en/articles/creating-a-commit-with-multiple-authors) unless they are a committing themselves. When merging together multiple external commits include as many co-authors as necessary to capture all the contributors.
 
+When committing locally you can use --author="First Last <foo@example.com>" where you cut and paste the author information from the original commit. You can use interactive rebase to edit existing commits and correct author information on your branch.
 
 # Example commit message
 
