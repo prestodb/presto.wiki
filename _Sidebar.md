@@ -6,6 +6,8 @@
  [How to Become a Presto Committer?](How-to-become-a-Presto-committer%3F)
 
  [Roadmap](Roadmap)
+
+ [Committers](committers)
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)	
 
