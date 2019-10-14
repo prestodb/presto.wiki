@@ -77,7 +77,7 @@ Use verbatim monospace blocks for types, SQL keywords and configuration properti
 
 Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documentation:
 ```
-:func:`ngrams``
+:func:`ngrams`
 :ref:`qdigest <qdigest_type>`
 :doc:`/functions/qdigest`
 :issue:`12345`
