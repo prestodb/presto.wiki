@@ -38,7 +38,7 @@
 
 # Meetups/Summits
 
- [Presto Meetup @ Twitter - Oct 17, 2019](Presto-Meetup-Oct-2019)  
+ [Presto Meetup - Oct 17, 2019](Presto-Meetup-Oct-2019)  
 
  [Presto Summit - March 12, 2019](Presto-Summit-2019)
 
