@@ -40,9 +40,9 @@
 
  [Presto Meetup - Oct 17, 2019](Presto-Meetup-Oct-2019)  
 
- [Presto Summit - March 12, 2019](Presto-Summit-2019)
+ [Presto Summit - Mar 12, 2019](Presto-Summit-2019)
 
- [Presto Summit - July 16, 2018](https://www.starburstdata.com/technical-blog/presto-summit-2018-recap/)
+ [Presto Summit - Jul 16, 2018](https://www.starburstdata.com/technical-blog/presto-summit-2018-recap/)
 
  [Agenda Presto Community Roadmap Discussion 3.9.2016](Agenda-Presto-Community-Roadmap-Discussion-3.9.2016)
 
