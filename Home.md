@@ -4,7 +4,7 @@ Presto is an open source distributed SQL query engine for running interactive an
 
 Presto was designed and written from the ground up and approaches the speed of commercial data warehouses while scaling to the size of organizations like Facebook.
 
-This wiki documents the practices, processes, and design of Presto. 
+This wiki documents the practices, processes, and design of Presto.
 
 # Community Docs
 ## [Presto Open Source Community Roles & Responsibilities](Presto-Open-Source-Community-Roles-&-Responsibilities)
@@ -28,17 +28,18 @@ In addition to providing named error strings, Presto maps error codes onto integ
 This page describes the protocol used by a Presto client to communicate with a Presto coordinator through HTTP.
 ## [Monitoring](Monitoring)
 This pages describes some JMX counters useful to monitor an instance of Presto.
-## [Correlated Subqueries](Correlated-subqueries)	
+## [Correlated Subqueries](Correlated-subqueries)
 ## [New Optimizer](New-Optimizer)
 ## [Plan Nodes](Plan-nodes)
 ## [Presto Client Protocol v2 Draft](Presto-v2-client-protocol)
 ## [Presto Client Protocol v2 Requirements](Protocol-v2)
 ## [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
-## [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution) 
+## [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution)
 
 # Meetups/Summits
 These events were a great time to meet members of the community and share what is happening on Presto and its ecosystem.
 
+## [Presto Meetup - October 17,2019](Presto-Meetup-Oct-2019)
 ## [Presto Summit - March 12, 2019](Presto-Summit-2019)
 ## [Presto Summit - July 16, 2018](https://www.starburstdata.com/technical-blog/presto-summit-2018-recap/)
 ## [Agenda Presto Community Roadmap Discussion - March 9, 2016](Agenda-Presto-Community-Roadmap-Discussion-3.9.2016)
