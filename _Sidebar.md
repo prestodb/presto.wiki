@@ -37,7 +37,9 @@
  [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution)
 
 # Meetups/Summits
-  
+
+ [Presto Meetup @ Twitter - Oct 17, 2019](Presto-Meetup-Oct-2019)  
+
  [Presto Summit - March 12, 2019](Presto-Summit-2019)
 
  [Presto Summit - July 16, 2018](https://www.starburstdata.com/technical-blog/presto-summit-2018-recap/)
