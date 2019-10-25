@@ -9,5 +9,4 @@ This is the list of committers
 | Rebecca Schlussel |[rschlussel](https://.github.com/rschlussel)       |
 | James Sun         |[highker](https://github.com/highker)              |
 | Wenlei Xie        |[wenleix](https://github.com/wenleix)              |
-| Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)|
 | Rongrong Zhong    |[rongrong](https://github.com/rongrong)            |
