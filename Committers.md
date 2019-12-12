@@ -2,7 +2,6 @@ This is the list of committers
 
 | Name              | Github                                            |
 | ----------------- | ------------------------------------------------- |
-| Devesh Agrawal    |[agrawaldevesh](https://github.com/agrawaldevesh)  |
 | Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        |
 | Zhenxiao Luo      |[zhenxiao](https://github.com/zhenxiao)            |
 | Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          |
