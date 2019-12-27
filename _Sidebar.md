@@ -9,9 +9,9 @@
 
  [Committers](committers)
 # Guidelines
- [Presto Development Guidelines](Presto-Development-Guidelines)	
+ [Presto Development Guidelines](Presto-Development-Guidelines)
 
- [Release Notes Guidelines](Release-Notes-Guidelines)	
+ [Release Notes Guidelines](Release-Notes-Guidelines)
 
 # Technical Documents
  [Error Codes](Error-Codes)
@@ -22,7 +22,7 @@
 
  [Monitoring](Monitoring)
 
- [Correlated Subqueries](Correlated-subqueries)	
+ [Correlated Subqueries](Correlated-subqueries)
 
  [New Optimizer](New-Optimizer)
 
@@ -37,6 +37,7 @@
  [Stage and Source Scheduler and Grouped Execution](Stage-and-Source-Scheduler-and-Grouped-Execution)
 
 # Meetups/Summits
+ [Presto Meetup - Nov 21, 2019](Presto-Meetup-Nov-2019)  
 
  [Presto Meetup - Oct 17, 2019](Presto-Meetup-Oct-2019)  
 
