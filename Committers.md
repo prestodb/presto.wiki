@@ -11,3 +11,4 @@ This is the list of committers
 | Rongrong Zhong    |[rongrong](https://github.com/rongrong)            |
 | Shixuan Fan       |[shixuan-fan](https://github.com/shixuan-fan)      |
 | Jiexi Lin         |[jessesleeping](https://github.com/jessesleeping)  |
+| Leiqing Cai       |[caithagoras](https://github.com/caithagoras)  |
