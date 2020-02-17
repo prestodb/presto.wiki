@@ -31,6 +31,8 @@
  [Presto Client Protocol v2 Draft](Presto-v2-client-protocol)
 
  [Presto Client Protocol v2 Requirements](Protocol-v2)
+  
+ [Expression Type Inference](Expression-Type-Inference)
 
  [HiveSplitSource and Grouped Execution](HiveSplitSource-and-Grouped-Execution)
 
