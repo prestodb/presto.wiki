@@ -45,8 +45,10 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 - Fixes: line starts with *Fix ...*
 - Optimizations: line starts with *Improve ...*
 - Additions: line starts with *Add...*
-- Deletions: line starts with *Remove...*
+- Replacements: line starts with *Replace...*
 - Renames: line starts with *Rename...*
+- Deletions: line starts with *Remove...*
+
 
 ## Phrasing
 
