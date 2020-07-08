@@ -12,3 +12,4 @@ This is the list of committers
 | Shixuan Fan       |[shixuan-fan](https://github.com/shixuan-fan)      |
 | Jiexi Lin         |[jessesleeping](https://github.com/jessesleeping)  |
 | Leiqing Cai       |[caithagoras](https://github.com/caithagoras)  |
+| Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)  |
