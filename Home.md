@@ -13,6 +13,7 @@ As an open source project, Presto welcomes the contributions from everyone. This
 A committer is someone who has write access to the Presto repository. The path to committership starts with becoming a contributor to the project. This page describes the path to become a committer.
 ## [Code of Conduct](https://code.fb.com/codeofconduct/)
 We are committed to providing a welcoming and inspiring community for all.
+## [Review and Commit Guidelines](Review-and-Commit-guidelines)
 
 # Guidelines
 ## [Presto Development Guidelines](Presto-Development-Guidelines)
