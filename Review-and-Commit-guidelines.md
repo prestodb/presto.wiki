@@ -41,7 +41,10 @@ Commit messages should always follow [Chris Beams commit guidelines](https://chr
 
 Avoid several substantially similar commits achieving an aggregate goal. For example several instances of “Do XYZ to class ABC”. It’s fine to do this in a pull request for review purposes, but it creates an unreadable commit history on master.
 
-Commits cherry-picked from other projects should have their original author field preserved if possible. Use the name and email address as it appears in git-log in the original repository if the original author has signed the CLA. If the original author has not signed the CLA then they should be added as the co-author and the person contributing the commits should list themselves as the author. Co-authors can be added using GitHub's [multiple author functionality](https://help.github.com/en/articles/creating-a-commit-with-multiple-authors). You don't need to add yourself as co-author if you are committing yourself. When merging together multiple external commits include as many co-authors as necessary to capture all the contributors.
+## Attribution
+Attribution is required for all code copied from other projects. Rewriting all or most of the code does not eliminate the contributions of the original authors of the copied code.
+
+Commits cherry-picked from other projects should have their original author field preserved if the patch applies cleanly. Use the name and email address as it appears in git-log in the original repository if the original author has signed the CLA. If the original author has not signed the CLA or the patch has to be rewritten then they should be added as the co-author and the person contributing the commits should list themselves as the author. Co-authors can be added using GitHub's [multiple author functionality](https://help.github.com/en/articles/creating-a-commit-with-multiple-authors). You don't need to add yourself as co-author if you are committing yourself. When merging together multiple external commits include as many co-authors as necessary to capture all the contributors.
 
 When committing locally you can use --author="First Last <foo@example.com>" where you cut and paste the author information from the original commit. You can use interactive rebase to edit existing commits and correct author information on your branch.
 
