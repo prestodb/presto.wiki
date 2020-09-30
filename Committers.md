@@ -13,3 +13,4 @@ This is the list of committers
 | Jiexi Lin         |[jessesleeping](https://github.com/jessesleeping)  |
 | Leiqing Cai       |[caithagoras](https://github.com/caithagoras)  |
 | Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)  |
+| Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)  |
