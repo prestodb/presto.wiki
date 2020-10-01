@@ -14,3 +14,4 @@ This is the list of committers
 | Leiqing Cai       |[caithagoras](https://github.com/caithagoras)  |
 | Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)  |
 | Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)  |
+| Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)  |
