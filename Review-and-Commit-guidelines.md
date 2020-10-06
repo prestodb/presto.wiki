@@ -46,6 +46,8 @@ Attribution is required for all code copied from other projects. Rewriting all o
 
 Commits cherry-picked from other projects should have their original author field preserved if the patch applies cleanly. Use the name and email address as it appears in git-log in the original repository if the original author has signed the CLA. If the original author has not signed the CLA or the patch has to be rewritten then they should be added as the co-author and the person contributing the commits should list themselves as the author. Co-authors can be added using GitHub's [multiple author functionality](https://help.github.com/en/articles/creating-a-commit-with-multiple-authors). You don't need to add yourself as co-author if you are committing yourself. When merging together multiple external commits include as many co-authors as necessary to capture all the contributors.
 
+Be sure to have a line separating the first line of the commit message [otherwise GitHub won't parse it.](https://github.com/aweisberg/presto/commits/coauthor)
+
 When committing locally you can use --author="First Last <foo@example.com>" where you cut and paste the author information from the original commit. You can use interactive rebase to edit existing commits and correct author information on your branch.
 
 # Example commit message
@@ -59,4 +61,4 @@ Cherry-pick of https://github.com/foo/bar/pull/123 (https://github.com/foo/bar/p
 
 Co-authored-by: Foo Bar <foo@bar.com>
 ```
-Cherry-pick and co-author lines are only necessary when cherry-picking a commit. The co-author tag is only necessary if you are not committing yourself.
+Cherry-pick and co-author lines are only necessary when cherry-picking a commit. The co-author tag is only necessary if you are not committing yourself. The co-author tag [won't work](https://github.com/aweisberg/presto/commits/coauthor) if there isn't a line of separation between it and the commit message.
