@@ -1,5 +1,3 @@
-This is the list of committers
-
 | Name              | Github                                            |
 | ----------------- | ------------------------------------------------- |
 | Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        |
