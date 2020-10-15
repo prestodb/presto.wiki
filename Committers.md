@@ -15,3 +15,4 @@ This is the list of committers
 | Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)  |
 | Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)  |
 | Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)  |
+| Bin Fan           |[apc999](https://github.com/apc999)  |
