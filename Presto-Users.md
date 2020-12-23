@@ -1,5 +1,6 @@
 In alphabetical order:
 * AdRoll
+* Ahana
 * Airbnb
 * Akamai
 * Allegro
@@ -48,6 +49,7 @@ In alphabetical order:
 * Trulia
 * Twitter
 * Uber
+* Upsolver
 * [VIP.COM](http://VIP.COM) 
 * Walmart
 * Warner Brothers
