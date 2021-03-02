@@ -15,3 +15,4 @@
 | Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)        |
 | Bin Fan           |[apc999](https://github.com/apc999)                |
 | Ying Su           |[yingsu00](https://github.com/yingsu00)            |
+| Beinan Wang       |[beinan](https://github.com/beinan)                |
