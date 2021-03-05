@@ -50,7 +50,7 @@ Be sure to have a line separating the first line of the commit message [otherwis
 
 When committing locally you can use --author="First Last <foo@example.com>" where you cut and paste the author information from the original commit. You can use interactive rebase to edit existing commits and correct author information on your branch.
 
-# Example commit message
+## Example commit message
 
 ```
 Fix OOM caused by foo in bar
@@ -62,3 +62,7 @@ Cherry-pick of https://github.com/foo/bar/pull/123 (https://github.com/foo/bar/p
 Co-authored-by: Foo Bar <foo@bar.com>
 ```
 Cherry-pick and co-author lines are only necessary when cherry-picking a commit. The co-author tag is only necessary if you are not committing yourself. The co-author tag [won't work](https://github.com/aweisberg/presto/commits/coauthor) if there isn't a line of separation between it and the commit message.
+
+## Documentation
+
+If you are adding a new function, language feature, or other similarly user-facing functionality, documentation should be included as part of the pull request that adds the new feature (can be a separate commit in the PR). 
