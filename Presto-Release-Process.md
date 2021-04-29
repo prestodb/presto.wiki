@@ -17,6 +17,6 @@ Here are the steps involved in the process :
    The Presto website is updated with the new release and the artifacts are released to the maven repo. This is also announced in Slack.
 
 # Releases
-| Release version | Release POCs                     | Release cut date | Release Notes PR |
-| --------------- | -------------------------------- | ---------------- | ---------------- | 
-| 0.252           | Masha Basmanova, Vaishnavi Batni | Apr 26th 2021    |                  |
+| Release version | Release POCs                     | Release cut date | Release Notes PR                                        |
+| --------------- | -------------------------------- | ---------------- | ------------------------------------------------------- | 
+| 0.252           | Masha Basmanova, Vaishnavi Batni | Apr 26th 2021    | [#16013](https://github.com/prestodb/presto/pull/16013) |
