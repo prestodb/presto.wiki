@@ -18,6 +18,7 @@ Here are the steps involved in the process :
 
 You can find release notes for all completed releases [here](https://prestodb.io/docs/current/release.html).
 # Releases
+Please add the latest release to the top of this table when the release is cut.
 | Release version | Release POCs                     | Release cut date | Release Notes PR                                        |
 | --------------- | -------------------------------- | ---------------- | ------------------------------------------------------- | 
 | 0.252           | Masha Basmanova, Vaishnavi Batni | Apr 26th 2021    | [#16013](https://github.com/prestodb/presto/pull/16013) |
