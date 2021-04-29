@@ -16,6 +16,7 @@ Here are the steps involved in the process :
 5. Update website and finalize release.  
    The Presto website is updated with the new release and the artifacts are released to the maven repo. This is also announced in Slack.
 
+You can find release notes for all completed releases [here](https://prestodb.io/docs/current/release.html).
 # Releases
 | Release version | Release POCs                     | Release cut date | Release Notes PR                                        |
 | --------------- | -------------------------------- | ---------------- | ------------------------------------------------------- | 
