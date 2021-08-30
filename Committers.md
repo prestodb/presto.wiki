@@ -1,19 +1,19 @@
-| Name              | Github                                            | TSC |
-| ----------------- | ------------------------------------------------- | --- |
-| Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        | ✔️   |
-| Zhenxiao Luo      |[zhenxiao](https://github.com/zhenxiao)            | ✔️   |
-| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          | ✔️   |
-| Rebecca Schlussel |[rschlussel](https://.github.com/rschlussel)       | ✔️   |
-| James Sun         |[highker](https://github.com/highker)              | ✔️   |
-| Wenlei Xie        |[wenleix](https://github.com/wenleix)              | ✔️   |
-| Rongrong Zhong    |[rongrong](https://github.com/rongrong)            | ✔️   |
-| Shixuan Fan       |[shixuan-fan](https://github.com/shixuan-fan)      | ✔️   |
-| Jiexi Lin         |[jessesleeping](https://github.com/jessesleeping)  | ✔️   |
-| Leiqing Cai       |[caithagoras](https://github.com/caithagoras)      | ✔️   |
-| Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)          | ✔️   |
-| Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)| ✔️   |
-| Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)        | ✔️   |
-| Bin Fan           |[apc999](https://github.com/apc999)                | ✔️   |
-| Ying Su           |[yingsu00](https://github.com/yingsu00)            |     |
-| Beinan Wang       |[beinan](https://github.com/beinan)                |     |
-| James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     |
+| Name              | Github                                            | TSC | Company  |
+| ----------------- | ------------------------------------------------- | --- | -------- |
+| Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        | ✔️   | Facebook |
+| Zhenxiao Luo      |[zhenxiao](https://github.com/zhenxiao)            | ✔️   | Twitter  |
+| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          | ✔️   |          |
+| Rebecca Schlussel |[rschlussel](https://.github.com/rschlussel)       | ✔️   | Facebook |
+| James Sun         |[highker](https://github.com/highker)              | ✔️   | Facebook |
+| Wenlei Xie        |[wenleix](https://github.com/wenleix)              | ✔️   | Facebook |
+| Rongrong Zhong    |[rongrong](https://github.com/rongrong)            | ✔️   | Facebook |
+| Shixuan Fan       |[shixuan-fan](https://github.com/shixuan-fan)      | ✔️   | Facebook |
+| Jiexi Lin         |[jessesleeping](https://github.com/jessesleeping)  | ✔️   |          |
+| Leiqing Cai       |[caithagoras](https://github.com/caithagoras)      | ✔️   |          |
+| Tim Meehan        |[tdcmeehan](https://github.com/tdcmeehan)          | ✔️   | Facebook |
+| Nezih Yigitbasi   |[nezihyigitbasi](https://github.com/nezihyigitbasi)| ✔️   | Facebook |
+| Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)        | ✔️   |          |
+| Bin Fan           |[apc999](https://github.com/apc999)                | ✔️   | Alluxio  |
+| Ying Su           |[yingsu00](https://github.com/yingsu00)            |     | Ahana    |
+| Beinan Wang       |[beinan](https://github.com/beinan)                |     | Alluxio  |
+| James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     | Amazon   |
