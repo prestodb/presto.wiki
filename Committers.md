@@ -17,3 +17,4 @@
 | Ying Su           |[yingsu00](https://github.com/yingsu00)            |     | Ahana    |
 | Beinan Wang       |[beinan](https://github.com/beinan)                |     | Alluxio  |
 | James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     | Amazon   |
+| Arun Thirupathi   |[arunthirupathi](https://github.com/arunthirupathi)|     | Facebook |
