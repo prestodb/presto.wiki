@@ -18,3 +18,4 @@
 | Beinan Wang       |[beinan](https://github.com/beinan)                |     | Alluxio  |
 | James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     | Amazon   |
 | Arun Thirupathi   |[arunthirupathi](https://github.com/arunthirupathi)|     | Facebook |
+| Nikhil Collooru   |[NikhilCollooru](https://github.com/NikhilCollooru)|     | Facebook |
