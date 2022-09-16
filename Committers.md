@@ -19,3 +19,4 @@
 | James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     | Amazon   |
 | Arun Thirupathi   |[arunthirupathi](https://github.com/arunthirupathi)|     | Facebook |
 | Nikhil Collooru   |[NikhilCollooru](https://github.com/NikhilCollooru)|     | Facebook |
+| Chunxu Tang       |[ChunxuTang](https://github.com/ChunxuTang)        |     | Twitter  |
