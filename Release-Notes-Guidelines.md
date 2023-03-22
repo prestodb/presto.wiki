@@ -32,6 +32,7 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 ## Order of sections
 
 - General
+- Prestissimo (Native Execution)
 - Security
 - JDBC
 - Web UI
