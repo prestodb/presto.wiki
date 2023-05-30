@@ -49,6 +49,7 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 - Replacements: line starts with *Replace...*
 - Renames: line starts with *Rename...*
 - Deletions: line starts with *Remove...*
+- Dependency version updates: line starts with *Upgrade/Downgrade...*
 
 
 ## Phrasing
