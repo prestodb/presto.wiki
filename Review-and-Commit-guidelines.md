@@ -57,11 +57,25 @@ Fix OOM caused by foo in bar
 
 Foo was pack ratting ByteBuffers causing OOM.
 
-Cherry-pick of https://github.com/foo/bar/pull/123 (https://github.com/foo/bar/pull/123)
+Cherry-pick of https://github.com/foo/bar/pull/123/commits/c2bf3b025ff456921c4c5ff4bcb814740e823061 (https://github.com/foo/bar/pull/123/commits/c2bf3b025ff456921c4c5ff4bcb814740e823061)
 
 Co-authored-by: Foo Bar <foo@bar.com>
 ```
 Cherry-pick and co-author lines are only necessary when cherry-picking a commit. The co-author tag is only necessary if you are not committing yourself. The co-author tag [won't work](https://github.com/aweisberg/presto/commits/coauthor) if there isn't a line of separation between it and the commit message.
+
+The PR message shall also contain the cherry-pick information of the original PR.
+
+## Example PR message
+
+```
+Fix OOM caused by foo in bar
+
+Foo was pack ratting ByteBuffers causing OOM.
+
+Cherry-pick of https://github.com/foo/bar/pull/123 (https://github.com/foo/bar/pull/123)
+
+Co-authored-by: Foo Bar <foo@bar.com>
+```
 
 ## Documentation
 
