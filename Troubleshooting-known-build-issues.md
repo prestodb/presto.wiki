@@ -39,3 +39,9 @@ and if needed
 brew unlink openssl@1.1
 brew link openssl@3
 ```
+
+# No apt package "ccache", but there is a snap with that nameTry "snap install ccache"
+Make sure you have the following line in your `/etc/apt/sources.list`:
+```
+deb http://archive.ubuntu.com/ubuntu/ jammy universe
+```
