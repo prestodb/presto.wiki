@@ -8,6 +8,8 @@
  [Roadmap](Roadmap)
 
  [Committers](committers)
+
+ [Release-Notes-Shepherding](Release-Notes-Shepherding)
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)
 
