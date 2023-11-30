@@ -9,7 +9,7 @@ A release note shepherd is recognized for their work through the TSC meeting and
 | Release | Committer |
 ----------|------------
 | 0.284 | @tdcmeehan |
-| 0.285 | ??? |
+| 0.285 | @majetideepak |
 | 0.286 | ??? |
 | 0.287 | @aditi-pandit |
 | 0.288 | ??? |
