@@ -40,6 +40,8 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 - Verifier
 - Resource Groups
 - SPI
+- Documentation 
+
 
 ## Order of changes
 
@@ -70,6 +72,28 @@ In case the *configuration property* or the *session property* is the feature it
 * Add session property ``optimize-top-n-row-number`` and configuration property
   ``optimizer.optimize-top-n-row-number`` to toggle the top N row number
   optimization.
+```
+
+
+## Audience
+
+A release note should be understandable to end users of Presto. The audience - who you are writing to in the release note - are not necessarily developers knowledgable of the Presto codebase, but are more often data engineers and other people who want to _quickly_ understand the change described by the release note. A release note entry should be both concise and understandable to lay people.
+
+
+## Documentation-only Pull Requests
+
+Documentation-only PRs that correct errors of content or formatting should be tagged as 
+
+```
+== NO RELEASE NOTE ==
+```
+
+Documentation-only PRs that add documentation of a function, connector, or other feature, should be tagged as `General Changes`, as follows:
+
+```
+== RELEASE NOTES ==
+General Changes
+* item 1 ...
 ```
 
 ## Formatting
