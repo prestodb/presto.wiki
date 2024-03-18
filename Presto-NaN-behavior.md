@@ -1,4 +1,4 @@
-Below we provide a reference of Presto behavior with regard to ordering and comparison of NaN values. We are working towards updating the behavior to make it more consistent.  
+Below we provide a reference of Presto behavior with regard to ordering and comparison of NaN values. We are working towards updating the behavior to make it more consistent https://github.com/prestodb/rfcs/pull/9/.  
 
 
 Function | Behavior | Examples
