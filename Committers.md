@@ -21,4 +21,5 @@
 | Nikhil Collooru   |[NikhilCollooru](https://github.com/NikhilCollooru)|     | Facebook |
 | Chunxu Tang       |[ChunxuTang](https://github.com/ChunxuTang)        |     | Twitter  |
 | Ajay George       |[ajaygeorge](https://github.com/ajaygeorge)        |     | Meta     |
-| Pranjal Shankhdhar |[pranjalssh](https://github.com/pranjalssh)        |     | Meta
+| Pranjal Shankhdhar |[pranjalssh](https://github.com/pranjalssh)        |     | Meta     |
+| Jay Narale |[jaystarshot](https://github.com/jaystarshot)        |     | Uber
