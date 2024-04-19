@@ -2,7 +2,7 @@
 | ----------------- | ------------------------------------------------- | --- | -------- |
 | Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        |     | Meta     |
 | Zhenxiao Luo      |[zhenxiao](https://github.com/zhenxiao)            | ✔️  | Twitter  |
-| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          |     |          |
+| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          |     | Meta     |
 | Rebecca Schlussel |[rschlussel](https://.github.com/rschlussel)       | ✔️   | Meta    |
 | James Sun         |[highker](https://github.com/highker)              | ✔️   | Meta    |
 | Wenlei Xie        |[wenleix](https://github.com/wenleix)              |     | |
