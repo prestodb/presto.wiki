@@ -25,4 +25,4 @@
 | Jay Narale |[jaystarshot](https://github.com/jaystarshot)        |     | Uber          |
 
 
-See (Full Current Committers Team)[https://github.com/orgs/prestodb/teams/committers]
+See [Full Current Committers Team](https://github.com/orgs/prestodb/teams/committers)
