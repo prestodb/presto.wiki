@@ -24,5 +24,4 @@
 | Pranjal Shankhdhar |[pranjalssh](https://github.com/pranjalssh)        |    | Meta     |
 | Jay Narale |[jaystarshot](https://github.com/jaystarshot)        |     | Uber          |
 
-
 See [Full Current Committers Team](https://github.com/orgs/prestodb/teams/committers)
