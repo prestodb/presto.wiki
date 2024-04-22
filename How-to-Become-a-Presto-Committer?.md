@@ -1,6 +1,6 @@
 Technically a committer is someone who has write access to the Presto repository. The path to committership starts with becoming a contributor to the project. Over time contributors prove that they have high commitment to the project and they get nominated by an existing committer to become a committer.
 
-When a committer candidate is nominated by an existing committer a majority consensus is required from existing committers (please see the TSC [charter](https://github.com/prestodb/tsc/blob/master/CHARTER.md)). The nomination should include a justification of why that person should become a committer (e.g., code/test/doc contributions, other positive impact to the project & community, etc.)
+When a committer candidate is nominated by an existing committer, a majority consensus is required from existing committers (please see the TSC [charter](https://github.com/prestodb/tsc/blob/master/CHARTER.md)). The nomination should include a justification of why that person should become a committer (e.g., code/test/doc contributions, other positive impact to the project & community, etc.)
 
 Committer candidates: 
 - demonstrate good collaboration skills
