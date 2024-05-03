@@ -7,13 +7,15 @@ Every pull request should include its relevant release notes. When creating a pu
 ```
 == RELEASE NOTES ==
 General Changes
-* item 1 ...
+* item 1 ... :pr:`12345`
 
 Hive Connector Changes
-* item 2 ...
-* item 3 ...
-  continue item 3 ...
+* item 2 ... :pr:`12345`
+* item 3 ... :pr:`12345`
+  continue item 3 ... :pr:`12345`
 ```
+
+Edit `12345` to include the new pull request number in the release notes entry. 
 
 If release notes are not required for a pull request, add the tag at the bottom of the PR description:
 
@@ -93,7 +95,7 @@ Documentation-only PRs that add documentation of a function, connector, or other
 ```
 == RELEASE NOTES ==
 General Changes
-* item 1 ...
+* item 1 ... :pr:`12345`
 ```
 
 ## Formatting
