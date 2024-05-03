@@ -11,7 +11,7 @@ General Changes
 
 Hive Connector Changes
 * item 2 ... :pr:`12345`
-* item 3 ... :pr:`12345`
+* item 3 ... 
   continue item 3 ... :pr:`12345`
 ```
 
