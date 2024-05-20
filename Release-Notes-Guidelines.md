@@ -33,6 +33,8 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 
 ## Order of sections
 
+Add release notes grouped by sections in the following order of components
+
 - General
 - Prestissimo (Native Execution)
 - Security
@@ -46,6 +48,8 @@ For connectors, names should end with *Connector Changes*, e.g., *Hive Connector
 
 
 ## Order of changes
+
+Within each section add release notes in the order of the following categories
 
 - Fixes: line starts with *Fix ...*
 - Optimizations: line starts with *Improve ...*
