@@ -1,11 +1,13 @@
-Below we provide a reference of Presto behavior with regard to ordering and comparison of NaN values. We are working towards updating the behavior to make it more consistent https://github.com/prestodb/rfcs/pull/9/.  
+Below we provide a reference of Presto's previous behavior with regard to ordering and comparison of NaN values. The new behavior is consistent definition of nan=nan and nan is greater than all other values. See https://github.com/prestodb/rfcs/blob/main/RFC-0001-nan-definition.md 
+***
+for more details.
 
 
 Function | Behavior | Examples
 -------- | -------- | --
 Top level operators |   |  
 order by | NaN is biggest |  
-SELECT distinct, group by one column, group by multiple columns | deduplicates NaNs | select distinct x from (values 1, nan(), 2, nan(), null, null)t(x);  x                   ------  NaN  NULL   1.0   2.0 select count(x), y from (values(1, 1), (1, 1), (1,nan()), (1,nan())) t(x,y) group by y; _col0 \|  y           -------+-----     2 \| NaN      2 \| 1.0 (2 rows) select x, y, count(*) as count  from (values(1, 1), (1, 1), (1,nan()), (1,nan())) t(x,y) group by x, y; x \|  y  \| count      ---+-----+------- 1 \| NaN \|     2  1 \| 1.0 \|     2 (2 rows)
+SELECT distinct, group by one column, group by multiple columns | deduplicates NaNs for double types. for real types, it does not (but if you do IS DISTINCT FROM directly it will say they are not distinct). this is because of a bug in the block version of real's isDistinctFrom method | select distinct x from (values 1, nan(), 2, nan(), null, null)t(x);  x                   ------  NaN  NULL   1.0   2.0 select count(x), y from (values(1, 1), (1, 1), (1,nan()), (1,nan())) t(x,y) group by y; _col0 \|  y           -------+-----     2 \| NaN      2 \| 1.0 (2 rows) select x, y, count(*) as count  from (values(1, 1), (1, 1), (1,nan()), (1,nan())) t(x,y) group by x, y; x \|  y  \| count      ---+-----+------- 1 \| NaN \|     2  1 \| 1.0 \|     2 (2 rows)
 join on nan() key | does not match. Also note that dynamic filtering has special handling for nan() based on this behavior https://github.com/prestodb/presto/pull/16314/files | SELECT * FROM (values 1, 2, nan()) t1(x) join (values 1, 3, nan()) t2(x) on t1.x = t2.x;  x  \|  x             -----+----- 1.0 \| 1.0 (1 row)
   |   |  
 Simple Scalar Functions and operators |   |  
