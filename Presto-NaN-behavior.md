@@ -145,7 +145,7 @@ New results:
 
 In addition to the above, a bug was fixed regarding casting nan or infinity to bigint/int/tinyint/smallint. Previously these casts would incorrectly return 0. nan and infinity cannot be cast to integer types, and such casts will now throw an error.
 
-## What can I protect against NaNs in my data?
+## How can I filter out NaNs in my data?
 In most cases where NaNs show up, people do not realize that they may be producing or processing NaNs.
 
 If you would like to filter out NaNs from your data in a way that is compatible with bot the old and new semanitcs, you can use the is_nan() function.  For example: `SELECT * FROM my_table WHERE NOT is_nan(my_double_column)`. You can also use is_finite() to filter out both NaNs and infinities.  For example: `SELECT * FROM my_table WHERE is_finite(my_double_column)`.
