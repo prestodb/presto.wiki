@@ -49,7 +49,7 @@ New results:
 * array_min - previously this returned NaN if there was any NaN in the input. Now it will consider NaN as the largest value.
 * greatest, least - previously these functions threw an error if there was NaN in the input. Now they will consider NaN largest.
 ```
-presto:di> SELECT greatest (1, nan());
+SELECT greatest (1, nan());
 Previous results:
 Query 20240627_211145_97754_m2atc failed: Invalid argument to greatest(): NaN
 
@@ -74,9 +74,37 @@ New results:
 ------------
  [NaN] 
 ```
-* contains, element_at, arrays_overlap and other functions that find or match an element in a map or array - previously these functions would not match NaN values in the array or map (e.g. contains(ARRAY[nan()], nan()) would return false). Now these functions will match nan to itself (e.g. contains(ARRAY[nan()], nan()) would be true).
-map_top_n - previously returned[ wrong results](https://github.com/prestodb/presto/issues/22040) in the presence of NaNs. Now it will consider NaN largest.
+* contains, element_at, arrays_overlap and other functions that find or match an element in a map or array - previously these functions would not match NaN values in the array or map. Now these functions will match nan to itself.
+```
+SELECT contains(ARRAY[nan()], nan())
 
+Previous results:
+ _col0                
+-------
+ false 
+(1 row)
+
+New results:
+ _col0                
+-------
+ true 
+(1 row)
+```
+* map_top_n - previously returned[ wrong results](https://github.com/prestodb/presto/issues/22040) in the presence of NaNs. Now it will consider NaN largest.
+
+```
+select map_top_n(map(array['a', 'b', 'c'], array[3, nan(), 2]),1)
+Previous results (bug!):
+  _col0               
+---------
+ {c=2.0} 
+(1 row)
+New results:
+  _col0               
+---------
+ {b=NaN} 
+(1 row)
+```
 ### Joins
 NaN join keys will now match. Previously they would not. Example:
 ```
