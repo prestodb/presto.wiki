@@ -150,6 +150,6 @@ In most cases where NaNs show up, people do not realize that they may be produci
 
 If you would like to filter out NaNs from your data in a way that is compatible with bot the old and new semanitcs, you can use the is_nan() function.  For example: `SELECT * FROM my_table WHERE NOT is_nan(my_double_column)`. You can also use is_finite() to filter out both NaNs and infinities.  For example: `SELECT * FROM my_table WHERE is_finite(my_double_column)`.
 
-In order to prevent yourself from creating NaNs, you can filter them out after performing an operation on doubles or reals, e.g. `SELECT * FROM (SELECT col1/col2 as ratio FROM my_table) WHERE NOT is_nan(ratio)` or you can filter your inputs so as to prevent producing NaNs , e.g.
+You can also prevent yourself from creating NaN by filtering inputs to certain functions that could produce NaNs. For example, you might check that the denominator is not 0 before performing a division operation.
 `SELECT col1/col2 as ratio FROM my_table WHERE col2 <> 0`.
 
