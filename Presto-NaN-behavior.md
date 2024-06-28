@@ -167,6 +167,10 @@ New results:
  {b=NaN} 
 (1 row)
 ```
+
+#### User defined SQL functions
+A user defined sql function may have behavior differences with the new NaN semantics if it calls a function that has differences with the new NaN semantics
+
 ### Joins
 NaN join keys will now match. Previously they would not. Example:
 ```
