@@ -1,4 +1,6 @@
-We are moving to a consistent semantics with regards to NaN across all functions and operators.  This will bring internal consistency to Presto, as well as align us with Velox, as we move towards CPP workers in Presto. According to the new definition:
+We are moving to a consistent semantics with regards to NaN across all functions and operators.  This will bring internal consistency to Presto, as well as align us with Velox, as we move towards CPP workers in Presto. The new semantics are enabled by default and can be disabled by setting the configuration property `use-new-nan-definition=false`. 
+
+According to the new definition:
 *  NaN = NaN is true for all equality and distinctness purposes 
 * NaN is the largest value for all comparison and sorting purposes.
 
