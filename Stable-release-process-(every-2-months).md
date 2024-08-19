@@ -4,7 +4,7 @@ Run this pipeline once: https://ci.ahana.dev/job/oss-presto-release/job/presto-r
 
 ## Step 2: Create the release notes PR
 
-Run this script your repo root folder: https://github.com/prestodb/presto/blob/master/src/release/release-notes.sh
+Run this script your recently rebased repo root folder: https://github.com/prestodb/presto/blob/master/src/release/release-notes.sh
 
 Reviews may take up to 2 weeks to complete.
 
