@@ -19,9 +19,11 @@ These pipelines may be flaky.  If so, reach out to Linsong Wang.
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
 
-
 ## Step 4: Publish docs website
 
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
 you need to create a PR from your fork
 
+## Step 5: Finalize
+
+Verify from Maven central that the artifacts have been uploaded there.  Verify from DockerHub that the images have been pushed.  Reach out to Ali to update the links in the website.
