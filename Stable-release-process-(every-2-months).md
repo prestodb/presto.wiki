@@ -1,6 +1,6 @@
 ## Step 1: Create a release branch and increment the version in the master branch
 
-Run this pipeline once: https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-stable/
+[Run this pipeline once.](https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-stable/)
 
 ## Step 2: Create the release notes PR
 
