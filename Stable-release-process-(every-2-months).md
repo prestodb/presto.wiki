@@ -10,6 +10,8 @@ Reviews may take up to 2 weeks to complete.
 
 The PR is against the master branch, we need to cherry-pick it into the release branch once the master branch copy is merged.
 
+Note: For now, you must manually make a code change to add the date next to the release (see [release.rst](https://github.com/prestodb/presto/blob/master/presto-docs/src/main/sphinx/release.rst))
+
 Note: when you run this script, it will error out as below.  This error is harmless, and if you check the latest pull requests in Presto, you will find the release notes PR.
 
 ```
