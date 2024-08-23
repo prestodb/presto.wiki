@@ -4,11 +4,9 @@ Run this pipeline once: https://ci.ahana.dev/job/oss-presto-release/job/presto-r
 
 ## Step 2: Create the release notes PR
 
-Run this script your recently rebased repo root folder: https://github.com/prestodb/presto/blob/master/src/release/release-notes.sh
+Run this script your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
 
 Reviews may take up to 2 weeks to complete.
-
-The script may report an error message, however the PR may still be created.
 
 The PR is against the master branch, we need to cherry-pick it into the release branch once the master branch copy is merged.
 
