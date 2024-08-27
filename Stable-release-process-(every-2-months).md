@@ -14,6 +14,8 @@ Note: For now, you must manually make a code change to add the date next to the 
 
 Note: you'll need to check each PR which doesn't have a release note and verify if it's due to the note being malformed or not present.  If malformed, you'll need to edit the PR to add it.  If not present, contact the author to suggest a release note.
 
+Note: you'll also want to manually update the [release.rst](https://github.com/prestodb/presto/blob/master/presto-docs/src/main/sphinx/release.rst) file to include the date when the release was cut (step 1).
+
 Note: when you run this script, it will error out as below.  This error is harmless, and if you check the latest pull requests in Presto, you will find the release notes PR.
 
 ```
