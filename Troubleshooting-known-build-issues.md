@@ -46,7 +46,7 @@ Make sure you have the following line in your `/etc/apt/sources.list`:
 deb http://archive.ubuntu.com/ubuntu/ jammy universe
 ```
 
-# file INSTALL cannot copy file
+# macOS file INSTALL cannot copy file
 
 **Problem**
 
@@ -100,7 +100,7 @@ export PATH=$HOME/bin:/opt/homebrew/bin:$BISON_PATH:$M4_PATH:/usr/local/bin:$PAT
 These programs are available after the completion of the `setup-macos.sh` script execution.
 Specifically, the MacOS system versions are outdated. These are installed by macOS 14.4 and XCode 15.3 and later. More details are in the Velox README: https://github.com/facebookincubator/velox/blob/3bf1a74042e83981630d24c1eaee190d1f31aac2/README.md#setting-up-on-macos
 
-# OpenSSL not found
+# macOS OpenSSL not found
 
 Example error output:
 ```
@@ -140,4 +140,47 @@ Afterwards running OpenSSL should return something similar to
 ```
 OpenSSL 3.3.1 4 Jun 2024 (Library: OpenSSL 3.3.1 4 Jun 2024)
 ```
+
+# macOS compile errors with fmt headers
+
+Example:
+```
+/opt/homebrew/include/fmt/compile.h:153:12: error: call to 'write' is ambiguous
+    return write<Char>(out, arg);
+           ^~~~~~~~~~~
+/opt/homebrew/include/fmt/compile.h:217:15: note: in instantiation of function template specialization 'fmt::detail::field<char, folly::Range<const char *>, 0>::format<std::back_insert_iterator<std::string>, folly::Range<const char *>>' requested here
+    out = lhs.format(out, args...);
+              ^
+```
+
+This can occur during the dependency build or the Prestissimo/Velox build.
+
+**Explanation**
+
+The `setup-macos.sh` script installs a version of `fmt` from brew. This will be changed in the future.
+Recently, the `fmt` dependency was updated from version 10 to version 11. This is causing the problem. The `fmt` dependency is installed twice. Once using `brew` and the other using the source code from github via the `install_fmt` function in the setup script. Only the version from the setup script is guaranteed to work.
+
+As evident from the error, the headers from the brew version are picked up. Verify the version from brew using
+```
+brew info fmt
+```
+
+If it shows something similar to 
+```
+==> fmt: stable 11.0.2 (bottled), HEAD
+```
+the version is not the desired version. It has to be major version 10 (as of this writing - this is subject to change).
+
+
+**Solution**
+
+If you are running a new setup from scratch, remove the `fmt` dependency from the list of dependencies to be installed from brew. It is in the list named `MACOS_VELOX_DEPS`.
+Then re-run the script. If you encounter the problem because fmt is only installed from brew (maybe you ran the setup-macos.sh script a long time ago) you can selectively install fmt by running
+```
+$ setup-macos.sh install_fmt
+```
+
+This works for any dependency that is downloaded and build. You can refer to the script contents for which dependencies can be built and installed this way.
+
+Note, don't forget to set INSTALL_PREFIX and/or DEPENDENCY_DIR if required or used previously for running the script.
 
