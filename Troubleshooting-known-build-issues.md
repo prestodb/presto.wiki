@@ -174,7 +174,12 @@ the version is not the desired version. It has to be major version 10 (as of thi
 
 **Solution**
 
-If you are running a new setup from scratch, remove the `fmt` dependency from the list of dependencies to be installed from brew. It is in the list named `MACOS_VELOX_DEPS`.
+If you are running a new setup from scratch, first, remove fmt from brew
+
+```
+$ brew remove fmt
+```
+and then remove the `fmt` dependency from the list of dependencies to be installed from brew in the `setup-macos.sh` script. It is in the list named `MACOS_VELOX_DEPS`.
 Then re-run the script. If you encounter the problem because fmt is only installed from brew (maybe you ran the setup-macos.sh script a long time ago) you can selectively install fmt by running
 ```
 $ setup-macos.sh install_fmt
