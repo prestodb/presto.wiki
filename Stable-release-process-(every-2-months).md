@@ -48,7 +48,7 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 	... 4 more
 ```
 
-# Step 3: copy release notes merged on master into the release branch
+## Step 3: copy release notes merged on master into the release branch
 
 ## Step 4: Publish Maven and Docker artifacts
 
