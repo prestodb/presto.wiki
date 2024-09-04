@@ -48,7 +48,13 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 	... 4 more
 ```
 
-## Step 3: copy release notes merged on master into the release branch
+## Step 3: clean up the tag
+
+* on github web, delete the tag for this release
+* in your local git repo, on the releasge branch (e.g. branch release-0.289), delete local tag via `git tag -d TAG`, where `TAG` is the tag name of the tag you just deleted from the web UI.
+* Copy release notes merged on master into the release branch, e.g. `git checkout release-0.289;git cherry-pick SHA;git push upstream release-0.289`, where `SHA` is the commit ID of the release notes merge.
+* Tag this branch with 0.289: `git tag -a TAG -m "release TAG"`, where `TAG` is the tag name of the tag you just deleted from the web UI.
+* push to Github remote: `git push; git push origin refs/tags/TAG`, where `TAG` is the tag name of the tag you just deleted from the web UI.
 
 ## Step 4: Publish Maven and Docker artifacts
 
