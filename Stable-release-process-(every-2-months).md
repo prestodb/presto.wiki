@@ -60,7 +60,7 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 
 These pipelines may be flaky.  If so, reach out to Linsong Wang.
 
-https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
+https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-maven-artifacts/
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
 
 ## Step 5: Publish docs website
