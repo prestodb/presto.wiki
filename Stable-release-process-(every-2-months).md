@@ -63,6 +63,8 @@ These pipelines may be flaky.  If so, reach out to Linsong Wang.
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-maven-artifacts/
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
 
+Note: You may need to exclude additional submodules when publishing due to timeouts in Maven central.  You may not have the proper credentials to rebuild and exclude submodules, if so, you will need to reach out to Linsong Wang to get the proper permissions.
+
 ## Step 5: Publish docs website
 
 https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
