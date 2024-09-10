@@ -67,8 +67,26 @@ Note: You may need to exclude additional submodules when publishing due to timeo
 
 ## Step 5: Publish docs website
 
-https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
-you need to create a PR from your fork
+Run this job: https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
+
+When it's finished, examine the logs of the job.  You'll see something like the following:
+
+```
+[2024-08-12T07:41:13.407Z] + git push --set-upstream https://wanglinsong:****@github.com/wanglinsong/prestodb.github.io.git 0.288.1-docs
+
+[2024-08-12T07:41:16.714Z] remote: 
+
+[2024-08-12T07:41:16.714Z] remote: Create a pull request for '0.288.1-docs' on GitHub by visiting:        
+
+[2024-08-12T07:41:16.715Z] remote:      https://github.com/wanglinsong/prestodb.github.io/pull/new/0.288.1-docs        
+
+[2024-08-12T07:41:16.715Z] remote: 
+
+[2024-08-12T07:41:16.715Z] To https://github.com/wanglinsong/prestodb.github.io.git
+```
+
+Follow the link to create the PR for the docs.
+
 
 ## Step 6: Finalize
 
