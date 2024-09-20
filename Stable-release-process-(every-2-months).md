@@ -87,6 +87,12 @@ When it's finished, examine the logs of the job.  You'll see something like the 
 
 Follow the link to create the PR for the docs.
 
+Edit the PR and run the following on the branch from that PR across all files:
+
+`sed -e -ibak 's/@supports selector(.*11\.5rem)}}//' website/static/docs/current/_static/sphinx_immaterial_theme.*.css`
+
+Then squash and merge that commit back and the PR is ready for review.
+
 
 ## Step 6: Finalize
 
