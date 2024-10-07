@@ -2,6 +2,10 @@
 
 [Run this pipeline once.](https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-stable/)
 
+## Step 1.1: Manually verify quality of release
+
+https://github.com/prestodb/presto/wiki/Presto-release-testing-script
+
 ## Step 2: Create the release notes PR
 
 Run this script your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
