@@ -4,6 +4,8 @@
 
 ## Step 1.1: Manually verify quality of release
 
+Linsong to add instructions on how identify the Docker image in Docker hub.
+
 https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 
 ## Step 2: Create the release notes PR
