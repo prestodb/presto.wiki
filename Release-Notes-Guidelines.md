@@ -115,6 +115,7 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 ```
 :func:`ngrams`
 :ref:`qdigest <qdigest_type>`
+:ref:`admin/properties:\`\`join-distribution-type\`\``
 :doc:`/functions/qdigest`
 :issue:`12345`
 :pr:`12345`
