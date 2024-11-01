@@ -10,6 +10,8 @@ https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 
 ## Step 2: Create the release notes PR
 
+You must have the github presto repo on a remote named "upstream" and also on a remote named "origin"
+
 Run this script your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
 
 Reviews may take up to 2 weeks to complete.
