@@ -10,7 +10,13 @@ https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 
 ## Step 2: Create the release notes PR
 
-You must have the github presto repo on a remote named "upstream" and also on a remote named "origin"
+You must have the github presto repo on a remote named "upstream" 
+You must have your fork on a repo named "origin"
+
+Then ensure that Step1: is complete and the release branch has been created by the pipeline.
+
+Run the below script from the local master. The script should automatically create a PR for you.
+
 
 Run this script your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
 
