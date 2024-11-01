@@ -11,7 +11,7 @@ https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 ## Step 2: Create the release notes PR
 
 You must have the github presto repo on a remote named "upstream" 
-You must have your fork on a repo named "origin"
+You must have your fork on a remote named "origin"
 
 Then ensure that Step1: is complete and the release branch has been created by the pipeline.
 
