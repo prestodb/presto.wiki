@@ -80,6 +80,11 @@ In case the *configuration property* or the *session property* is the feature it
   optimization.
 ```
 
+If a pull request was created in response to a CVE or other security announcement, link to the CVE in the release note entry. 
+
+```
+* Upgrade okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. :pr:`23796`
+```
 
 ## Audience
 
