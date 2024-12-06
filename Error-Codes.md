@@ -23,6 +23,7 @@ Additionally, the range `0x7F00` to `0x7FFF` is reserved for private connectors.
 <tr><td>Elasticsearch</td><td><tt>0x0503</tt></td></tr>
 <tr><td>Pinot</td><td><tt>0x0505</tt></td></tr>
 <tr><td>Druid</td><td><tt>0x0506</tt></td></tr>
+<tr><td>Native Plan Checker</td><td><tt>0x0519</tt></td></tr>
 <tr><td>Parquet</td><td><tt>0x0605</tt></td></tr>
 </table>
 
