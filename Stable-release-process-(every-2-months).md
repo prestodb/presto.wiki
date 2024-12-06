@@ -1,16 +1,16 @@
 ## Step 1: Create a release branch and increment the version in the master branch
 
-[Run this pipeline once.](https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-stable/)
+[Run this pipeline once.](https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-stable/)
 
 ## Step 1.1: Manually verify quality of release
 
-Linsong to add instructions on how identify the Docker image in Docker hub.
+Linsong will add instructions on identifying the Docker image in the Docker hub.
 
 https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 
 ## Step 2: Create the release notes PR
 
-You must have the github presto repo on a remote named "upstream" 
+You must have the GitHub presto repo on a remote named "upstream" 
 You must have your fork on a remote named "origin"
 
 Then ensure that Step1: is complete and the release branch has been created by the pipeline.
@@ -18,15 +18,15 @@ Then ensure that Step1: is complete and the release branch has been created by t
 Run the below script from the local master. The script should automatically create a PR for you.
 
 
-Run this script your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
+Run this script in your recently rebased repo root folder: `tdcmeehan@Timothys-MBP presto % ./src/release/release-notes.sh tdcmeehan <ACCESS_TOKEN>`, where `ACCESS_TOKEN` is a personal access token with read privileges to the repository generated from https://github.com/settings/tokens.
 
 Reviews may take up to 2 weeks to complete.
 
-The PR is against the master branch, we need to cherry-pick it into the release branch once the master branch copy is merged.
+The PR is against the master branch; once the master branch copy is merged, we need to cherry-pick it into the release branch.
 
 Note: For now, you must manually make a code change to add the date next to the release (see [release.rst](https://github.com/prestodb/presto/blob/master/presto-docs/src/main/sphinx/release.rst))
 
-Note: you'll need to check each PR which doesn't have a release note and verify if it's due to the note being malformed or not present.  If malformed, you'll need to edit the PR to add it.  If not present, contact the author to suggest a release note.
+Note: you'll need to check each PR that doesn't have a release note and verify if it's due to the note being malformed or not present.  If malformed, you'll need to edit the PR to add it.  If not present, contact the author to suggest a release note.
 
 Note: you'll also want to manually update the [release.rst](https://github.com/prestodb/presto/blob/master/presto-docs/src/main/sphinx/release.rst) file to include the date when the release was cut (step 1).
 
@@ -64,8 +64,8 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 
 ## Step 3: clean up the tag
 
-* on github web, delete the tag for this release
-* in your local git repo, on the releasge branch (e.g. branch release-0.289), delete local tag via `git tag -d TAG`, where `TAG` is the tag name of the tag you just deleted from the web UI.
+* on GitHub web, delete the tag for this release
+* in your local git repo, on the release branch (e.g. branch release-0.289), delete the local tag via `git tag -d TAG`, where `TAG` is the tag name of the tag you just deleted from the web UI.
 * Copy release notes merged on master into the release branch, e.g. `git checkout release-0.289;git cherry-pick SHA;git push upstream release-0.289`, where `SHA` is the commit ID of the release notes merge.
 * Tag this branch with 0.289: `git tag -a TAG -m "release TAG"`, where `TAG` is the tag name of the tag you just deleted from the web UI.
 * push to Github remote: git push; `git push upstream refs/tags/TAG`, where `TAG` is the tag name of the tag you just deleted from the web UI.
@@ -74,28 +74,23 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 
 These pipelines may be flaky.  If so, reach out to Linsong Wang.
 
-https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-maven-artifacts/
-https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
+https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-maven-artifacts/
+https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
 
-Note: You may need to exclude additional submodules when publishing due to timeouts in Maven central.  You may not have the proper credentials to rebuild and exclude submodules, if so, you will need to reach out to Linsong Wang to get the proper permissions.
+Note: You may need to exclude additional submodules when publishing due to timeouts in Maven Central.  You may not have the proper credentials to rebuild and exclude submodules, if so, you will need to reach out to Linsong Wang to get the proper permissions.
 
 ## Step 5: Publish docs website
 
-Run this job: https://ci.ahana.dev/job/oss-presto-release/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
+Run this job: https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
 
 When it's finished, examine the logs of the job.  You'll see something like the following:
 
 ```
 [2024-08-12T07:41:13.407Z] + git push --set-upstream https://wanglinsong:****@github.com/wanglinsong/prestodb.github.io.git 0.288.1-docs
-
 [2024-08-12T07:41:16.714Z] remote: 
-
 [2024-08-12T07:41:16.714Z] remote: Create a pull request for '0.288.1-docs' on GitHub by visiting:        
-
 [2024-08-12T07:41:16.715Z] remote:      https://github.com/wanglinsong/prestodb.github.io/pull/new/0.288.1-docs        
-
 [2024-08-12T07:41:16.715Z] remote: 
-
 [2024-08-12T07:41:16.715Z] To https://github.com/wanglinsong/prestodb.github.io.git
 ```
 
@@ -110,4 +105,4 @@ Then squash and merge that commit back and the PR is ready for review.
 
 ## Step 6: Finalize
 
-Verify from Maven central that the artifacts have been uploaded there.  Verify from DockerHub that the images have been pushed.  Reach out to Ali to update the links in the website.
+Verify from Maven Central that the artifacts have been uploaded there.  Verify from DockerHub that the images have been pushed.  Reach out to Ali to update the links on the website.
