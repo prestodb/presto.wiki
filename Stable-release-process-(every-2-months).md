@@ -15,6 +15,8 @@ https://github.com/prestodb/presto/wiki/Presto-release-testing-script
 You must have the GitHub presto repo on a remote named "upstream" 
 You must have your fork on a remote named "origin"
 
+add git config with your github user and email.
+
 Then ensure that Step1: is complete and the release branch has been created by the pipeline.
 
 Run the below script from the local master. The script should automatically create a PR for you.
