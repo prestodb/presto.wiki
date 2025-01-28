@@ -1,6 +1,8 @@
 ## Step 1: Create a release branch and increment the version in the master branch
 
-[Run this pipeline once.](https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-stable/)
+~~[Run this pipeline once.](https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-stable/)~~
+
+Run the [Presto Stable Release Workflow](https://github.com/prestodb/presto/actions/workflows/presto-stable-release.yml) action once.
 
 ## Step 1.1: Manually verify quality of release
 
