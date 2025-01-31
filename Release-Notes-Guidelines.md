@@ -2,22 +2,20 @@
 
 [Release notes](https://prestodb.io/docs/current/release.html) describe user-impacting changes coming with a specific Presto version.
 
-Every pull request should include its relevant release notes. When creating a pull request, the description section has been pre-populated with instruction to fill in the release notes. Place the release notes at the bottom of the PR description. An empty line separates two sections. Long lines can be wrapped with no leading asterisk (*). For example:
+Every pull request should include its relevant release notes. When creating a pull request, the description section has been pre-populated with instructions to fill in the release notes. Place the release notes at the bottom of the PR description. An empty line separates two sections. Long lines can be wrapped with no leading asterisk (*). For example:
 
 ```
 == RELEASE NOTES ==
 General Changes
-* item 1 ... :pr:`12345`
+* item 1 ... 
 
 Hive Connector Changes
-* item 2 ... :pr:`12345`
+* item 2 ... 
 * item 3 ... 
-  continue item 3 ... :pr:`12345`
+  continue item 3 ... 
 ```
 
-Edit `12345` to include the new pull request number in the release notes entry. 
-
-If release notes are not required for a pull request, add the tag at the bottom of the PR description:
+If release notes are not required for a pull request, add the `NO RELEASE NOTE` tag at the bottom of the PR description:
 
 ```
 == NO RELEASE NOTE ==
@@ -27,9 +25,9 @@ When adding release notes or the no-release-note tag, wrap the section with a pa
 
 ## Section naming
 
-Section names should end with *Changes*, e.g., *General Changes*, *SPI Changes*.
+Section names should end with *Changes*. For example, *General Changes*, *SPI Changes*.
 
-For connectors, names should end with *Connector Changes*, e.g., *Hive Connector Changes*. This provides consistency as some connectors such as *Memory* would be ambiguous without saying *Connector*, thus we use the same language for all of them to avoid the need to decide if the name would be ambiguous.
+Section names for connectors should end with *Connector Changes*, for example *Hive Connector Changes*. This provides consistency because some connectors such as *Memory* would be ambiguous without saying *Connector*. 
 
 ## Order of sections
 
@@ -49,7 +47,7 @@ Add release notes grouped by sections in the following order of components
 
 ## Order of changes
 
-Within each section add release notes in the order of the following categories
+Within each section, add release notes in the order of the following categories
 
 - Fixes: line starts with *Fix ...*
 - Optimizations: line starts with *Improve ...*
@@ -83,12 +81,12 @@ In case the *configuration property* or the *session property* is the feature it
 If a pull request was created in response to a CVE or other security announcement, link to the CVE in the release note entry. 
 
 ```
-* Upgrade okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. :pr:`23796`
+* Upgrade okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. 
 ```
 
 ## Audience
 
-A release note should be understandable to end users of Presto. The audience - who you are writing to in the release note - are not necessarily developers knowledgable of the Presto codebase, but are more often data engineers and other people who want to _quickly_ understand the change described by the release note. A release note entry should be both concise and understandable to lay people.
+A release note should be understandable to end users of Presto. The audience - who you are writing to in the release note - are not necessarily developers familiar with the Presto codebase, but are more often data engineers and other people who want to _quickly_ understand the change described by the release note. A release note entry should be both concise and understandable to lay people.
 
 
 ## Documentation-only Pull Requests
@@ -104,7 +102,7 @@ Documentation-only PRs that add documentation of a function, connector, or other
 ```
 == RELEASE NOTES ==
 General Changes
-* item 1 ... :pr:`12345`
+* item 1 ... 
 ```
 
 ## Formatting
