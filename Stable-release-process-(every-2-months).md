@@ -78,8 +78,13 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 
 These pipelines may be flaky.  If so, reach out to Linsong Wang.
 
-https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-maven-artifacts/
-https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
+Publish to maven repo:
+- Jenkins pipeline: https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-maven-artifacts/
+- Github action: https://github.com/prestodb/presto/pull/24532
+
+Publis docker image:
+- Jenkins pipeline: https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
+- Github action: TBD
 
 Note: You may need to exclude additional submodules when publishing due to timeouts in Maven Central.  You may not have the proper credentials to rebuild and exclude submodules, if so, you will need to reach out to Linsong Wang to get the proper permissions.
 
