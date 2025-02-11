@@ -109,7 +109,7 @@ Follow the link to create the PR for the docs.
 
 Edit the PR and run the following on the branch from that PR across all files:
 
-`sed -e -ibak 's/@supports selector(.*11\.5rem)}}//' website/static/docs/current/_static/sphinx_immaterial_theme.*.css`
+`sed -ibak -e 's/@supports selector(.*11\.5rem)}}//' website/static/docs/current/_static/sphinx_immaterial_theme.*.css`
 
 Add the changed file to [siteConfig.js](https://github.com/prestodb/prestodb.github.io/blob/source/website/siteConfig.js) in the same PR ([see example](https://github.com/prestodb/prestodb.github.io/pull/288)).
 
