@@ -119,3 +119,6 @@ Then squash and merge that commit back and the PR is ready for review.
 ## Step 6: Finalize
 
 Verify from Maven Central that the artifacts have been uploaded there.  Verify from DockerHub that the images have been pushed.  Reach out to Ali to update the links on the website.
+
+## TODO
+- [ ] upload docker image
