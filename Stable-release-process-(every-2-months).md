@@ -109,11 +109,15 @@ Follow the link to create the PR for the docs.
 
 Edit the PR and run the following on the branch from that PR across all files:
 
-`sed -ibak -e 's/@supports selector(.*11\.5rem)}}//' website/static/docs/current/_static/sphinx_immaterial_theme.*.css`
+Added [this PR](https://github.com/prestodb/prestodb.github.io/pull/291) to automate the steps below: 
 
-Add the changed file to [siteConfig.js](https://github.com/prestodb/prestodb.github.io/blob/source/website/siteConfig.js) in the same PR ([see example](https://github.com/prestodb/prestodb.github.io/pull/288)).
+> `sed -ibak -e 's/@supports selector(.*11\.5rem)}}//' website/static/docs/current/_static/sphinx_immaterial_theme.*.css`
+
+> Add the changed file to [siteConfig.js](https://github.com/prestodb/prestodb.github.io/blob/source/website/siteConfig.js) in the same PR ([see example](https://github.com/prestodb/prestodb.github.io/pull/288)).
 
 Then squash and merge that commit back and the PR is ready for review.
+
+ 
 
 
 ## Step 6: Finalize
