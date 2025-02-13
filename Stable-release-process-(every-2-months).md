@@ -94,7 +94,7 @@ Note: You may need to exclude additional submodules when publishing due to timeo
 
 Run this job: https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docs/build?delay=0sec
 
-When it's finished, examine the logs of the job.  You'll see something like the following:
+When it's finished, examine the logs of the job.  You'll see something like the following:~~
 
 ```
 [2024-08-12T07:41:13.407Z] + git push --set-upstream https://wanglinsong:****@github.com/wanglinsong/prestodb.github.io.git 0.288.1-docs
@@ -117,12 +117,11 @@ Added [this PR](https://github.com/prestodb/prestodb.github.io/pull/291) to auto
 
 Then squash and merge that commit back and the PR is ready for review.
 
- 
+Check the sites below for publishing result
+- https://prestodb.github.io
+- https://prestodb.io
 
 
 ## Step 6: Finalize
 
 Verify from Maven Central that the artifacts have been uploaded there.  Verify from DockerHub that the images have been pushed.  Reach out to Ali to update the links on the website.
-
-## TODO
-- [ ] upload docker image
