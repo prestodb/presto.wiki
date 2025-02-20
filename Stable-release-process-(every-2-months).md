@@ -86,7 +86,8 @@ Publish to maven repo:
 
 Publis docker image:
 - Jenkins pipeline: https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-docker-images/build?delay=0sec
-- Github action: TBD
+- Github action: Refactoring =>
+https://github.com/prestodb/presto/compare/master...unidevel:presto:add_release_action
 
 Note: You may need to exclude additional submodules when publishing due to timeouts in Maven Central.  You may not have the proper credentials to rebuild and exclude submodules, if so, you will need to reach out to Linsong Wang to get the proper permissions.
 
