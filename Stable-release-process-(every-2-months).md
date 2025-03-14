@@ -1,3 +1,11 @@
+## Release 0.292
+
+The 5 steps will be merged into 2 actions:
+
+https://github.com/prestodb/presto/pull/24697
+
+Plan to use them on presto 0.292 release
+
 ## Step 1: Create a release branch and increment the version in the master branch
 
 ~~[Run this pipeline once.](https://ci.ibm.prestodb.dev/job/presto-release-tools/job/presto-release-tools/job/pipeline-release-stable/)~~
