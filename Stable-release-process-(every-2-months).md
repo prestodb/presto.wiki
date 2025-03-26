@@ -1,10 +1,179 @@
-## Release 0.292
+# For release after 0.291
 
-The 5 steps will be merged into 2 actions:
+There are [2 actions](https://github.com/prestodb/presto/pull/24697) after refactor
 
-https://github.com/prestodb/presto/pull/24697
+## Release process
 
-Plan to use them on presto 0.292 release
+The release process consists of 5 steps(2 steps with actions and 3 steps with manual actions)
+
+```mermaid
+graph TD
+    A((Start))
+    B[Run Prepare Action]
+    C[Review & Merge Release notes PR]
+    D[Run Publish Action]
+    E[Review & Merge Release docs PR]
+    F[Verify Artifacts & Update Website]
+    G([Released])
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+1. Use github action **Presto Stable Release - Prepare** to creates the release tag/branch and generates release notes pull request
+2. Review the release notes pull request and merge it to master branch
+3. Run github action **Presto Stable Release - Publish** to publishes release artifacts to various platforms(maven repository, dockerhub), create release docs pull request
+4. Review the release docs pull request and merge it to master branch(auto published to <https://prestodb.github.io/> after PR merged)
+5. Verify the artifacts and docker images released to maven central and dockerhub. Reach out to Ali to update the link to the new release doc on the website(<https://prestodb.io/>).
+
+## Release artifacts
+
+- Maven artifacts: <https://repo1.maven.org/maven2/com/facebook/presto/>
+- Presto docker image:  <https://hub.docker.com/r/prestodb/presto>
+- Prestissimo docker image: <https://hub.docker.com/r/prestodb/presto-native>
+- Presto docs: <https://prestodb.github.io/>
+- Presto official website: <https://prestodb.io/>
+
+## Action workflows
+
+1. Presto Stable Release - Prepare
+
+<img width="647" alt="presto_release_preapre_workflow" src="https://github.com/user-attachments/assets/1620c649-1011-49ee-8a56-6a37fbea94d8" />
+
+2. Presto Stable Release - Publish
+
+<img width="969" alt="presto_release_publish_workflow" src="https://github.com/user-attachments/assets/31e941ac-c3b9-4a2d-9660-1e9bfaaf2e26" />
+
+## Action details
+
+<details>
+  <summary>Action 1: Presto Stable Release - Prepare</summary>
+
+### Trigger
+
+The prepare workflow ([`presto-release-prepare.yml`](.github/workflows/presto-release-prepare.yml)) can be triggered manually from the GitHub Actions UI.
+
+### Input Parameters
+
+<img width="308" alt="presto_release_prepare_inputs" src="https://github.com/user-attachments/assets/75848039-3d60-46e7-9ae9-76a53648b06b" />
+
+- `prepare_release` (boolean, optional)
+  - Default: `true`
+  - Controls release branch and tag preparation
+- `prepare_release_notes` (boolean, optional)
+  - Default: `true`
+  - Controls release notes pull request generation
+
+### Key outputs
+
+1. **Job: prepare-release-branch**
+   - Creates release commits and release tag(e.g. `0.292`) using maven release plugin
+   - Creates release branch(e.g. `release-0.292`) with the release tag
+   - Push the release branch and tag
+   - Push the commits to master branch(with new development version)
+
+2. **Job: prepare-release-notes**
+   - Creates release notes and commit to a new release note branch(e.g. `release-notes-0.292`)
+   - Creates the release notes pull request to `master` branch
+
+### Failure actions
+
+- If **Job: prepare-release-branch** failed, delete the release branch(e.g. `release-0.292`) and tag(e.g. `0292`), then re-run the failed job
+- If **Job: prepare-release-notes** failed, close the release notes pull request(if created), delete the release notes branch(e.g. `release-notes-0.292`), then re-run the failed job
+
+</details>
+
+<details>
+  <summary>Action 2: Presto Stable Release - Publish </summary>
+
+### Trigger
+
+The publish workflow ([`presto-release-publish.yml`](.github/workflows/presto-release-publish.yml)) can be triggered manually from the GitHub Actions UI **after the prepare workflow completed**(to release a new version) or **with existing released versions**(to release an existing version again).
+
+### Input Parameters
+
+<img width="309" alt="presto_release_publish_inputs" src="https://github.com/user-attachments/assets/f38fcab6-8a31-4f99-931e-d7a60ad0bb99" />
+
+- `RELEASE_VERSION` (required)
+  - Description: 'Release version (e.g., 0.292)'
+- `publish_release_tag` (boolean, optional)
+  - Description: 'Publish release tag'
+  - Default: `true`
+- `release-notes-commit` (optional)
+  - Description: 'Commit SHA of release notes(required when publish_release_tag is checked)'
+- `publish_maven` (boolean, optional)
+  - Description: 'Publish maven artifacts'
+  - Default: `true`
+- `publish_docker` (boolean, optional)
+  - Description: 'Publish docker images'
+  - Default: `true`
+- `publish_native_docker` (boolean, optional)
+  - Description: 'Publish native docker images'
+  - Default: `true`
+- `tag_image_as_latest` (boolean, optional)
+  - Description: 'Tag the image as latest'
+  - Default: `true`
+- `dependency_image` (optional)
+  - Description: 'Dependency image(e.g., prestodb/presto-native-dependency:0.290-20241014120930-e1fc090)'
+  - Default: ''
+- `publish_docs` (boolean, optional)
+  - Description: 'Publish docs'
+  - Default: `true`
+
+### Key outputs
+
+1. **Job: publish-release-tag**
+   - Cherry-picks release notes commit into release branch(e.g. `release-0.292`)
+   - Delete the release tag, and re-creates it with the new release branch(e.g. `0.292`)
+   - Push the new release tag and updated release branch
+
+2. **Job: publish-native-images**
+    - Native Docker images:
+      - `prestodb/presto-native:{version}`
+      - `prestodb/presto-native:latest` (if tag_image_as_latest=true)
+    - Dependency image (if not provided):
+      - `prestodb/presto-native-dependency:{version}-{commit_sha}`
+
+3. **Job: publish-maven-artifacts**
+    - Maven artifacts published to Maven Central
+    - Uploaded artifacts for step 4 and step 5:
+      - `presto-server-{version}.tar.gz`
+      - `presto-cli-{version}-executable.jar`
+      - `presto-docs-{version}.zip`
+
+4. **Job: publish-docker-images**
+    - Multi-arch Docker images (amd64, arm64, ppc64le):
+      - `prestodb/presto:{version}`
+      - `prestodb/presto:latest` (if tag_image_as_latest=true)
+
+5. **Job: publish-docs**
+    - Create a new branch(e.g. `release-docs-0.292`) with the release docs in [prestodb.github.io](https://github.com/prestodb/prestodb.github.io) repository
+    - Create pull request to `source` branch in [prestodb.github.io](https://github.com/prestodb/prestodb.github.io) repository
+
+### Failure actions
+
+- If **job: publish-release-tag** failed, reset the release branch(e.g. `0.292`) to delete the release notes commit(if cherry-pick successfully), then re-run the failed job
+- If **job: publish-native-images** failed, just re-run the failed job
+- If **job: publish-maven-artifacts** failed, just re-run the failed job
+- If **job: publish-docker-images** failed, just re-run the failed job
+- If **job: publish-docs** failed, go to repository [prestodb.github.io](https://github.com/prestodb/prestodb.github.io), close the docs pull request(if created), delete the docs branch(e.g. `release-docs-0.292`), then re-run the job
+
+### Publishing Locations
+
+- Maven artifacts: <https://repo1.maven.org/maven2/com/facebook/presto/>
+- Presto docker image:  <https://hub.docker.com/r/prestodb/presto>
+- Prestissimo docker image: <https://hub.docker.com/r/prestodb/presto-native>
+- Presto docs: <https://prestodb.github.io/>
+
+</details>
+
+-----
+
+# For release before 0.291
 
 ## Step 1: Create a release branch and increment the version in the master branch
 
