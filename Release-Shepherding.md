@@ -15,4 +15,5 @@ A release shepherd is recognized for their work through the TSC meeting and comm
 | 0.288 | @yingsu00 |
 | 0.289 | @tdcmeehan |
 | 0.290 | @jaystarshot |
-| 0.291 | ??? |
+| 0.291 | Li Zhou |
+| 0.292 | ??? |
