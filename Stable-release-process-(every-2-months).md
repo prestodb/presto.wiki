@@ -1,10 +1,10 @@
 # For release after 0.291
 
-There are [2 actions](https://github.com/prestodb/presto/pull/24697) after refactor
+There are [2 actions](https://github.com/prestodb/presto/pull/24697) after refactoring.
 
 ## Release process
 
-The release process consists of 5 steps(2 steps with actions and 3 steps with manual actions)
+The release process consists of 5 steps: 2 steps with actions and 3 steps with manual actions:
 
 ```mermaid
 graph TD
@@ -24,11 +24,11 @@ graph TD
     F --> G
 ```
 
-1. Use github action **Presto Stable Release - Prepare** to creates the release tag/branch and generates release notes pull request
-2. Review the release notes pull request and merge it to master branch
-3. Run github action **Presto Stable Release - Publish** to publishes release artifacts to various platforms(maven repository, dockerhub), create release docs pull request
-4. Review the release docs pull request and merge it to master branch(auto published to <https://prestodb.github.io/> after PR merged)
-5. Verify the artifacts and docker images released to maven central and dockerhub. Reach out to Ali to update the link to the new release doc on the website(<https://prestodb.io/>).
+1. Use the GitHub action **Presto Stable Release - Prepare** to creates the release tag/branch and generates release notes pull request.
+2. Review the release notes pull request and merge it to the master branch.
+3. Run the GitHub action **Presto Stable Release - Publish** to publish release artifacts to various platforms (maven repository, dockerhub), create release docs pull request.
+4. Review the release docs pull request and merge it to the master branch (auto published to <https://prestodb.github.io/> after PR merged).
+5. Verify the artifacts and Docker images released to Maven Central and Docker Hub. Contact Ali to update the link to the new release doc on the website (<https://prestodb.io/>).
 
 ## Release artifacts
 
