@@ -56,6 +56,8 @@ Within each section, add release notes in the order of the following categories
 - Renames: line starts with *Rename...*
 - Deletions: line starts with *Remove...*
 - Dependency version updates: line starts with *Upgrade/Downgrade...*
+- Deprecation: line starts with *Deprecate...*
+- Updates: line starts with *Update...*
 
 
 ## Phrasing
