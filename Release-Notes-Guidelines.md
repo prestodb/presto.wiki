@@ -42,6 +42,7 @@ Add release notes grouped by sections in the following order of components
 - Verifier
 - Resource Groups
 - SPI
+- Plugin
 - Documentation 
 
 
