@@ -23,5 +23,6 @@
 | Ajay George       |[ajaygeorge](https://github.com/ajaygeorge)        |     | Meta     |
 | Pranjal Shankhdhar |[pranjalssh](https://github.com/pranjalssh)        |    | Meta     |
 | Jay Narale |[jaystarshot](https://github.com/jaystarshot)        |     | Uber          |
+| Zac Blanco |[ZacBlanco](https://github.com/ZacBlanco)        |     | IBM          |
 
 See [Full Current Committers Team](https://github.com/orgs/prestodb/teams/committers)
