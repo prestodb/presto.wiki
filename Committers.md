@@ -2,7 +2,7 @@
 | ----------------- | ------------------------------------------------- | --- | -------- |
 | Masha Basmanova   |[mbasmanova](https://github.com/mbasmanova)        |     | Meta     |
 | Zhenxiao Luo      |[zhenxiao](https://github.com/zhenxiao)            | ✔️  | Twitter  |
-| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          |     | Meta     |
+| Andrii Rosa       |[arhimondr](https://github.com/arhimondr)          | ✔️  | Meta     |
 | Rebecca Schlussel |[rschlussel](https://.github.com/rschlussel)       | ✔️  | Meta     |
 | James Sun         |[highker](https://github.com/highker)              |     | Meta    |
 | Wenlei Xie        |[wenleix](https://github.com/wenleix)              |     |   |
@@ -15,7 +15,7 @@
 | Venki Korukanti   |[vkorukanti](https://github.com/vkorukanti)        |     |          |
 | Bin Fan           |[apc999](https://github.com/apc999)                |     | Alluxio  |
 | Ying Su           |[yingsu00](https://github.com/yingsu00)            | ✔️   | IBM    |
-| Beinan Wang       |[beinan](https://github.com/beinan)                |     | Alluxio  |
+| Beinan Wang       |[beinan](https://github.com/beinan)                | ✔️   | Alluxio  |
 | James Petty       |[pettyjamesm](https://github.com/pettyjamesm)      |     | Amazon   |
 | Arun Thirupathi   |[arunthirupathi](https://github.com/arunthirupathi)|     | Meta     |
 | Nikhil Collooru   |[NikhilCollooru](https://github.com/NikhilCollooru)|     | Meta     |
