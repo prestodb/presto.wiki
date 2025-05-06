@@ -4,6 +4,8 @@ There are [2 actions](https://github.com/prestodb/presto/pull/24697) after refac
 
 ## Release process
 
+### Stable release
+
 The release process consists of 5 steps: 2 steps with actions and 3 steps with manual actions:
 
 ```mermaid
@@ -29,6 +31,15 @@ graph TD
 3. Run the GitHub action **Presto Stable Release - Publish** to publish release artifacts to various platforms (maven repository, dockerhub), create release docs pull request.
 4. Review the release docs pull request and merge it to the master branch (auto published to <https://prestodb.github.io/> after PR merged).
 5. Verify the artifacts and Docker images released to Maven Central and Docker Hub. Contact Ali to update the link to the new release doc on the website (<https://prestodb.io/>).
+
+### Patch release
+
+In case the stable release need to be patched after released, please follow the steps to create a patch release. As release 0.292 for example, if we want to create patch release 0.292.1
+
+First, checkout a release branch release-0.292, run `mvn versions:set -DnewVersion=0.292.1-SNAPSHOT` and commit the changes and push it back.
+
+Then follow the stable release process with the branch `release-0.292`(select this when running the release action). If no need for release notes, please uncheck related options( and leave the release-notes commit sha blank) 
+
 
 ## Release artifacts
 
