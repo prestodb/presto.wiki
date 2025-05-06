@@ -256,6 +256,8 @@ Caused by: com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot d
 
 Submitted PR https://github.com/prestodb/presto-release-tools/pull/39 to improve the readability of the error message.
 
+Try to fix this error with PR https://github.com/prestodb/presto-release-tools/pull/55
+
 ## Step 3: clean up the tag
 
 * on GitHub web, delete the tag for this release
