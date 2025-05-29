@@ -9,7 +9,7 @@
 
  [Committers](committers)
 
- [Release Notes Shepherding](Release-Notes-Shepherding)
+ [Release Shepherding](Release-Shepherding)
 
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)
