@@ -35,6 +35,7 @@ Add release notes grouped by sections in the following order of components
 
 - General
 - Prestissimo (Native Execution)
+- Router
 - Security
 - JDBC
 - Web UI
