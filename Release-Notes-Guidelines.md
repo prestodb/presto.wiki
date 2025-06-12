@@ -33,18 +33,18 @@ Section names for connectors should end with *Connector Changes*, for example *H
 
 Add release notes grouped by sections in the following order of components
 
-- General
-- Prestissimo (Native Execution)
-- Router
-- Security
-- JDBC Driver
-- Web UI
-- Connectors
-- Verifier
-- Resource Groups
-- SPI
-- Plugin
-- Documentation 
+- General Changes
+- Prestissimo (Native Execution) Changes
+- Router Changes
+- Security Changes
+- JDBC Driver Changes
+- Web UI Changes
+- [name] Connector Changes
+- Verifier Changes
+- Resource Groups Changes
+- SPI Changes
+- Plugin Changes
+- Documentation Changes
 
 
 ## Order of changes
@@ -88,6 +88,8 @@ If a pull request was created in response to a CVE or other security announcemen
 * Upgrade okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. 
 ```
 
+Whenever possible, link to either existing, or new in your PR, documentation in the release note entry for the PR. See **Formatting** on this page for examples of documentation links in .rst files. 
+
 ## Audience
 
 A release note should be understandable to end users of Presto. The audience - who you are writing to in the release note - are not necessarily developers familiar with the Presto codebase, but are more often data engineers and other people who want to _quickly_ understand the change described by the release note. A release note entry should be both concise and understandable to lay people.
@@ -105,7 +107,8 @@ Documentation-only PRs that add documentation of a function, connector, or other
 
 ```
 == RELEASE NOTES ==
-General Changes
+
+Documentation Changes
 * item 1 ... 
 ```
 
