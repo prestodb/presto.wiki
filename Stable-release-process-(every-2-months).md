@@ -308,6 +308,8 @@ Added [this PR](https://github.com/prestodb/prestodb.github.io/pull/291) to auto
 
 Then squash and merge that commit back and the PR is ready for review.
 
+Clear the CDN cache for `prestodb.io`. 
+
 Check the sites below for publishing result
 - https://prestodb.github.io
 - https://prestodb.io
