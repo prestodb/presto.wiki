@@ -129,5 +129,6 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 :doc:`/functions/qdigest`
 :issue:`12345`
 :pr:`12345`
+`Dot Product definition <https://en.wikipedia.org/wiki/Dot_product>`_
 ```
 
