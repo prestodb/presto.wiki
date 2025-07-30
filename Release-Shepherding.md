@@ -18,3 +18,4 @@ A release shepherd is recognized for their work through the TSC meeting and comm
 | 0.291 | @unidevel |
 | 0.292 | @zacblanco |
 | 0.293 | @aditi-pandit |
+| 0.294 | @yh.wang |
