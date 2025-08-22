@@ -132,3 +132,6 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 `Dot Product definition <https://en.wikipedia.org/wiki/Dot_product>`_
 ```
 
+## The Release Notes PR
+
+A pull request is used to gather and edit the release notes from each PR to create the release notes for each release of Presto. For more information, see [Working with the Presto release notes PR](../Working-with-the-Presto-release-notes-PR).
