@@ -33,6 +33,8 @@ Section names for connectors should end with *Connector Changes*, for example *H
 
 Add release notes grouped by sections in the following order of components
 
+- Breaking Changes
+- Highlights
 - General Changes
 - Prestissimo (Native Execution) Changes
 - Router Changes
