@@ -34,7 +34,7 @@ A contributor is someone who contributes code to the Presto open source project.
 - It would be great if the contributors can also help the Presto open source community by answering questions about the features they have contributed when the users ask questions about these features on Slack or Google groups.
 
 ### Committers
-A committer is someone who can check in code to the Presto source code repository. A committer can act as a [Release Notes Shepherd](https://github.com/prestodb/presto/wiki/Release-Shepherding) for a Presto release. 
+A committer is someone who can check in code to the Presto source code repository. A committer can act as a [Release Shepherd](https://github.com/prestodb/presto/wiki/Release-Shepherding) for a Presto release. 
 
 How to become a committer is described in [this](https://github.com/prestodb/presto/wiki/How-to-become-a-Presto-committer%3F) document. Here are the responsibilities of Presto committers:
 
