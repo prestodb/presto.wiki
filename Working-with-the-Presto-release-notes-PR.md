@@ -118,10 +118,16 @@ Every release has a [Release Shepherd](Release-Shepherding) who is a [committer]
 
    c. Review and edit new entries following the guidelines in the [Release Note Entries](#Release-Note-Entries).  
 
-2. Select notable entries in the new release and copy those entries into the Highlights topic for the release notes.  
+2. Select notable entries in the new release and copy those entries into the _Highlights_ topic for the release notes.  
 
    Note: Copy, not cut – do not delete the entry from its original section. All _Highlights_ entries appear twice in the release notes: once in _Highlights_ and a second time in _General Changes_, _Router Changes_, and so on.  
 
-3. Squash commits in the release notes PR.  
+   For an example, see the [Highlights](https://prestodb.io/docs/current/release/release-0.294.html#highlights) of the [0.294 Release Notes](https://prestodb.io/docs/current/release/release-0.294.html). 
 
-4. When all comments and revisions are addressed and the release notes PR is reviewed and approved, merge it.
+3. Select entries in the new release that are breaking changes from the previous release, and copy those entries into the _Breaking Changes_ topic for the release notes.  
+
+   If there are no breaking changes in this release, delete the _Breaking Changes_ topic heading in the PR.
+
+4. Squash commits in the release notes PR.  
+
+5. When all comments and revisions are addressed and the release notes PR is reviewed and approved, merge it.
