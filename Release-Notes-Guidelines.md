@@ -64,31 +64,38 @@ Within each section, add release notes in the order of the following categories
 
 ## Phrasing
 
-Use imperative present to describe change. When a change adds configuration, tell if it is a *configuration property* or a *session property*. Describe the functionality first and then the configuration entries:
+* Use imperative present to describe change. When a change adds configuration, tell if it is a *configuration property* or a *session property*. Describe the functionality first and then the configuration entries:
 
-```
-* Add support for grouped execution for queries with no joins or aggregations.
-  This can be enabled with the ``grouped_execution_for_eligible_table_scans``
-  session property or the
-  ``experimental.grouped-execution-for-eligible-table-scans-enabled``
-  configuration property.
-```
+  ```
+  * Add support for grouped execution for queries with no joins or aggregations.
+    This can be enabled with the ``grouped_execution_for_eligible_table_scans``
+    session property or the
+    ``experimental.grouped-execution-for-eligible-table-scans-enabled``
+    configuration property.
+  ```
 
-In case the *configuration property* or the *session property* is the feature itself and not a part of a bigger feature, start with the property name and what it does.
+* If the *configuration property* or the *session property* is the feature itself and not a part of a bigger feature, start with the property name and what it does.
 
-```
-* Add session property ``optimize-top-n-row-number`` and configuration property
-  ``optimizer.optimize-top-n-row-number`` to toggle the top N row number
-  optimization.
-```
+  ```
+  * Add session property ``optimize-top-n-row-number`` and configuration property
+    ``optimizer.optimize-top-n-row-number`` to toggle the top N row number
+    optimization.
+  ```
 
-If a pull request was created in response to a CVE or other security announcement, link to the CVE in the release note entry. 
+* If a pull request was created in response to a CVE or other security announcement, link to the CVE in the release note entry. 
 
-```
-* Upgrade okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. 
-```
+  ```
+  Security Changes
+  * Upgrade Okio to 3.6.0 in response to `CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_. 
+  ```
 
-Whenever possible, link to either existing, or new in your PR, documentation in the release note entry for the PR. See **Formatting** on this page for examples of documentation links in .rst files. 
+  However, if the upgrade is not in response to a CVE or other security announcement, a release note isn't needed:
+
+  ```
+  == NO RELEASE NOTE ==
+  ```
+
+* Whenever possible, link to either existing, or new in your PR, documentation in the release note entry for the PR. See **Formatting** on this page for examples of documentation links in .rst files. 
 
 ## Audience
 
