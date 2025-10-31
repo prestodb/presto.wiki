@@ -20,5 +20,5 @@ A release shepherd is recognized for their work through the TSC meeting and comm
 | 0.291 | @unidevel | Li Zhou |
 | 0.292 | @zacblanco | Zac Blanco |
 | 0.293 | @aditi-pandit | Aditi Pandit |
-| 0.294 | @yh.wang | Yi-Hong Wang |
+| 0.294 | @yhwang | Yihong Wang |
 | 0.295 | @czentgr | Christian Zentgraf |
