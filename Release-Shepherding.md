@@ -8,17 +8,17 @@ A release shepherd is a [committer](Presto-Open-Source-Community-Roles-&-Respons
 
 A release shepherd is recognized for their work through the TSC meeting and community credit in the leaderboard.
 
-| Release | Committer |
-----------|------------
-| 0.284 | @tdcmeehan |
-| 0.285 | @jaystarshot, @majetideepak |
-| 0.286 | @majetideepak |
-| 0.287 | @aditi-pandit |
-| 0.288 | @yingsu00 |
-| 0.289 | @tdcmeehan |
-| 0.290 | @jaystarshot |
-| 0.291 | @unidevel |
-| 0.292 | @zacblanco |
-| 0.293 | @aditi-pandit |
-| 0.294 | @yh.wang |
-| 0.295 | @czentgr |
+| Release | Committer | Name |
+----------|-----------|-------
+| 0.284 | @tdcmeehan | Tim Meehan |
+| 0.285 | @jaystarshot, @majetideepak | Jay Narale, Deepak Majeti |
+| 0.286 | @majetideepak | Deepak Majeti |
+| 0.287 | @aditi-pandit | Aditi Pandit |
+| 0.288 | @yingsu00 | Ying |
+| 0.289 | @tdcmeehan | Tim Meehan |
+| 0.290 | @jaystarshot | Jay Narale |
+| 0.291 | @unidevel | Li Zhou |
+| 0.292 | @zacblanco | Zac Blanco |
+| 0.293 | @aditi-pandit | Aditi Pandit |
+| 0.294 | @yh.wang | Yi-Hong Wang |
+| 0.295 | @czentgr | Christian Zentgraf |
