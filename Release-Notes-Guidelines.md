@@ -135,6 +135,7 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 :ref:`admin/properties:\`\`join-distribution-type\`\``
 :ref:`presto_cpp/properties-session:\`\`native_index_lookup_join_split_output\`\``
 :ref:`overview/concepts:worker`
+:ref:`overview/concepts:data sources`
 :doc:`/functions/qdigest`
 :issue:`12345`
 :pr:`12345`
