@@ -128,6 +128,4 @@ Every release has a [Release Shepherd](Release-Shepherding) who is a [committer]
 
    If there are no breaking changes in this release, delete the _Breaking Changes_ topic heading in the PR.
 
-4. Squash commits in the release notes PR.  
-
-5. When all comments and revisions are addressed and the release notes PR is reviewed and approved, merge it.
+4. When all comments and revisions are addressed and the release notes PR is reviewed and approved, merge it.
