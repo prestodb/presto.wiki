@@ -140,6 +140,7 @@ Use Sphinx RestructuredText hyperlinking capabilities to cross-reference documen
 :issue:`12345`
 :pr:`12345`
 `Dot Product definition <https://en.wikipedia.org/wiki/Dot_product>`_
+`CVE-2023-3635 <https://github.com/advisories/GHSA-w33c-445m-f8w7>`_
 ```
 
 Note that the link examples use backticks (**`**), and do not use (**'**). 
