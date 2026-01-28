@@ -23,3 +23,4 @@ A release shepherd is recognized for their work through the TSC meeting and comm
 | 0.294 | @yhwang | Yihong Wang |
 | 0.295 | @czentgr | Christian Zentgraf |
 | 0.296 | @tdcmeehan | Tim Meehan |
+| 0.297 | @hantanwangd | Dongwang |
