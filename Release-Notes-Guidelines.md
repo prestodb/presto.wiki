@@ -102,9 +102,9 @@ Within each section, add release notes in the order of the following categories
 A release note should be understandable to end users of Presto. The audience - who you are writing to in the release note - are not necessarily developers familiar with the Presto codebase, but are more often data engineers and other people who want to _quickly_ understand the change described by the release note. A release note entry should be both concise and understandable to lay people.
 
 
-## Documentation-only Pull Requests
+## Documentation-only and Test-only Pull Requests
 
-Documentation-only PRs that correct errors of content or formatting should be tagged as 
+Documentation-only PRs that correct errors of content or formatting, and test-only PRs that change only tests in the Presto CI, should be tagged as 
 
 ```
 == NO RELEASE NOTE ==
