@@ -110,7 +110,7 @@ Documentation-only PRs that correct errors of content or formatting, and test-on
 == NO RELEASE NOTE ==
 ```
 
-Documentation-only PRs that add documentation of a function, connector, or other feature, should be tagged as `General Changes`, as follows:
+Documentation-only PRs that add documentation of a function, connector, or other feature, should be tagged as `Documentation Changes`, as follows:
 
 ```
 == RELEASE NOTES ==
