@@ -119,6 +119,8 @@ Documentation Changes
 * item 1 ... 
 ```
 
+Release note entries of new documentation should link to the new documentation. See **Formatting** for cross-reference documentation examples. 
+
 ## Formatting
 
 Use verbatim monospace blocks for types, SQL keywords and configuration properties:
