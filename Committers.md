@@ -24,5 +24,6 @@
 | Pranjal Shankhdhar |[pranjalssh](https://github.com/pranjalssh)        |    | Meta     |
 | Jay Narale |[jaystarshot](https://github.com/jaystarshot)        | ✔️   | Uber          |
 | Zac Blanco |[ZacBlanco](https://github.com/ZacBlanco)        |     | IBM          |
+| Dong Wang |[hantangwangd](https://github.com/hantangwangd)        |     |          |
 
 See [Full Current Committers Team](https://github.com/orgs/prestodb/teams/committers)
