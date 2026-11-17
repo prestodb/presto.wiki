@@ -80,3 +80,5 @@ Co-authored-by: Foo Bar <foo@bar.com>
 ## Documentation
 
 If you are adding a new function, language feature, or other similarly user-facing functionality, documentation should be included as part of the pull request that adds the new feature (can be a separate commit in the PR). 
+
+See the [Presto Documentation Style Guide](https://github.com/prestodb/presto/wiki/Presto-Documentation-Style-Guide). 
