@@ -11,6 +11,8 @@
 
  [Release Shepherding](Release-Shepherding)
 
+ [Presto Documentation Style Guide](Presto-Documentation-Style-Guide)
+
 # Guidelines
  [Presto Development Guidelines](Presto-Development-Guidelines)
 
