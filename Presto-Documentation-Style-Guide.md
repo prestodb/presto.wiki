@@ -40,7 +40,7 @@ One common error when adding a new page to the Presto documentation is that new 
 * Avoid Latin abbreviations. See the [GitLab documentation style guide recommended word list entry for I.e.](https://docs.gitlab.com/development/documentation/styleguide/word_list/#ie) for discussion and alternatives. 
 * Avoid Latin abbreviations. See the [GitLab documentation style guide recommended word list entry for per](https://docs.gitlab.com/development/documentation/styleguide/word_list/#per) for discussion and other alternatives. 
 
-* Use current tense to describe the current state of the product in general, and to improve clarity of action in steps. Avoid future tense. 
+* Use current tense to describe the current state of the product in general and to improve clarity of action in steps. Avoid future tense. 
 
 * A formatting line should be exactly the same number of characters as the line being formatted.
   
