@@ -27,3 +27,4 @@ A release shepherd is recognized for their work through the TSC meeting and comm
 | 0.298 | @zacblanco | Zac Blanco |
 | 0.299 | @zacblanco | Zac Blanco |
 | 0.300 | @imjalpreet| Jalpreet Singh Nanda |
+| 0.301 | @agrawalreetika | Reetika Agrawal |
